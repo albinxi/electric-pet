@@ -1,8 +1,9 @@
-# Electric.Pet 桌面电子宠物
+﻿# Electric.Pet 桌面电子宠物
 
-一个 Electron 桌面宠物：透明置顶窗口里的小精灵，在桌面上自由漫游。Tamagotchi 式养成核心循环 + 多宠物切换 + 装扮系统。
+一个 Electron 桌面宠物：透明置顶窗口里的小精灵，在桌面上自由漫游。
+全图鉴 **676 只** 小精灵（#1–649 外加后续世代人气宠），每只都有 **官方五代 BW 像素** 和 **Showdown 战斗待机（SD）** 两个版本。
 
-## 拷贝到新电脑：安装与运行
+## 安装与运行
 
 ### 1. 装 Node.js
 
@@ -24,8 +25,6 @@ npm -v
 
 ### 3. 安装依赖
 
-在项目根目录执行：
-
 ```bash
 npm install
 ```
@@ -38,14 +37,6 @@ npm start
 
 宠物窗口会出现在桌面上（透明、置顶、无边框），托盘区出现小图标。
 
-也可以发布到本机 Launchpad，之后点磁贴就等于 `npm start`：
-
-```bash
-npm run publish
-```
-
-然后打开 http://192.168.9.129/launchpad/ ，点 **Electric.Pet**。
-
 ### 5. 测试（可选）
 
 核心逻辑冒烟测试，不需要图形环境：
@@ -54,54 +45,50 @@ npm run publish
 npm test
 ```
 
+
+
+
+
 ## 玩法
 
-- **四项数值**：饱食 / 心情 / 精力 / 洁净，0–100，每 30 秒按真实时间衰减
-- **照顾动作**（右键宠物弹出菜单，或在状态面板操作）：
-  - 投喂：+30 饱食，+5 心情，−5 洁净
-  - 嬉戏：+20 心情，−10 精力，−10 饱食（精力 ≤10 时不可用）
-  - 沐浴：+30 洁净，+5 心情
-  - 休息：睡觉（出现 Zzz），精力每 tick +5，期间其他数值暂停衰减，睡饱自醒
-  - 摸头（左键点击宠物）：+5 心情
-- **状态机**（驱动外观）：染恙 > 欢喜 > 饥饿 > 困顿 > 无聊 > 安然
-- **生病**：任一数值 <10 持续 2 个 tick 染恙；全部数值回到 50 以上康复
-- **离线结算**：关闭期间按真实时间差补算，封顶 8 小时
+这是一个纯观赏 / 互动向的桌面宠物，**没有养成数值**：
 
-## 宠物阵容（67 只 × 两版，右键「切换宠物」按系别分类）
+- 宠物在桌面上自由漫游，转向时短暂展示背面 GIF 作为转身动画
+- 待机时偶尔自动释放**成名招式**（耿鬼→暗影球、皮卡丘→十万伏特……），只有属性配色的弹丸特效
+- **摸头**（左键点击）：播放对应叫声并跳一下
+- 窗口大小随宠物体型变化：按官方图鉴身高换算（风妖精 0.7m = 150px 基准），小个子小窗、大个子大窗
 
-每只小精灵有两个版本：五代 BW 像素动态 GIF（原名）和 Showdown（Smogon）战斗待机 GIF（「XXSD」，
-如「耿鬼SD」），均含正面/异色/背面/异色背面四张图。
+### 交互
 
-每只小精灵有成名招式（耿鬼→暗影球、皮卡丘→十万伏特、各御三家→藤鞭/火花/水枪……），
-待机时偶尔自动释放，特效按属性配色。摸头时播放对应叫声（Showdown cries 音频）。
+- **左键拖拽**：移动宠物
+- **左键点击**：摸头（叫声 + 跳一下）
+- **右键**：图鉴风格菜单（黑色主题），Esc 或点击别处关闭：
+  - 切换宠物 ▶ → 系别列表 ▶ → **官方 / SD** ▶ → 小精灵列表（显示「中文名 / 英文名」）
+  - 异色 ✓：切换原色 / 异色
+  - 精灵球样式 ▶：官方红白球 / 四代风格
+  - 暂停漫游 / 恢复漫游
+  - 退出
+- **托盘图标**：点击显示宠物
 
-宝可梦 67 只（PokéAPI 五代动态 GIF），菜单按系别分二级：
-一般（卡比兽/伊布）/ 火（喷火龙/小火龙/火伊布/火斑喵/火球鼠/火稚鸡/小火焰猴/暖暖猪/火狐狸/炎兔儿/呆火鳄）/
-水（水伊布/波加曼/卡璞·鳍鳍/杰尼龟/小锯鳄/水跃鱼/水水獭/呱呱泡蛙/球球海狮/泪眼蜥/润水鸭）/
-电（皮卡丘/雷伊布/正电拍拍/负电拍拍/帕奇利兹/卡璞·鸣鸣）/
-草（叶伊布/风妖精/卡璞·哞哞/纸御剑/妙蛙种子/菊草叶/木守宫/草苗龟/藤藤蛇/哈力栗/木木枭/敲音猴/新叶喵）/
-冰（冰伊布/雪妖女）/ 格斗（葱游兵）/ 毒（双蛋瓦斯）/ 超能力（梦幻/太阳伊布/风铃铃/卡璞·蝶蝶）/
-虫（巴大蝴/爆肌蚊/费洛美螂）/ 幽灵（耿鬼/鬼斯/迷你丘/水晶灯火灵/来悲茶/怖思壶）/
-龙（多龙巴鲁托）/ 恶（月亮伊布）/ 钢（基拉祈/坚盾剑怪/玛机雅娜）/ 妖精（仙子伊布/波克比）
+### 切换演出
 
-含九个世代全部御三家（草/火/水各 9 只）。
+切换宠物时播放扔球演出：当前宠物白色压缩收回 → 精灵球合拢 → 扔出新球 → 白光展开新宠物。
+精灵球样式可选官方红白球（PokéAPI 静态 PNG + CSS 抛物线）或四代风格（Anarlaurendil spritesheet 逐帧下落，CC-BY）。
 
-切换宠物保留各自的养成数值。右键「异色」可切换原色 / 异色 GIF。
+## 素材说明
 
-切换宠物时播放精灵球演出：红光收回当前宠物 → 精灵球合拢 → 扔出新球 → 红光放出新宠物。
-右键「精灵球样式」可选官方红白球（PokéAPI 静态 PNG + CSS 抛物线）或四代风格
-（Anarlaurendil spritesheet 逐帧下落，CC-BY）。散步转向时会短暂展示背面 GIF 作为转身动画。
+每只小精灵有两个版本，每个版本 4 张 GIF（正面原色 / 正面异色 / 背面原色 / 背面异色）：
 
-## 交互
+| 版本 | 目录 | 来源 |
+| --- | --- | --- |
+| 官方（五代 BW 像素） | `assets/sprites/<name>/` | PokéAPI sprites |
+| SD（Showdown 战斗待机） | `assets/sprites/<name>-sd/` | Smogon Showdown |
 
-- 左键拖拽：移动宠物
-- 左键点击：摸头
-- 右键：图鉴风格菜单窗（红白图鉴配色 + GBA 选中条；投喂/嬉戏/沐浴/休息/状态面板/切换宠物（系别→小精灵两级展开）/异色/精灵球样式/暂停漫游/退出，Esc 或点击别处关闭）
-- 托盘图标：悬停查看数值，点击显示宠物
+叫声：`assets/cries/<name>.mp3`（Showdown cries，SD 版共用原色叫声）。
 
 ## 存档位置
 
-- 存档：`%APPDATA%\electric-pet\pet-save.json`（拷项目文件夹**不会**带走存档；要带走就一起复制这个文件）
+- 存档：`%APPDATA%\electric-pet\pet-save.json`（只存当前宠物 / 异色 / 精灵球样式；拷项目文件夹**不会**带走存档）
 - 行为日志（`PET_DEBUG=1` 时）：`%APPDATA%\electric-pet\behavior.log`
 
 ## 目录结构
@@ -109,14 +96,42 @@ npm test
 ```
 src/
   main/
-    main.js        主进程：透明窗口、托盘、右键菜单、漫游、tick 循环
-    pet-state.js   核心养成逻辑与角色表（纯逻辑，可单测）
-    store.js       electron-store 持久化
-  preload/preload.js   contextBridge API
+    main.js          主进程：透明窗口、托盘、菜单窗口、漫游、窗口尺寸
+    pet-state.js     角色表（CHARACTERS / SIGNATURE_MOVES / HEIGHTS）与快照逻辑
+    pokedex-data.js  全图鉴数据（由 tools/merge-pokedex.js 生成）
+    store.js         electron-store 持久化
+  preload/preload.js contextBridge API
   renderer/
-    pet/           宠物舞台（动画与交互）
-    panel/         状态面板
-assets/sprites/    宠物素材：每只小精灵一个文件夹（<name>-anim.gif 原色 / <name>-shiny.gif 异色 / <name>-back.gif 背面）
-tools/             素材工具（抠图 cutout.js 等）
+    pet/             宠物舞台（sprite 渲染、漫游动画、技能特效、扔球演出）
+    menu/            图鉴风格右键菜单（黑色主题）
+assets/
+  sprites/           宠物素材：每只一个文件夹（官方）+ 一个 -sd 文件夹（SD）
+  cries/             叫声 mp3
+tools/               素材下载与图鉴工具（fetch-*.ps1 / fetch-all.js 等）
 test/pet-state.test.js  核心逻辑冒烟测试
 ```
+
+## 宠物阵容（676 只 × 官方 / SD 两版）
+
+以下每只在菜单里都同时有「官方」和「SD」两个版本。按系别分类：
+
+<!-- ROSTER -->
+
+一般（89）：卡比兽 / snorlax、伊布 / eevee、喵喵 / meowth、波波 / pidgey、比比鸟 / pidgeotto、大比鸟 / pidgeot、小拉达 / rattata、拉达 / raticate、烈雀 / spearow、大嘴雀 / fearow、胖丁 / jigglypuff、胖可丁 / wigglytuff、猫老大 / persian、大葱鸭 / farfetchd、嘟嘟 / doduo、嘟嘟利 / dodrio、大舌头 / lickitung、吉利蛋 / chansey、袋兽 / kangaskhan、肯泰罗 / tauros、百变怪 / ditto、多边兽 / porygon、尾立 / sentret、大尾立 / furret、咕咕 / hoothoot、猫头夜鹰 / noctowl、宝宝丁 / igglybuff、长尾怪手 / aipom、麒麟奇 / girafarig、土龙弟弟 / dunsparce、熊宝宝 / teddiursa、圈圈熊 / ursaring、多边兽２型 / porygon2、惊角鹿 / stantler、图图犬 / smeargle、大奶罐 / miltank、幸福蛋 / blissey、蛇纹熊 / zigzagoon、直冲熊 / linoone、傲骨燕 / taillow、大王燕 / swellow、懒人獭 / slakoth、过动猿 / vigoroth、请假王 / slaking、咕妞妞 / whismur、吼爆弹 / loudred、爆音怪 / exploud、露力丽 / azurill、向尾喵 / skitty、优雅猫 / delcatty、晃晃斑 / spinda、青绵鸟 / swablu、猫鼬斩 / zangoose、飘浮泡泡 / castform、变隐龙 / kecleon、姆克儿 / starly、姆克鸟 / staravia、姆克鹰 / staraptor、大牙狸 / bidoof、大尾狸 / bibarel、双尾怪手 / ambipom、卷卷耳 / buneary、长耳兔 / lopunny、魅力喵 / glameow、东施喵 / purugly、小福蛋 / happiny、聒噪鸟 / chatot、小卡比兽 / munchlax、大舌舔 / lickilicky、多边兽乙型 / porygon-z、雷吉奇卡斯 / regigigas、阿尔宙斯 / arceus、探探鼠 / patrat、步哨鼠 / watchog、小约克 / lillipup、哈约克 / herdier、长毛狗 / stoutland、豆豆鸽 / pidove、咕咕鸽 / tranquill、高傲雉鸡 / unfezant、差不多娃娃 / audino、泡沫栗鼠 / minccino、奇诺栗鼠 / cinccino、四季鹿 / deerling、萌芽鹿 / sawsbuck、爆炸头水牛 / bouffalant、毛头小鹰 / rufflet、勇士雄鹰 / braviary、美洛耶塔 / meloetta
+冰（22）：冰伊布 / glaceon、雪妖女 / froslass、拉普拉斯 / lapras、迷唇姐 / jynx、急冻鸟 / articuno、小山猪 / swinub、长毛猪 / piloswine、信使鸟 / delibird、迷唇娃 / smoochum、雪童子 / snorunt、冰鬼护 / glalie、海豹球 / spheal、海魔狮 / sealeo、帝牙海狮 / walrein、雷吉艾斯 / regice、象牙猪 / mamoswine、迷你冰 / vanillite、多多冰 / vanillish、双倍多多冰 / vanilluxe、喷嚏熊 / cubchoo、冻原熊 / beartic、几何雪花 / cryogonal
+地面（30）：穿山鼠 / sandshrew、穿山王 / sandslash、地鼠 / diglett、三地鼠 / dugtrio、卡拉卡拉 / cubone、嘎啦嘎啦 / marowak、独角犀牛 / rhyhorn、钻角犀兽 / rhydon、天蝎 / gligar、小小象 / phanpy、顿甲 / donphan、大颚蚁 / trapinch、超音波幼虫 / vibrava、沙漠蜻蜓 / flygon、天秤偶 / baltoy、念力土偶 / claydol、固拉多 / groudon、沙河马 / hippopotas、河马兽 / hippowdon、超甲狂犀 / rhyperior、天蝎王 / gliscor、螺钉地鼠 / drilbur、龙头地鼠 / excadrill、黑眼鳄 / sandile、混混鳄 / krokorok、流氓鳄 / krookodile、泥巴鱼 / stunfisk、泥偶小人 / golett、泥偶巨人 / golurk、土地云 / landorus
+妖精（9）：仙子伊布 / sylveon、波克比 / togepi、皮皮 / clefairy、皮可西 / clefable、皮宝宝 / cleffa、波克基古 / togetic、布鲁 / snubbull、布鲁皇 / granbull、波克基斯 / togekiss
+岩石（33）：小拳石 / geodude、隆隆石 / graveler、隆隆岩 / golem、大岩蛇 / onix、菊石兽 / omanyte、多刺菊石兽 / omastar、化石盔 / kabuto、镰刀盔 / kabutops、化石翼龙 / aerodactyl、树才怪 / sudowoodo、幼基拉斯 / larvitar、沙基拉斯 / pupitar、班基拉斯 / tyranitar、朝北鼻 / nosepass、月石 / lunatone、太阳岩 / solrock、触手百合 / lileep、摇篮百合 / cradily、太古羽虫 / anorith、太古盔甲 / armaldo、雷吉洛克 / regirock、头盖龙 / cranidos、战槌龙 / rampardos、盾甲龙 / shieldon、护城龙 / bastiodon、盆才怪 / bonsly、大朝北鼻 / probopass、石丸子 / roggenrola、地幔岩 / boldore、庞岩怪 / gigalith、始祖小鸟 / archen、始祖大鸟 / archeops、代拉基翁 / terrakion
+幽灵（22）：耿鬼 / gengar、鬼斯 / gastly、迷你丘 / mimikyu、水晶灯火灵 / chandelure、来悲茶 / sinistea、怖思壶 / polteageist、鬼斯通 / haunter、梦妖 / misdreavus、怨影娃娃 / shuppet、诅咒娃娃 / banette、夜巡灵 / duskull、彷徨夜灵 / dusclops、飘飘球 / drifloon、随风球 / drifblim、梦妖魔 / mismagius、花岩怪 / spiritomb、黑夜魔灵 / dusknoir、骑拉帝纳 / giratina、哭哭面具 / yamask、迭失棺 / cofagrigus、烛光灵 / litwick、灯火幽灵 / lampent
+恶（25）：月亮伊布 / umbreon、黑暗鸦 / murkrow、狃拉 / sneasel、戴鲁比 / houndour、黑鲁加 / houndoom、土狼犬 / poochyena、大狼犬 / mightyena、勾魂眼 / sableye、阿勃梭鲁 / absol、乌鸦头头 / honchkrow、玛狃拉 / weavile、达克莱伊 / darkrai、扒手猫 / purrloin、酷豹 / liepard、滑滑小子 / scraggy、头巾混混 / scrafty、索罗亚 / zorua、索罗亚克 / zoroark、驹刀小兵 / pawniard、劈斩司令 / bisharp、秃鹰丫头 / vullaby、秃鹰娜 / mandibuzz、单首龙 / deino、双首暴龙 / zweilous、三首恶龙 / hydreigon
+格斗（23）：葱游兵 / sirfetchd、沙瓦郎 / hitmonlee、快拳郎 / hitmonchan、猴怪 / mankey、火暴猴 / primeape、腕力 / machop、豪力 / machoke、怪力 / machamp、无畏小子 / tyrogue、战舞郎 / hitmontop、幕下力士 / makuhita、铁掌力士 / hariyama、玛沙那 / meditite、恰雷姆 / medicham、利欧路 / riolu、路卡利欧 / lucario、搬运小匠 / timburr、铁骨土人 / gurdurr、修建老匠 / conkeldurr、投摔鬼 / throh、打击鬼 / sawk、功夫鼬 / mienfoo、师父鼬 / mienshao
+毒（26）：双蛋瓦斯 / weezing、阿柏蛇 / ekans、阿柏怪 / arbok、尼多兰 / nidoran-f、尼多娜 / nidorina、尼多后 / nidoqueen、尼多朗 / nidoran-m、尼多力诺 / nidorino、尼多王 / nidoking、超音蝠 / zubat、大嘴蝠 / golbat、臭泥 / grimer、臭臭泥 / muk、瓦斯弹 / koffing、叉字蝠 / crobat、溶食兽 / gulpin、吞食兽 / swalot、饭匙蛇 / seviper、臭鼬噗 / stunky、坦克臭鼬 / skuntank、钳尾蝎 / skorupi、龙王蝎 / drapion、不良蛙 / croagunk、毒骷蛙 / toxicroak、破破袋 / trubbish、灰尘山 / garbodor
+水（104）：水伊布 / vaporeon、波加曼 / piplup、卡璞·鳍鳍 / tapufini、杰尼龟 / squirtle、小锯鳄 / totodile、水跃鱼 / mudkip、水水獭 / oshawott、呱呱泡蛙 / froakie、球球海狮 / popplio、泪眼蜥 / sobble、润水鸭 / quaxly、暴鲤龙 / gyarados、卡咪龟 / wartortle、水箭龟 / blastoise、可达鸭 / psyduck、哥达鸭 / golduck、蚊香蝌蚪 / poliwag、蚊香君 / poliwhirl、蚊香泳士 / poliwrath、玛瑙水母 / tentacool、毒刺水母 / tentacruel、呆呆兽 / slowpoke、呆壳兽 / slowbro、小海狮 / seel、白海狮 / dewgong、大舌贝 / shellder、刺甲贝 / cloyster、大钳蟹 / krabby、巨钳蟹 / kingler、墨海马 / horsea、海刺龙 / seadra、角金鱼 / goldeen、金鱼王 / seaking、海星星 / staryu、宝石海星 / starmie、鲤鱼王 / magikarp、蓝鳄 / croconaw、大力鳄 / feraligatr、灯笼鱼 / chinchou、电灯怪 / lanturn、玛力露 / marill、玛力露丽 / azumarill、蚊香蛙皇 / politoed、乌波 / wooper、沼王 / quagsire、呆呆王 / slowking、千针鱼 / qwilfish、太阳珊瑚 / corsola、铁炮鱼 / remoraid、章鱼桶 / octillery、巨翅飞鱼 / mantine、刺龙王 / kingdra、水君 / suicune、沼跃鱼 / marshtomp、巨沼怪 / swampert、莲叶童子 / lotad、莲帽小童 / lombre、乐天河童 / ludicolo、长翅鸥 / wingull、大嘴鸥 / pelipper、利牙鱼 / carvanha、巨牙鲨 / sharpedo、吼吼鲸 / wailmer、吼鲸王 / wailord、泥泥鳅 / barboach、鲶鱼王 / whiscash、龙虾小兵 / corphish、铁螯龙虾 / crawdaunt、丑丑鱼 / feebas、美纳斯 / milotic、珍珠贝 / clamperl、猎斑鱼 / huntail、樱花鱼 / gorebyss、古空棘鱼 / relicanth、爱心鱼 / luvdisc、盖欧卡 / kyogre、波皇子 / prinplup、帝王拿波 / empoleon、泳圈鼬 / buizel、浮潜鼬 / floatzel、无壳海兔 / shellos、海兔兽 / gastrodon、荧光鱼 / finneon、霓虹鱼 / lumineon、小球飞鱼 / mantyke、帕路奇亚 / palkia、霏欧纳 / phione、玛纳霏 / manaphy、双刃丸 / dewott、大剑鬼 / samurott、冷水猴 / panpour、冷水猿 / simipour、圆蝌蚪 / tympole、蓝蟾蜍 / palpitoad、蟾蜍王 / seismitoad、野蛮鲈鱼 / basculin、原盖海龟 / tirtouga、肋骨海龟 / carracosta、鸭宝宝 / ducklett、舞天鹅 / swanna、轻飘飘 / frillish、胖嘟嘟 / jellicent、保姆曼波 / alomomola、凯路迪欧 / keldeo
+火（43）：喷火龙 / charizard、小火龙 / charmander、火伊布 / flareon、火斑喵 / litten、火球鼠 / cyndaquil、火稚鸡 / torchic、小火焰猴 / chimchar、暖暖猪 / tepig、火狐狸 / fennekin、炎兔儿 / scorbunny、呆火鳄 / fuecoco、火恐龙 / charmeleon、六尾 / vulpix、九尾 / ninetales、卡蒂狗 / growlithe、风速狗 / arcanine、小火马 / ponyta、烈焰马 / rapidash、鸭嘴火兽 / magmar、火焰鸟 / moltres、火岩鼠 / quilava、火暴兽 / typhlosion、熔岩虫 / slugma、熔岩蜗牛 / magcargo、鸭嘴宝宝 / magby、炎帝 / entei、凤王 / ho-oh、力壮鸡 / combusken、火焰鸡 / blaziken、呆火驼 / numel、喷火驼 / camerupt、煤炭龟 / torkoal、猛火猴 / monferno、烈焰猴 / infernape、鸭嘴炎兽 / magmortar、席多蓝恩 / heatran、炒炒猪 / pignite、炎武王 / emboar、爆香猴 / pansear、爆香猿 / simisear、火红不倒翁 / darumaka、达摩狒狒 / darmanitan、熔蚁兽 / heatmor
+电（34）：皮卡丘 / pikachu、雷伊布 / jolteon、正电拍拍 / plusle、负电拍拍 / minun、帕奇利兹 / pachirisu、卡璞·鸣鸣 / tapukoko、雷丘 / raichu、小磁怪 / magnemite、三合一磁怪 / magneton、霹雳电球 / voltorb、顽皮雷弹 / electrode、电击兽 / electabuzz、闪电鸟 / zapdos、皮丘 / pichu、咩利羊 / mareep、茸茸羊 / flaaffy、电龙 / ampharos、电击怪 / elekid、雷公 / raikou、落雷兽 / electrike、雷电兽 / manectric、小猫怪 / shinx、勒克猫 / luxio、伦琴猫 / luxray、自爆磁怪 / magnezone、电击魔兽 / electivire、洛托姆 / rotom、斑斑马 / blitzle、雷电斑马 / zebstrika、电飞鼠 / emolga、麻麻小鱼 / tynamo、麻麻鳗 / eelektrik、麻麻鳗鱼王 / eelektross、雷电云 / thundurus
+草（67）：叶伊布 / leafeon、风妖精 / whimsicott、卡璞·哞哞 / tapubulu、纸御剑 / kartana、妙蛙种子 / bulbasaur、菊草叶 / chikorita、木守宫 / treecko、草苗龟 / turtwig、藤藤蛇 / snivy、哈力栗 / chespin、木木枭 / rowlet、敲音猴 / grookey、新叶喵 / sprigatito、妙蛙草 / ivysaur、妙蛙花 / venusaur、走路草 / oddish、臭臭花 / gloom、霸王花 / vileplume、喇叭芽 / bellsprout、口呆花 / weepinbell、大食花 / victreebel、蛋蛋 / exeggcute、椰蛋树 / exeggutor、蔓藤怪 / tangela、月桂叶 / bayleef、大竺葵 / meganium、美丽花 / bellossom、毽子草 / hoppip、毽子花 / skiploom、毽子棉 / jumpluff、向日种子 / sunkern、向日花怪 / sunflora、森林蜥蜴 / grovyle、蜥蜴王 / sceptile、橡实果 / seedot、长鼻叶 / nuzleaf、狡猾天狗 / shiftry、蘑蘑菇 / shroomish、斗笠菇 / breloom、毒蔷薇 / roselia、刺球仙人掌 / cacnea、梦歌仙人掌 / cacturne、热带龙 / tropius、树林龟 / grotle、土台龟 / torterra、含羞苞 / budew、罗丝雷朵 / roserade、樱花宝 / cherubi、樱花儿 / cherrim、尖牙笼 / carnivine、雪笠怪 / snover、暴雪王 / abomasnow、巨蔓藤 / tangrowth、谢米 / shaymin、青藤蛇 / servine、君主蛇 / serperior、花椰猴 / pansage、花椰猿 / simisage、木棉球 / cottonee、百合根娃娃 / petilil、裙儿小姐 / lilligant、沙铃仙人掌 / maractus、哎呀球菇 / foongus、败露球菇 / amoonguss、种子铁球 / ferroseed、坚果哑铃 / ferrothorn、毕力吉翁 / virizion
+虫（62）：巴大蝴 / butterfree、爆肌蚊 / buzzwole、费洛美螂 / pheromosa、绿毛虫 / caterpie、铁甲蛹 / metapod、独角虫 / weedle、铁壳蛹 / kakuna、大针蜂 / beedrill、派拉斯 / paras、派拉斯特 / parasect、毛球 / venonat、摩鲁蛾 / venomoth、飞天螳螂 / scyther、凯罗斯 / pinsir、芭瓢虫 / ledyba、安瓢虫 / ledian、圆丝蛛 / spinarak、阿利多斯 / ariados、蜻蜻蜓 / yanma、榛果球 / pineco、佛烈托斯 / forretress、巨钳螳螂 / scizor、壶壶 / shuckle、赫拉克罗斯 / heracross、刺尾虫 / wurmple、甲壳茧 / silcoon、狩猎凤蝶 / beautifly、盾甲茧 / cascoon、毒粉蛾 / dustox、溜溜糖球 / surskit、雨翅蛾 / masquerain、土居忍士 / nincada、铁面忍者 / ninjask、脱壳忍者 / shedinja、电萤虫 / volbeat、甜甜萤 / illumise、圆法师 / kricketot、音箱蟀 / kricketune、结草儿 / burmy、结草贵妇 / wormadam、绅士蛾 / mothim、三蜜蜂 / combee、蜂女王 / vespiquen、远古巨蜓 / yanmega、虫宝包 / sewaddle、宝包茧 / swadloon、保姆虫 / leavanny、百足蜈蚣 / venipede、车轮球 / whirlipede、蜈蚣王 / scolipede、石居蟹 / dwebble、岩殿居蟹 / crustle、盖盖虫 / karrablast、骑士蜗牛 / escavalier、电电虫 / joltik、电蜘蛛 / galvantula、小嘴蜗 / shelmet、敏捷虫 / accelgor、铁蚁 / durant、燃烧虫 / larvesta、火神蛾 / volcarona、盖诺赛克特 / genesect
+超能力（45）：梦幻 / mew、太阳伊布 / espeon、风铃铃 / chimecho、卡璞·蝶蝶 / tapulele、凯西 / abra、勇基拉 / kadabra、胡地 / alakazam、催眠貘 / drowzee、引梦貘人 / hypno、魔墙人偶 / mr-mime、超梦 / mewtwo、天然雀 / natu、天然鸟 / xatu、未知图腾 / unown、果然翁 / wobbuffet、洛奇亚 / lugia、时拉比 / celebi、拉鲁拉丝 / ralts、奇鲁莉安 / kirlia、沙奈朵 / gardevoir、跳跳猪 / spoink、噗噗猪 / grumpig、小果然 / wynaut、代欧奇希斯 / deoxys、铃铛响 / chingling、魔尼尼 / mime-jr、艾路雷朵 / gallade、由克希 / uxie、艾姆利多 / mesprit、亚克诺姆 / azelf、克雷色利亚 / cresselia、比克提尼 / victini、食梦梦 / munna、梦梦蚀 / musharna、滚滚蝙蝠 / woobat、心蝙蝠 / swoobat、象征鸟 / sigilyph、哥德宝宝 / gothita、哥德小童 / gothorita、哥德小姐 / gothitelle、单卵细胞球 / solosis、双卵细胞球 / duosion、人造细胞卵 / reuniclus、小灰怪 / elgyem、大宇怪 / beheeyem
+钢（20）：基拉祈 / jirachi、坚盾剑怪 / aegislash、玛机雅娜 / magearna、大钢蛇 / steelix、盔甲鸟 / skarmory、大嘴娃 / mawile、可可多拉 / aron、可多拉 / lairon、波士可多拉 / aggron、铁哑铃 / beldum、金属怪 / metang、巨金怪 / metagross、雷吉斯奇鲁 / registeel、铜镜怪 / bronzor、青铜钟 / bronzong、帝牙卢卡 / dialga、齿轮儿 / klink、齿轮组 / klang、齿轮怪 / klinklang、勾帕路翁 / cobalion
+飞行（1）：龙卷云 / tornadus
+龙（21）：多龙巴鲁托 / dragapult、迷你龙 / dratini、哈克龙 / dragonair、快龙 / dragonite、宝贝龙 / bagon、甲壳龙 / shelgon、暴飞龙 / salamence、七夕青鸟 / altaria、拉帝亚斯 / latias、拉帝欧斯 / latios、烈空坐 / rayquaza、圆陆鲨 / gible、尖牙陆鲨 / gabite、烈咬陆鲨 / garchomp、牙牙 / axew、斧牙龙 / fraxure、双斧战龙 / haxorus、赤面龙 / druddigon、莱希拉姆 / reshiram、捷克罗姆 / zekrom、酋雷姆 / kyurem
