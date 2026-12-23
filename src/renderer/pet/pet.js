@@ -90,14 +90,25 @@ function spriteDir(name) {
 }
 
 // ---------- 尺寸归一化 ----------
-// 各 GIF 画布与内容占比差异大：测量非透明内容占比，以风妖精为基准缩放，
-// 让所有小精灵显示大小一致
-const contentRatioCache = new Map();
+// 各 GIF 画布与内容占比差异大：用非透明内容占比缩放，以风妖精为基准，
+// 让所有小精灵显示大小一致。
+//
+// 包围盒来自 sprite-boxes.js（tools/build-sprite-boxes.js 预扫描全部帧的并集）。
+// 不能用首帧现测：同一宠物的原色/异色 GIF 是同一段动画但循环起点可能不同
+// （如帕奇利兹 SD 原色首帧尾巴张开、异色首帧尾巴收拢），只测首帧会让两版
+// 算出不同缩放，切异色时大小跳变。
+const SPRITE_BOXES = window.SPRITE_BOXES || {};
 let refRatio = null; // 基准内容占比（风妖精）
 
-/** 测量图片首帧非透明内容的包围盒：占比 + 水平中心 + 底边位置 */
-function measureContentRatio(src) {
-  if (contentRatioCache.has(src)) return Promise.resolve(contentRatioCache.get(src));
+/** 取预计算的包围盒；缺项时退回首帧现测 */
+function boxOf(file) {
+  const hit = SPRITE_BOXES[file];
+  if (hit) return Promise.resolve({ ratio: hit[0], cx: hit[1], by: hit[2] });
+  return measureFirstFrame(spriteDir(file));
+}
+
+/** 兜底：清单缺项时用首帧测量（结果可能因循环起点不同而不一致） */
+function measureFirstFrame(src) {
   return new Promise((resolve) => {
     const img = new Image();
     img.onload = () => {
@@ -123,12 +134,11 @@ function measureContentRatio(src) {
         if (maxX >= 0) {
           box = {
             ratio: Math.max((maxX - minX + 1) / c.width, (maxY - minY + 1) / c.height),
-            cx: (minX + maxX + 1) / 2 / c.width, // 内容水平中心（画布比例）
-            by: (maxY + 1) / c.height, // 内容底边（画布比例）
+            cx: (minX + maxX + 1) / 2 / c.width,
+            by: (maxY + 1) / c.height,
           };
         }
       } catch { /* 测量失败按原尺寸 */ }
-      contentRatioCache.set(src, box);
       resolve(box);
     };
     img.onerror = () => resolve({ ratio: 1, cx: 0.5, by: 1 });
@@ -138,8 +148,7 @@ function measureContentRatio(src) {
 
 /** 按基准占比缩放 sprite，并把内容水平居中、底边对齐容器底（统一站位） */
 function normalizeSize(file) {
-  const src = spriteDir(file);
-  measureContentRatio(src).then((box) => {
+  boxOf(file).then((box) => {
     if (refRatio === null) return;
     if (!spriteEl.src.endsWith(file)) return; // 期间又换了图
     const scale = Math.min(2.5, Math.max(0.5, refRatio / box.ratio));
@@ -151,8 +160,8 @@ function normalizeSize(file) {
   });
 }
 
-// 启动时测量基准（风妖精，用户认可的尺寸）
-measureContentRatio(spriteDir('whimsicott/whimsicott-anim.gif')).then((box) => {
+// 启动时取基准（风妖精，用户认可的尺寸）
+boxOf('whimsicott/whimsicott-anim.gif').then((box) => {
   refRatio = box.ratio;
   applySprite(); // 基准就绪后重排当前 sprite
 });

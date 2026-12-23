@@ -6,7 +6,7 @@ Electron 桌面电子宠物（宝可梦）。透明置顶窗口，桌面漫游�
 
 - `npm start` 启动；`npm test` 跑 `test/pet-state.test.js`
 - 存档：`%APPDATA%\electric-pet\pet-save.json`（只存 character / shiny / ballStyle）
-- 不是 git 仓库；改动直接生效，重启 Electron 验证
+- 是 git 仓库（https://github.com/albinxi/electric-pet）；改动直接生效，重启 Electron 验证
 
 ## 小精灵素材规则（必须遵守）
 
@@ -38,8 +38,10 @@ Electron 桌面电子宠物（宝可梦）。透明置顶窗口，桌面漫游�
    - `SIGNATURE_MOVES` 加成名招式 `{ name: '招式名', fx: '<属性>' }`（fx 对应 pet.css 的 15 种属性特效 class）
    - `HEIGHTS` 加官方图鉴身高（米）
 2. 跑 `tools/fetch-*.ps1` 下载 8 张图 + 叫声（参照 `fetch-gen2-batch.ps1`）
-3. `node tools/build-manifest.js` 重建缩略图清单，开 `tools/contact-sheet.html` 审尺寸
-4. `npm test` 必须过（会校验每只都有成名招式和 SD 变体）
+3. `node tools/build-sprite-boxes.js` 重建 `src/renderer/pet/sprite-boxes.js`（**必须**，否则新宠走首帧兜底，原色/异色可能大小不一致）
+4. `node tools/build-manifest.js` 重建缩略图清单，开 `tools/contact-sheet.html` 审尺寸
+5. `node tools/check-sprite-boxes.js` 检查同一宠物各版本缩放是否一致（应全为 OK）
+6. `npm test` 必须过（会校验每只都有成名招式和 SD 变体）
 
 ## 窗口尺寸规则
 
@@ -47,7 +49,9 @@ Electron 桌面电子宠物（宝可梦）。透明置顶窗口，桌面漫游�
 - 风妖精（0.7m）= 150 是基准最小单位
 - 个别宠物用 `WIN_SIZE_OVERRIDES` 覆盖（如 `gengar: 150`），优先于公式
 - 切换宠物时主进程 `setBounds` 改窗口尺寸（底边中心锚定，由扔球演出掩盖跳变）
-- 渲染层 sprite 归一化：测首帧非透明包围盒，以风妖精内容占比为基准等比缩放，水平居中 + 底边对齐
+- 渲染层 sprite 归一化：查 `sprite-boxes.js` 里各 GIF 的**全帧并集**包围盒，以风妖精内容占比为基准等比缩放，水平居中 + 底边对齐
+  - 不能用首帧现测：同一宠物的原色/异色 GIF 是同一段动画但循环起点可能不同（帕奇利兹 SD 就是原色首帧尾巴张开、异色首帧尾巴收拢），只测首帧会让两版缩放差一倍
+  - 清单缺项时才回退首帧测量（结果可能不一致，所以新加素材必须重跑 `build-sprite-boxes.js`）
 
 ## 右键菜单结构
 
