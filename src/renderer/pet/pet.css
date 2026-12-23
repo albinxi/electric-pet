@@ -1,0 +1,242 @@
+/* pet.css — 宠物舞台样式（水墨小狐 sprite + 状态滤镜） */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#stage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+.hidden { display: none !important; }
+
+/* ---------- 宠物本体 ---------- */
+
+#pet {
+  position: absolute;
+  left: 50%;
+  bottom: 2%; /* 内容已按包围盒底对齐，容器尽量贴窗底（= 屏幕工作区底） */
+  width: 75%; /* 窗口 150px 时本体约 112px；四周少量留白 */
+  aspect-ratio: 1;
+  transform: translateX(-50%);
+  cursor: grab;
+  animation: idle-bob 2.4s ease-in-out infinite;
+}
+
+#pet.facing-left #sprite { transform: scaleX(-1); }
+
+#pet.walking { animation: walk-bounce 0.45s ease-in-out infinite; }
+#pet.walking #sprite { animation: walk-tilt 0.9s ease-in-out infinite; }
+
+/* 行走时身体轻微前倾摆动（程序化动画，参考 Konqi-Pet 的变换生成） */
+@keyframes walk-tilt {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+#pet.facing-left.walking #sprite { animation: walk-tilt-flip 0.9s ease-in-out infinite; }
+@keyframes walk-tilt-flip {
+  0%, 100% { transform: scaleX(-1) rotate(-3deg); }
+  50% { transform: scaleX(-1) rotate(3deg); }
+}
+
+/* 爬墙：贴边立起 */
+#pet.climbing #sprite { transform: rotate(-8deg); }
+#pet.facing-left.climbing #sprite { transform: scaleX(-1) rotate(-8deg); }
+
+/* 顶部悬挂：倒挂摇晃 */
+#pet.hanging { animation: hang-sway 2s ease-in-out infinite; }
+#pet.hanging #sprite { transform: scaleY(-1); }
+@keyframes hang-sway {
+  0%, 100% { transform: translateX(-50%) rotate(-4deg); }
+  50% { transform: translateX(-50%) rotate(4deg); }
+}
+
+/* 落地压扁回弹 */
+#pet.land #sprite { animation: land-squash 0.35s ease-out; }
+@keyframes land-squash {
+  0% { transform: scale(1.15, 0.75); }
+  60% { transform: scale(0.95, 1.08); }
+  100% { transform: scale(1, 1); }
+}
+
+#sprite {
+  position: absolute; /* 尺寸归一化时按内容包围盒计算 left/top，统一站位 */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  transition: filter 0.4s;
+}
+
+@keyframes idle-bob {
+  0%, 100% { margin-bottom: 0; }
+  50% { margin-bottom: 6px; }
+}
+
+@keyframes walk-bounce {
+  0%, 100% { margin-bottom: 0; }
+  50% { margin-bottom: 10px; }
+}
+
+/* 摸头：开心跳一下 */
+#pet.petted { animation: petted-hop 0.6s ease-in-out; }
+@keyframes petted-hop {
+  0%, 100% { margin-bottom: 0; }
+  40% { margin-bottom: 14px; }
+}
+
+/* 施法时左右蓄力摇晃 */
+#pet.casting { animation: cast-shake 0.4s ease-in-out infinite; }
+@keyframes cast-shake {
+  0%, 100% { margin-left: 0; }
+  25% { margin-left: -3px; }
+  75% { margin-left: 3px; }
+}
+
+/* ---------- 成名招式特效（#skill-fx，class 即属性名） ---------- */
+
+#skill-fx {
+  position: absolute;
+  inset: -25%;
+  pointer-events: none;
+}
+
+/* ---------- 成名招式通用特效（typed：只有弹丸飞出，无背景光环、无文字） ---------- */
+
+/* 属性配色（--c1 光环 / --c2 弹丸） */
+#skill-fx.ghost    { --c1: rgba(150, 80, 255, 0.85); --c2: #7b2fe0; }
+#skill-fx.fire     { --c1: rgba(255, 140, 40, 0.9);  --c2: #ff6a00; }
+#skill-fx.electric { --c1: rgba(255, 230, 70, 0.9);  --c2: #ffd700; }
+#skill-fx.water    { --c1: rgba(80, 170, 255, 0.85); --c2: #2f8fe0; }
+#skill-fx.grass    { --c1: rgba(120, 210, 90, 0.85); --c2: #4caf50; }
+#skill-fx.ice      { --c1: rgba(160, 230, 255, 0.9); --c2: #7fd4f0; }
+#skill-fx.psychic  { --c1: rgba(255, 100, 180, 0.85);--c2: #f0559a; }
+#skill-fx.dark     { --c1: rgba(90, 70, 110, 0.9);   --c2: #3a2a4a; }
+#skill-fx.fairy    { --c1: rgba(255, 170, 220, 0.9); --c2: #ff9fd0; }
+#skill-fx.steel    { --c1: rgba(190, 200, 215, 0.9); --c2: #96a5b5; }
+#skill-fx.fighting { --c1: rgba(220, 90, 50, 0.9);   --c2: #c03a20; }
+#skill-fx.bug      { --c1: rgba(170, 200, 60, 0.9);  --c2: #8fb030; }
+#skill-fx.poison   { --c1: rgba(170, 90, 200, 0.85); --c2: #9040b0; }
+#skill-fx.dragon   { --c1: rgba(110, 90, 240, 0.9);  --c2: #5a3fe0; }
+#skill-fx.normal   { --c1: rgba(200, 200, 190, 0.9); --c2: #a8a898; }
+#skill-fx.sleep    { --c1: rgba(180, 140, 255, 0.7); --c2: #b49fe0; }
+
+/* 弹丸：向右上方飞出（无背景光环） */
+#skill-fx.ghost::after, #skill-fx.fire::after, #skill-fx.electric::after,
+#skill-fx.water::after, #skill-fx.grass::after, #skill-fx.ice::after,
+#skill-fx.psychic::after, #skill-fx.dark::after, #skill-fx.fairy::after,
+#skill-fx.steel::after, #skill-fx.fighting::after, #skill-fx.bug::after,
+#skill-fx.poison::after, #skill-fx.dragon::after, #skill-fx.normal::after,
+#skill-fx.sleep::after {
+  content: '';
+  position: absolute;
+  left: 55%;
+  top: 40%;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff, var(--c2) 55%);
+  box-shadow: 0 0 14px 4px var(--c1);
+  animation: fx-shot 1.4s ease-in 0.5s forwards;
+  opacity: 0;
+}
+@keyframes fx-shot {
+  0% { transform: translate(0, 0) scale(0.4); opacity: 0; }
+  15% { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(200%, -160%) scale(1.8); opacity: 0; }
+}
+
+/* ---------- 切换宠物演出：精灵球收回 / 扔出（无红光） ---------- */
+
+/* 收回：宠物压缩消失 */
+#pet.recalling #sprite {
+  animation: recall-shrink 0.45s ease-in forwards;
+}
+@keyframes recall-shrink {
+  0% { transform: scale(1); filter: none; opacity: 1; }
+  40% { filter: brightness(1.4); opacity: 1; }
+  100% { transform: scale(0.05, 0.3); filter: brightness(2); opacity: 0; }
+}
+#pet.facing-left.recalling #sprite { animation-name: recall-shrink-flip; }
+@keyframes recall-shrink-flip {
+  0% { transform: scaleX(-1); filter: none; opacity: 1; }
+  40% { filter: brightness(1.4); opacity: 1; }
+  100% { transform: scaleX(-1) scale(0.05, 0.3); filter: brightness(2); opacity: 0; }
+}
+
+/* 放出：从光束中展开 */
+#pet.releasing #sprite {
+  animation: release-grow 0.4s ease-out;
+}
+@keyframes release-grow {
+  0% { transform: scale(0.1, 0.4); filter: brightness(3); opacity: 0; }
+  60% { transform: scale(1.08); filter: brightness(1.6); opacity: 1; }
+  100% { transform: scale(1); filter: none; opacity: 1; }
+}
+
+/* 精灵球共用定位 */
+#ball-official,
+#ball-gen4 {
+  position: absolute;
+  left: 50%;
+  bottom: 14%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  image-rendering: pixelated;
+}
+
+/* 官方红白球（PokéAPI items 静态 PNG） */
+#ball-official { width: 22%; }
+/* 扔出：抛物线飞入 + 旋转 + 落地弹跳 */
+#ball-official.thrown { animation: ball-toss 0.6s cubic-bezier(0.3, 0.6, 0.6, 1); }
+@keyframes ball-toss {
+  0% { transform: translate(90px, -160px) rotate(0deg); opacity: 0; }
+  15% { opacity: 1; }
+  70% { transform: translate(-50%, 0) rotate(-540deg); }
+  85% { transform: translate(-50%, -14px) rotate(-540deg); }
+  100% { transform: translate(-50%, 0) rotate(-540deg); }
+}
+/* 静置微闪 */
+#ball-official.idle { animation: ball-idle-glint 0.5s ease-in-out; }
+@keyframes ball-idle-glint {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.5); }
+}
+
+/* 四代风格球（Anarlaurendil spritesheet 扔出 4 帧，CC-BY） */
+#ball-gen4 {
+  width: 64px;
+  height: 64px;
+  background-image: url('../../../assets/sprites/pokeball-gen4-throw.png');
+  background-size: 64px 256px;
+  background-position: 0 -192px; /* 默认停在落地帧 */
+  transform: translateX(-50%) scale(0.9);
+}
+/* 扔出：4 帧逐帧播放（下落拖影 → 落地弹跳） */
+#ball-gen4.thrown {
+  animation:
+    gen4-frames 0.45s steps(1) forwards,
+    gen4-drop 0.45s ease-in forwards;
+}
+@keyframes gen4-frames {
+  0% { background-position: 0 0; }
+  34% { background-position: 0 -64px; }
+  67% { background-position: 0 -128px; }
+  100% { background-position: 0 -192px; }
+}
+@keyframes gen4-drop {
+  0% { transform: translate(30px, -120px) scale(0.9); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translate(-50%, 0) scale(0.9); }
+}

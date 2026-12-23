@@ -1,0 +1,25 @@
+sd nidoran-f nidoran-f-sd-shiny.gif
+cry nidoran-f
+sd nidorino nidorino-sd-back-shiny.gif
+cry nidoran-m
+sd geodude geodude-sd-shiny.gif
+sd dodrio dodrio-sd-back.gif
+cry mr-mime
+sd hoppip hoppip-sd-back-shiny.gif
+sd wooper wooper-sd-back-shiny.gif
+cry ho-oh
+sd makuhita makuhita-sd-back-shiny.gif
+sd sableye sableye-sd-shiny.gif
+sd manectric manectric-sd-back-shiny.gif
+sd camerupt camerupt-sd-shiny.gif
+sd kecleon kecleon-sd-back-shiny.gif
+sd registeel registeel-sd-back.gif
+sd bastiodon bastiodon-sd-back-shiny.gif
+sd buneary buneary-sd-back.gif
+sd gible gible-sd-back.gif
+cry mime-jr
+sd lumineon lumineon-sd-back-shiny.gif
+cry porygon-z
+sd regigigas regigigas-sd-back-shiny.gif
+sd sewaddle sewaddle-sd-back-shiny.gif
+sd lilligant lilligant-sd-back.gif

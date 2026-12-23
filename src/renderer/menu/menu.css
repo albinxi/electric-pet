@@ -1,0 +1,137 @@
+/* menu.css — 图鉴风格右键菜单（黑色版：深底 + 红色点缀） */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { width: 100%; height: 100%; overflow: hidden; }
+
+body {
+  font-family: 'Courier New', 'SimSun', monospace;
+  font-weight: bold;
+  background: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  display: flex;
+  gap: 8px;
+}
+
+/* 子菜单在左（菜单整体在宠物左侧）时反转排列 */
+body.fly-left { flex-direction: row-reverse; }
+
+/* 面板共用 */
+#pokedex,
+#flyout {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #1b1b21;
+  border: 1px solid #34343e;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+#pokedex { width: 224px; flex: none; }
+#flyout { width: 320px; flex: none; }
+#flyout.hidden { display: none; }
+
+/* 顶部：细红条 + 标题行 */
+#dex-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px 8px;
+  border-bottom: 1px solid #2c2c36;
+  position: relative;
+}
+#dex-header::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: #e03828;
+  border-radius: 12px 12px 0 0;
+}
+.dex-light {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff, #e03828 65%, #a01808);
+  border: 1.5px solid #5a2824;
+  flex: none;
+}
+#dex-title {
+  color: #6a6a78;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+/* 当前宠物摘要行 */
+#pet-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 8px 12px;
+  background: #22222a;
+  border-bottom: 1px solid #2c2c36;
+}
+#pet-name { font-size: 14px; color: #e8e4de; letter-spacing: 1px; }
+
+/* 菜单列表 */
+#menu-list, #flyout .fly-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 6px;
+}
+#menu-list::-webkit-scrollbar, #flyout .fly-list::-webkit-scrollbar { width: 5px; }
+#menu-list::-webkit-scrollbar-thumb, #flyout .fly-list::-webkit-scrollbar-thumb {
+  background: #3c3c48; border-radius: 3px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 7px 10px;
+  font-size: 13px;
+  color: #c8c4bc;
+  border-radius: 8px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+.item:hover {
+  background: #3a2226;
+  color: #ff6a58;
+}
+.item .arrow { margin-left: auto; font-size: 10px; color: #6a6a78; }
+.item:hover .arrow { color: #ff6a58; }
+.item .check { margin-left: auto; color: #e03828; }
+
+/* 侧弹子菜单标题 */
+#flyout .fly-title {
+  padding: 10px 12px 8px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #c8c4bc;
+  border-bottom: 1px solid #2c2c36;
+  position: relative;
+}
+#flyout .fly-title::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: #e03828;
+  border-radius: 12px 12px 0 0;
+}
+
+/* 当前选中宠物标记 */
+.item.current::after {
+  content: '●';
+  margin-left: auto;
+  color: #e03828;
+  font-size: 9px;
+}
+
+.separator {
+  height: 1px;
+  margin: 5px 10px;
+  background: #2c2c36;
+}

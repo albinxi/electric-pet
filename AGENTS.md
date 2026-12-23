@@ -1,0 +1,68 @@
+# Electric.Pet
+
+Electron 桌面电子宠物（宝可梦）。透明置顶窗口，桌面漫游，右键图鉴菜单切换宠物。
+
+## 运行
+
+- `npm start` 启动；`npm test` 跑 `test/pet-state.test.js`
+- 存档：`%APPDATA%\electric-pet\pet-save.json`（只存 character / shiny / ballStyle）
+- 不是 git 仓库；改动直接生效，重启 Electron 验证
+
+## 小精灵素材规则（必须遵守）
+
+每只小精灵有 **两个版本**，每个版本 **4 张 GIF**：
+
+| 版本 | 目录 | 来源 |
+| --- | --- | --- |
+| 官方（五代 BW 像素） | `assets/sprites/<name>/` | PokéAPI sprites |
+| SD（Showdown 战斗待机） | `assets/sprites/<name>-sd/` | Smogon Showdown |
+
+每个目录下 4 张，命名固定：
+
+```
+<base>-anim.gif        正面（原色）
+<base>-shiny.gif       正面（异色）
+<base>-back.gif        背面（原色）
+<base>-back-shiny.gif  背面（异色）
+```
+
+- 官方版 `<base>` = 英文名（如 `gengar`）；SD 版 `<base>` = 英文名 + `-sd`（如 `gengar-sd`）
+- 叫声：`assets/cries/<name>.mp3`（Showdown cries，英文名命名；SD 版共用原色叫声，摸头时播放）
+- 缺帧处理：官方五代某帧 404 时，用同代静态 PNG 补（保持文件名不变）
+- 下载脚本在 `tools/fetch-*.ps1`（PowerShell 5.1 需 `Add-Type -AssemblyName System.Net.Http` + TLS12，图源 jsdelivr 镜像）
+
+## 添加新小精灵的步骤
+
+1. `src/main/pet-state.js`：
+   - `CHARACTERS` 加 `{ name: '中文名', type: '系别', bases: ['<name>'], anim: true }`（SD 条目程序自动生成，不用手写）
+   - `SIGNATURE_MOVES` 加成名招式 `{ name: '招式名', fx: '<属性>' }`（fx 对应 pet.css 的 15 种属性特效 class）
+   - `HEIGHTS` 加官方图鉴身高（米）
+2. 跑 `tools/fetch-*.ps1` 下载 8 张图 + 叫声（参照 `fetch-gen2-batch.ps1`）
+3. `node tools/build-manifest.js` 重建缩略图清单，开 `tools/contact-sheet.html` 审尺寸
+4. `npm test` 必须过（会校验每只都有成名招式和 SD 变体）
+
+## 窗口尺寸规则
+
+- 窗口边长随宠物体型变化：`winSizeOf(height)` = `150 × √(身高 ÷ 0.7)`，最小 120、最大 280，取整 10
+- 风妖精（0.7m）= 150 是基准最小单位
+- 个别宠物用 `WIN_SIZE_OVERRIDES` 覆盖（如 `gengar: 150`），优先于公式
+- 切换宠物时主进程 `setBounds` 改窗口尺寸（底边中心锚定，由扔球演出掩盖跳变）
+- 渲染层 sprite 归一化：测首帧非透明包围盒，以风妖精内容占比为基准等比缩放，水平居中 + 底边对齐
+
+## 右键菜单结构
+
+```
+主面板（黑色主题）
+├── 切换宠物 ▶ → 系别列表 ▶ → 官方 / SD ▶ → 小精灵列表（SD 版名字不带 SD 后缀）
+├── 异色 ✓
+├── 精灵球样式 ▶ → 官方红白球 / 四代风格
+├── 暂停漫游 / 恢复漫游
+└── 退出
+```
+
+## 代码边界
+
+- 养成系统（投喂/沐浴/心情/睡觉/进化）**已移除**，不要加回
+- 技能演出：只有属性弹丸特效，无背景光环、无头顶文字
+- 切换演出：无红光（收回是白色压缩，放出是白光展开）
+- 用户偏好：简洁、不要边框/背景特效、不要颜色滤镜、不要无意义晃动
