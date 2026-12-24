@@ -37,8 +37,11 @@ const DEFAULT_MOVES = {
 };
 
 const added = [];
+// 注意：pet-state require 时会合并旧 pokedex-data，所以要用「不在旧生成表里」来识别手写条目，
+// 否则重跑会把所有生成条目误判为已有而清空
+const generated = require('../src/main/pokedex-data').CHARACTERS;
 for (const e of entries) {
-  if (pet.CHARACTERS[e.name]) continue; // 已有 78 只跳过
+  if (pet.CHARACTERS[e.name] && !generated[e.name]) continue; // 手写已有的跳过
   added.push(e);
 }
 

@@ -118,6 +118,7 @@ function menuData() {
   const byType = new Map();
   // 双属性：一只可进多个系别组（如波波同时进「一般」和「飞行」）
   for (const [id, ch] of Object.entries(pet.CHARACTERS)) {
+    if (ch.type === '特别') continue; // 特别嘉宾不进系别分组
     for (const t of ch.types || [ch.type]) {
       if (!byType.has(t)) byType.set(t, []);
       byType.get(t).push({ id, name: ch.name });
@@ -132,6 +133,7 @@ function menuData() {
     groups: types.map((t) => ({ type: t, chars: byType.get(t) })),
     roaming,
     side: menuSide, // 子菜单飞出方向：菜单在宠物右侧则向右飞，反之向左
+    ballStyles: pet.BALL_STYLES,
   };
 }
 
@@ -385,9 +387,9 @@ function toggleShiny() {
   broadcast();
 }
 
-/** 精灵球样式：official 官方红白球 / gen4 四代风格 */
+/** 精灵球样式（pet.BALL_STYLES 之一） */
 function setBallStyle(style) {
-  if (state.ballStyle === style) return;
+  if (!pet.isBallStyle(style) || state.ballStyle === style) return;
   state.ballStyle = style;
   saveState(state);
   broadcast();

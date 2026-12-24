@@ -1,29 +1,99 @@
 {
-  "mimikyu": ["幽灵", "妖精"],
-  "sylveon": ["妖精"],
-  "aegislash": ["钢", "幽灵"],
-  "litten": ["火"],
-  "tapukoko": ["电", "妖精"],
-  "tapulele": ["超能力", "妖精"],
-  "tapubulu": ["草", "妖精"],
-  "tapufini": ["水", "妖精"],
-  "buzzwole": ["虫", "格斗"],
-  "kartana": ["草", "钢"],
-  "pheromosa": ["虫", "格斗"],
-  "magearna": ["钢", "妖精"],
-  "sinistea": ["幽灵"],
-  "polteageist": ["幽灵"],
-  "sirfetchd": ["格斗"],
-  "dragapult": ["龙", "幽灵"],
-  "chespin": ["草"],
-  "fennekin": ["火"],
-  "froakie": ["水"],
-  "rowlet": ["草", "飞行"],
-  "popplio": ["水"],
-  "grookey": ["草"],
-  "scorbunny": ["火"],
-  "sobble": ["水"],
-  "sprigatito": ["草"],
-  "fuecoco": ["火"],
-  "quaxly": ["水"]
+  "mimikyu": [
+    "幽灵",
+    "妖精"
+  ],
+  "sylveon": [
+    "妖精"
+  ],
+  "aegislash": [
+    "钢",
+    "幽灵"
+  ],
+  "litten": [
+    "火"
+  ],
+  "tapukoko": [
+    "电",
+    "妖精"
+  ],
+  "tapulele": [
+    "超能力",
+    "妖精"
+  ],
+  "tapubulu": [
+    "草",
+    "妖精"
+  ],
+  "tapufini": [
+    "水",
+    "妖精"
+  ],
+  "buzzwole": [
+    "虫",
+    "格斗"
+  ],
+  "kartana": [
+    "草",
+    "钢"
+  ],
+  "pheromosa": [
+    "虫",
+    "格斗"
+  ],
+  "magearna": [
+    "钢",
+    "妖精"
+  ],
+  "sinistea": [
+    "幽灵"
+  ],
+  "polteageist": [
+    "幽灵"
+  ],
+  "sirfetchd": [
+    "格斗"
+  ],
+  "dragapult": [
+    "龙",
+    "幽灵"
+  ],
+  "chespin": [
+    "草"
+  ],
+  "fennekin": [
+    "火"
+  ],
+  "froakie": [
+    "水"
+  ],
+  "rowlet": [
+    "草",
+    "飞行"
+  ],
+  "popplio": [
+    "水"
+  ],
+  "grookey": [
+    "草"
+  ],
+  "scorbunny": [
+    "火"
+  ],
+  "sobble": [
+    "水"
+  ],
+  "sprigatito": [
+    "草"
+  ],
+  "fuecoco": [
+    "火"
+  ],
+  "quaxly": [
+    "水"
+  ],
+  "gholdengo": [
+    "钢",
+    "幽灵"
+  ]
 }

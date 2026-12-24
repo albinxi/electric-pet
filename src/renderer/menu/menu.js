@@ -49,7 +49,7 @@ function openFlyout(title) {
 
 /** 切换宠物：一级飞出系别列表，点系别再飞出 官方/SD，最后飞出该版本小精灵 */
 function openTypeFlyout() {
-  const list = openFlyout('切换宠物');
+  const list = openFlyout('宠物小精灵');
   for (const group of DATA.groups) {
     addItem(list, `${group.type}系`, () => openEditionFlyout(group), { arrow: '▶' });
   }
@@ -80,14 +80,24 @@ function openPetFlyout(group, edition) {
   }
 }
 
-/** 精灵球样式 */
+/** 精灵球样式（列表由主进程 BALL_STYLES 提供） */
 function openBallFlyout() {
   const list = openFlyout('精灵球样式');
-  addItem(list, '官方红白球', () => act({ kind: 'ballStyle', style: 'official' }), {
-    check: DATA.snap.ballStyle !== 'gen4',
+  for (const b of DATA.ballStyles || []) {
+    addItem(list, b.name, () => act({ kind: 'ballStyle', style: b.id }), {
+      check: DATA.snap.ballStyle === b.id,
+    });
+  }
+}
+
+/** 哆啦A梦（特别嘉宾）：飞出站立/飞行两个版本 */
+function openDoraemonFlyout() {
+  const list = openFlyout('哆啦A梦');
+  addItem(list, '站立', () => act({ kind: 'switch', id: 'doraemon' }), {
+    current: DATA.snap.character === 'doraemon' || DATA.snap.character === 'doraemon-sd',
   });
-  addItem(list, '四代风格', () => act({ kind: 'ballStyle', style: 'gen4' }), {
-    check: DATA.snap.ballStyle === 'gen4',
+  addItem(list, '飞行（竹蜻蜓）', () => act({ kind: 'switch', id: 'doraemon-fly' }), {
+    current: DATA.snap.character === 'doraemon-fly' || DATA.snap.character === 'doraemon-fly-sd',
   });
 }
 
@@ -101,7 +111,9 @@ function render(data) {
   listEl.innerHTML = '';
   closeFlyout();
 
-  addItem(listEl, '切换宠物', openTypeFlyout, { arrow: '▶' });
+  addItem(listEl, '宠物小精灵', openTypeFlyout, { arrow: '▶' });
+  // 特别嘉宾：直接切换，不进图鉴系别分组
+  addItem(listEl, '哆啦A梦', openDoraemonFlyout, { arrow: '▶' });
 
   listEl.appendChild(el('div', 'separator'));
   addItem(listEl, '异色', () => act({ kind: 'shiny' }), { check: snap.shiny });

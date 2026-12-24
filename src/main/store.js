@@ -18,7 +18,7 @@ function loadState() {
     return {
       character: pet.CHARACTERS[saved.character] ? saved.character : base.character,
       shiny: !!saved.shiny,
-      ballStyle: saved.ballStyle === 'gen4' ? 'gen4' : base.ballStyle,
+      ballStyle: pet.isBallStyle(saved.ballStyle) ? saved.ballStyle : base.ballStyle,
     };
   }
   return pet.createInitialState();

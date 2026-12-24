@@ -28,6 +28,8 @@ Electron 桌面电子宠物（宝可梦）。透明置顶窗口，桌面漫游�
 
 - 官方版 `<base>` = 英文名（如 `gengar`）；SD 版 `<base>` = 英文名 + `-sd`（如 `gengar-sd`）
 - 叫声：`assets/cries/<name>.mp3`（Showdown cries，英文名命名；SD 版共用原色叫声，摸头时播放）
+- 精灵球：`assets/balls/<id>.png`（PokeAPI items 道具图标，`tools/fetch-balls.js`；`pet-state.js` 的 `BALL_STYLES` 登记中文名，official/gen4 是特殊样式不走该目录）
+- HOME 立绘：`assets/art/<id>.png`（Pokémon HOME 高清图，`tools/fetch-home-art.js`，图鉴面板大图用）
 - 缺帧处理：官方五代某帧 404 时，用同代静态 PNG 补（保持文件名不变）
 - 下载脚本在 `tools/fetch-*.ps1`（PowerShell 5.1 需 `Add-Type -AssemblyName System.Net.Http` + TLS12，图源 jsdelivr 镜像）
 
@@ -57,9 +59,10 @@ Electron 桌面电子宠物（宝可梦）。透明置顶窗口，桌面漫游�
 
 ```
 主面板（黑色主题）
-├── 切换宠物 ▶ → 系别列表 ▶ → 官方 / SD ▶ → 小精灵列表（SD 版名字不带 SD 后缀）
+├── 宠物小精灵 ▶ → 系别列表 ▶ → 官方 / SD ▶ → 小精灵列表（SD 版名字不带 SD 后缀）
+├── 哆啦A梦（特别嘉宾，直接切换；不进系别分组）
 ├── 异色 ✓
-├── 精灵球样式 ▶ → 官方红白球 / 四代风格
+├── 精灵球样式 ▶ → 30 种（官方红白球 / 四代风格 / 28 种道具球）
 ├── 暂停漫游 / 恢复漫游
 └── 退出
 ```

@@ -46,7 +46,7 @@ let currentBehavior = 'idle';
 let switching = false; // 切换宠物演出中：冻结 sprite 切换
 let turning = false; // 转身演出中（背面 GIF 短暂展示）
 let turnTimer = null;
-let ballStyle = 'official'; // 精灵球样式：official 官方红白球 / gen4 四代风格
+let ballStyle = 'official'; // 精灵球样式：official / gen4 / assets/balls 里的道具球 id
 let initialized = false; // 首个快照到达前不做切换演出
 let walkCycleTimer = null; // 行走转身循环（正面/背面交替）
 
@@ -183,9 +183,13 @@ function applySprite() {
   setSpriteSrc(pickSprite());
 }
 
-/** 当前精灵球元素（按样式二选一） */
+/** 当前精灵球元素：gen4 有序列图 div，其余样式共用 <img>（按样式换 src） */
 function ballEl() {
-  return ballStyle === 'gen4' ? ballGen4El : ballOfficialEl;
+  if (ballStyle === 'gen4') return ballGen4El;
+  ballOfficialEl.src = ballStyle === 'official'
+    ? '../../../assets/sprites/pokeball.png'
+    : `../../../assets/balls/${ballStyle}.png`;
+  return ballOfficialEl;
 }
 
 /** 切换宠物演出：旧宠物压缩进球 → 精灵球合上 → 扔出新球 → 白光放出新宠物（无红光） */
@@ -251,7 +255,7 @@ function playCry() {
 }
 
 function render(snap) {
-  ballStyle = snap.ballStyle === 'gen4' ? 'gen4' : 'official';
+  ballStyle = snap.ballStyle || 'official';
 
   // 切换宠物或异色开关变化时重建 sprite 映射
   if (snap.character !== currentCharacter) {

@@ -26,6 +26,10 @@ const CHARACTERS = {
   mew:        { name: '梦幻',     type: '超能力', bases: ['mew'],        anim: true },
   weezing:    { name: '双蛋瓦斯', type: '毒',     bases: ['weezing'],    anim: true },
   mimikyu:    { name: '迷你丘',   type: '幽灵',   bases: ['mimikyu'],    anim: true },
+  gholdengo:  { name: '赛富豪',   type: '钢',     bases: ['gholdengo'],  anim: true },
+  // 特别嘉宾（非宝可梦，素材为粉丝二创透明 GIF，四张图内容相同）
+  doraemon:     { name: '哆啦A梦',       type: '特别', bases: ['doraemon'],     anim: true },
+  'doraemon-fly': { name: '哆啦A梦（飞行）', type: '特别', bases: ['doraemon-fly'], anim: true },
   // 伊布家族
   eevee:    { name: '伊布',     type: '一般',   bases: ['eevee'],    anim: true },
   vaporeon: { name: '水伊布',   type: '水',     bases: ['vaporeon'], anim: true },
@@ -101,8 +105,9 @@ const CHARACTERS = {
 
 // 官方图鉴身高（米）：渲染层以此为相对大小依据（风妖精 0.7m = 最小单位 1.0）
 const HEIGHTS = {
+  doraemon: 1.29, // 官方设定 129.3cm
   gengar: 1.5, gastly: 1.3, charizard: 1.7, charmander: 0.6, butterfree: 1.1,
-  pikachu: 0.4, snorlax: 2.1, mew: 0.4, weezing: 1.2, mimikyu: 0.2,
+  pikachu: 0.4, snorlax: 2.1, mew: 0.4, weezing: 1.2, mimikyu: 0.2, gholdengo: 1.2,
   eevee: 0.3, vaporeon: 1.0, jolteon: 0.8, flareon: 0.9, espeon: 0.9,
   umbreon: 1.0, leafeon: 1.0, glaceon: 0.8, sylveon: 1.0,
   togepi: 0.3, whimsicott: 0.7, plusle: 0.4, minun: 0.4, chimecho: 0.6,
@@ -123,6 +128,8 @@ const HEIGHTS = {
 
 // 成名招式：fx 对应渲染层特效 class（按属性通用演出）
 const SIGNATURE_MOVES = {
+  doraemon: { name: '任意门', fx: 'psychic' },
+  'doraemon-fly': { name: '竹蜻蜓', fx: 'normal' },
   gengar: { name: '暗影球', fx: 'ghost' },
   gastly: { name: '黑夜魔影', fx: 'ghost' },
   charizard: { name: '喷射火焰', fx: 'fire' },
@@ -133,6 +140,7 @@ const SIGNATURE_MOVES = {
   mew: { name: '精神强念', fx: 'psychic' },
   weezing: { name: '污泥炸弹', fx: 'poison' },
   mimikyu: { name: '嬉闹', fx: 'fairy' },
+  gholdengo: { name: '淘金潮', fx: 'steel' },
   eevee: { name: '电光一闪', fx: 'normal' },
   vaporeon: { name: '水炮', fx: 'water' },
   jolteon: { name: '打雷', fx: 'electric' },
@@ -261,11 +269,51 @@ function characterOf(state) {
   };
 }
 
+// 精灵球样式：official 官方红白球（pokeball.png）/ gen4 四代风格（投掷序列图）
+// 其余为 PokeAPI items 道具图标（assets/balls/<id>.png，tools/fetch-balls.js 下载）
+const BALL_STYLES = [
+  { id: 'official', name: '官方红白球' },
+  { id: 'gen4', name: '四代风格' },
+  { id: 'poke-ball', name: '精灵球' },
+  { id: 'great-ball', name: '超级球' },
+  { id: 'ultra-ball', name: '高级球' },
+  { id: 'master-ball', name: '大师球' },
+  { id: 'safari-ball', name: '狩猎球' },
+  { id: 'fast-ball', name: '速度球' },
+  { id: 'level-ball', name: '等级球' },
+  { id: 'lure-ball', name: '诱饵球' },
+  { id: 'heavy-ball', name: '沉重球' },
+  { id: 'love-ball', name: '爱心球' },
+  { id: 'friend-ball', name: '友友球' },
+  { id: 'moon-ball', name: '月亮球' },
+  { id: 'sport-ball', name: '竞赛球' },
+  { id: 'net-ball', name: '捕网球' },
+  { id: 'dive-ball', name: '潜水球' },
+  { id: 'nest-ball', name: '巢穴球' },
+  { id: 'repeat-ball', name: '重复球' },
+  { id: 'timer-ball', name: '计时球' },
+  { id: 'luxury-ball', name: '豪华球' },
+  { id: 'premier-ball', name: '纪念球' },
+  { id: 'dusk-ball', name: '黑暗球' },
+  { id: 'heal-ball', name: '治愈球' },
+  { id: 'quick-ball', name: '先机球' },
+  { id: 'cherish-ball', name: '贵重球' },
+  { id: 'park-ball', name: '公园球' },
+  { id: 'dream-ball', name: '梦境球' },
+  { id: 'beast-ball', name: '究极球' },
+  { id: 'strange-ball', name: '奇异球' },
+];
+const BALL_STYLE_IDS = new Set(BALL_STYLES.map((b) => b.id));
+
+function isBallStyle(s) {
+  return BALL_STYLE_IDS.has(s);
+}
+
 function createInitialState() {
   return {
     character: DEFAULT_CHARACTER,
     shiny: false, // 异色开关：true 时展示异色 GIF
-    ballStyle: 'official', // 精灵球样式：official 官方红白球 / gen4 四代风格
+    ballStyle: 'official', // 精灵球样式，见 BALL_STYLES
   };
 }
 
@@ -280,7 +328,7 @@ function snapshot(state) {
     height: ch.height, // 官方图鉴身高（米）
     winSize: ch.winSize, // 该宠物的窗口边长（px），主进程据此 resize
     shiny: !!state.shiny,
-    ballStyle: state.ballStyle === 'gen4' ? 'gen4' : 'official',
+    ballStyle: isBallStyle(state.ballStyle) ? state.ballStyle : 'official',
   };
 }
 
@@ -289,6 +337,8 @@ module.exports = {
   TYPE_ORDER,
   SIGNATURE_MOVES,
   HEIGHTS,
+  BALL_STYLES,
+  isBallStyle,
   winSizeOf,
   WIN_SIZE_OVERRIDES,
   WIN_SIZE_BASE,
