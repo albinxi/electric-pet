@@ -240,9 +240,20 @@ function applySpriteForce() {
 
 // ---------- 叫声（Showdown cries，摸头时播放） ----------
 const cryCache = new Map();
+function cryFileOf(character) {
+  const id = (character || '').replace(/-sd$/, '');
+  if (/^unown-/.test(id)) return 'unown';
+  if (/^pikachu-/.test(id)) return 'pikachu';
+  if (/^meowth-/.test(id)) return 'meowth';
+  if (id === 'greninja-ash') return 'greninja';
+  if (id === 'mimikyu-busted') return 'mimikyu';
+  if (id === 'magearna-original') return 'magearna';
+  return id;
+}
+
 function playCry() {
-  // 未知图腾 28 形态共用 unown.mp3
-  const name = (currentCharacter || '').replace(/-sd$/, '').replace(/^unown-.+$/, 'unown');
+  // 未知图腾 28 形态共用 unown.mp3；特殊时装共用本体叫声
+  const name = cryFileOf(currentCharacter);
   if (!name) return;
   let audio = cryCache.get(name);
   if (!audio) {

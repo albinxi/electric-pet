@@ -47,17 +47,21 @@ function openFlyout(title) {
   return list;
 }
 
+function groupLabel(type) {
+  return type === '特殊时装' ? type : `${type}系`;
+}
+
 /** 切换宠物：一级飞出系别列表，点系别再飞出 官方/SD，最后飞出该版本小精灵 */
 function openTypeFlyout() {
   const list = openFlyout('宠物小精灵');
   for (const group of DATA.groups) {
-    addItem(list, `${group.type}系`, () => openEditionFlyout(group), { arrow: '▶' });
+    addItem(list, groupLabel(group.type), () => openEditionFlyout(group), { arrow: '▶' });
   }
 }
 
 /** 版本选择：官方 / SD */
 function openEditionFlyout(group) {
-  const list = openFlyout(`${group.type}系`);
+  const list = openFlyout(groupLabel(group.type));
   addItem(list, '← 返回', openTypeFlyout);
   list.appendChild(el('div', 'separator'));
   addItem(list, '官方', () => openPetFlyout(group, 'official'), { arrow: '▶' });
@@ -65,7 +69,7 @@ function openEditionFlyout(group) {
 }
 
 function openPetFlyout(group, edition) {
-  const list = openFlyout(`${group.type}系 · ${edition === 'sd' ? 'SD' : '官方'}`);
+  const list = openFlyout(`${groupLabel(group.type)} · ${edition === 'sd' ? 'SD' : '官方'}`);
   addItem(list, '← 返回', () => openEditionFlyout(group));
   list.appendChild(el('div', 'separator'));
   const isSd = edition === 'sd';

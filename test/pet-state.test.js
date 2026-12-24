@@ -75,4 +75,22 @@ const pet = require('../src/main/pet-state');
   assert.strictEqual(pet.characterOf({ character: 'dragonite' }).skills[0].name, '神速');
 }
 
+// 特殊时装：只进「特殊时装」分组，且有 SD 变体
+{
+  const ids = [
+    'pikachu-rockstar', 'pikachu-popstar', 'pikachu-belle', 'pikachu-phd',
+    'pikachu-cosplay', 'pikachu-partner', 'pikachu-gmax',
+    'meowth-alola', 'meowth-galar', 'meowth-gmax',
+    'greninja-ash', 'mimikyu-busted', 'magearna-original', 'toxtricity',
+  ];
+  for (const id of ids) {
+    const ch = pet.CHARACTERS[id];
+    assert(ch, `${id} registered`);
+    assert.strictEqual(ch.type, '特殊时装', `${id} type`);
+    assert.deepStrictEqual(ch.types, ['特殊时装'], `${id} types`);
+    assert(pet.CHARACTERS[`${id}-sd`], `${id} has SD variant`);
+    assert.strictEqual(pet.CHARACTERS[`${id}-sd`].type, '特殊时装', `${id}-sd type`);
+  }
+}
+
 console.log('pet-state tests passed');

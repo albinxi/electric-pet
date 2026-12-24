@@ -9,6 +9,7 @@
 
 // 系别顺序（右键菜单按此分组）；「未知图腾」是伪系别，单独一组排在最后
 const TYPE_ORDER = [
+  '特殊时装',
   '一般', '火', '水', '电', '草', '冰', '格斗', '毒',
   '地面', '飞行', '超能力', '虫', '岩石', '幽灵', '龙', '恶', '钢', '妖精',
   '未知图腾',
@@ -223,6 +224,34 @@ Object.assign(SIGNATURE_MOVES, pokedexData.SIGNATURE_MOVES);
 const TYPES = pokedexData.TYPES || {};
 for (const [id, ch] of Object.entries(CHARACTERS)) {
   ch.types = TYPES[id] || [ch.type];
+}
+// 特殊时装：四向动态齐全的特殊形态，只进「特殊时装」分组（SD 条目随后自动生成）
+const COSTUME_FORMS = {
+  'pikachu-rockstar': { name: '摇滚皮卡丘', height: 0.4, move: { name: '十万伏特', fx: 'electric' } },
+  'pikachu-popstar': { name: '偶像皮卡丘', height: 0.4, move: { name: '十万伏特', fx: 'electric' } },
+  'pikachu-belle': { name: '贵妇皮卡丘', height: 0.4, move: { name: '十万伏特', fx: 'electric' } },
+  'pikachu-phd': { name: '博士皮卡丘', height: 0.4, move: { name: '十万伏特', fx: 'electric' } },
+  'pikachu-cosplay': { name: '换装皮卡丘', height: 0.4, move: { name: '十万伏特', fx: 'electric' } },
+  'pikachu-partner': { name: '搭档皮卡丘', height: 0.4, move: { name: '十万伏特', fx: 'electric' } },
+  'pikachu-gmax': { name: '超极巨化皮卡丘', height: 21.0, move: { name: '十万伏特', fx: 'electric' } },
+  'meowth-alola': { name: '阿罗拉喵喵', height: 0.4, move: { name: '聚宝功', fx: 'normal' } },
+  'meowth-galar': { name: '伽勒尔喵喵', height: 0.4, move: { name: '聚宝功', fx: 'normal' } },
+  'meowth-gmax': { name: '超极巨化喵喵', height: 33.0, move: { name: '聚宝功', fx: 'normal' } },
+  'greninja-ash': { name: '小智版甲贺忍蛙', height: 1.5, move: { name: '水手里剑', fx: 'water' } },
+  'mimikyu-busted': { name: '迷你丘（现形）', height: 0.2, move: { name: '嬉闹', fx: 'fairy' } },
+  'magearna-original': { name: '玛机雅娜（原色）', height: 1.0, move: { name: '加农光炮', fx: 'steel' } },
+  toxtricity: { name: '颤弦蝾螈', height: 1.6, move: { name: '过载放电', fx: 'electric' } },
+};
+for (const [id, form] of Object.entries(COSTUME_FORMS)) {
+  CHARACTERS[id] = {
+    name: form.name,
+    type: '特殊时装',
+    types: ['特殊时装'],
+    bases: [id],
+    anim: true,
+  };
+  HEIGHTS[id] = form.height;
+  SIGNATURE_MOVES[id] = form.move;
 }
 for (const [id, ch] of Object.entries(CHARACTERS)) {
   const sdId = `${id}-sd`;
