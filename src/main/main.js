@@ -12,6 +12,10 @@ const {
   nativeImage,
 } = require('electron');
 
+// 打包后 productName 是 Electric.Pet，存档目录仍用 electric-pet
+app.setName('electric-pet');
+if (process.platform === 'win32') app.setAppUserModelId('com.albinxi.electric-pet');
+
 const pet = require('./pet-state');
 const { loadState, saveState } = require('./store');
 
@@ -43,6 +47,7 @@ function createPetWindow() {
     resizable: false,
     skipTaskbar: true,
     hasShadow: false,
+    icon: path.join(__dirname, '..', '..', 'assets', 'icon.ico'),
     webPreferences: {
       preload: path.join(__dirname, '..', 'preload', 'preload.js'),
       contextIsolation: true,

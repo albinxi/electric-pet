@@ -1,0 +1,46 @@
+appId: com.albinxi.electric-pet
+productName: Electric.Pet
+copyright: Copyright © 2026 albinxi
+electronVersion: 33.4.11
+npmRebuild: false
+asar: true
+asarUnpack:
+  - assets/**/*
+directories:
+  # 输出到仓库外，避免编辑器锁住 app.asar 导致重打包失败
+  output: ../dev-tools/electric-pet-dist
+files:
+  - src/**/*
+  - assets/**/*
+  - package.json
+  - "!assets/art/**/*"
+win:
+  icon: assets/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: Electric.Pet-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Electric.Pet
+  uninstallDisplayName: Electric.Pet
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+mac:
+  icon: assets/icon-mac.png
+  category: public.app-category.entertainment
+  identity: null
+  target:
+    - target: zip
+      arch:
+        - arm64
+        - x64
+    - target: dmg
+      arch:
+        - arm64
+        - x64
+  artifactName: Electric.Pet-${version}-${arch}.${ext}
