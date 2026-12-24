@@ -116,9 +116,12 @@ function openMenu() {
 function menuData() {
   const snap = pet.snapshot(state);
   const byType = new Map();
+  // 双属性：一只可进多个系别组（如波波同时进「一般」和「飞行」）
   for (const [id, ch] of Object.entries(pet.CHARACTERS)) {
-    if (!byType.has(ch.type)) byType.set(ch.type, []);
-    byType.get(ch.type).push({ id, name: ch.name });
+    for (const t of ch.types || [ch.type]) {
+      if (!byType.has(t)) byType.set(t, []);
+      byType.get(t).push({ id, name: ch.name });
+    }
   }
   const types = [
     ...pet.TYPE_ORDER.filter((t) => byType.has(t)),

@@ -7,10 +7,11 @@
  * 只保留角色目录、异色开关、精灵球样式与成名招式。
  */
 
-// 系别顺序（右键菜单按此分组）
+// 系别顺序（右键菜单按此分组）；「未知图腾」是伪系别，单独一组排在最后
 const TYPE_ORDER = [
   '一般', '火', '水', '电', '草', '冰', '格斗', '毒',
   '地面', '飞行', '超能力', '虫', '岩石', '幽灵', '龙', '恶', '钢', '妖精',
+  '未知图腾',
 ];
 
 // 可切换宠物：显示名 + 系别 + sprite 前缀；anim: true 表示动态 GIF
@@ -210,12 +211,18 @@ const pokedexData = require('./pokedex-data');
 Object.assign(CHARACTERS, pokedexData.CHARACTERS);
 Object.assign(HEIGHTS, pokedexData.HEIGHTS);
 Object.assign(SIGNATURE_MOVES, pokedexData.SIGNATURE_MOVES);
+// 双属性：pokedex-data 的 TYPES 提供完整属性数组，挂到角色上（SD 条目复制）
+const TYPES = pokedexData.TYPES || {};
+for (const [id, ch] of Object.entries(CHARACTERS)) {
+  ch.types = TYPES[id] || [ch.type];
+}
 for (const [id, ch] of Object.entries(CHARACTERS)) {
   const sdId = `${id}-sd`;
   if (!CHARACTERS[sdId]) {
     CHARACTERS[sdId] = {
       name: `${ch.name}SD`,
       type: ch.type,
+      types: ch.types,
       bases: [`${ch.bases[0]}-sd`],
       anim: true,
     };

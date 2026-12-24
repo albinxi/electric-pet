@@ -237,7 +237,8 @@ function applySpriteForce() {
 // ---------- 叫声（Showdown cries，摸头时播放） ----------
 const cryCache = new Map();
 function playCry() {
-  const name = (currentCharacter || '').replace(/-sd$/, '');
+  // 未知图腾 28 形态共用 unown.mp3
+  const name = (currentCharacter || '').replace(/-sd$/, '').replace(/^unown-.+$/, 'unown');
   if (!name) return;
   let audio = cryCache.get(name);
   if (!audio) {

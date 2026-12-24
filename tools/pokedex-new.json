@@ -4,1406 +4,2369 @@
     "name": "bulbasaur",
     "zh": "妙蛙种子",
     "type": "草",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 2,
     "name": "ivysaur",
     "zh": "妙蛙草",
     "type": "草",
-    "height": 1
+    "height": 1,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 3,
     "name": "venusaur",
     "zh": "妙蛙花",
     "type": "草",
-    "height": 2
+    "height": 2,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 4,
     "name": "charmander",
     "zh": "小火龙",
     "type": "火",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 5,
     "name": "charmeleon",
     "zh": "火恐龙",
     "type": "火",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 6,
     "name": "charizard",
     "zh": "喷火龙",
     "type": "火",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "火",
+      "飞行"
+    ]
   },
   {
     "id": 7,
     "name": "squirtle",
     "zh": "杰尼龟",
     "type": "水",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 8,
     "name": "wartortle",
     "zh": "卡咪龟",
     "type": "水",
-    "height": 1
+    "height": 1,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 9,
     "name": "blastoise",
     "zh": "水箭龟",
     "type": "水",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 10,
     "name": "caterpie",
     "zh": "绿毛虫",
     "type": "虫",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 11,
     "name": "metapod",
     "zh": "铁甲蛹",
     "type": "虫",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 12,
     "name": "butterfree",
     "zh": "巴大蝶",
     "type": "虫",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 13,
     "name": "weedle",
     "zh": "独角虫",
     "type": "虫",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 14,
     "name": "kakuna",
     "zh": "铁壳蛹",
     "type": "虫",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 15,
     "name": "beedrill",
     "zh": "大针蜂",
     "type": "虫",
-    "height": 1
+    "height": 1,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 16,
     "name": "pidgey",
     "zh": "波波",
     "type": "一般",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 17,
     "name": "pidgeotto",
     "zh": "比比鸟",
     "type": "一般",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 18,
     "name": "pidgeot",
     "zh": "大比鸟",
     "type": "一般",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 19,
     "name": "rattata",
     "zh": "小拉达",
     "type": "一般",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 20,
     "name": "raticate",
     "zh": "拉达",
     "type": "一般",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 21,
     "name": "spearow",
     "zh": "烈雀",
     "type": "一般",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 22,
     "name": "fearow",
     "zh": "大嘴雀",
     "type": "一般",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 23,
     "name": "ekans",
     "zh": "阿柏蛇",
     "type": "毒",
-    "height": 2
+    "height": 2,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 24,
     "name": "arbok",
     "zh": "阿柏怪",
     "type": "毒",
-    "height": 3.5
+    "height": 3.5,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 25,
     "name": "pikachu",
     "zh": "皮卡丘",
     "type": "电",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 26,
     "name": "raichu",
     "zh": "雷丘",
     "type": "电",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 27,
     "name": "sandshrew",
     "zh": "穿山鼠",
     "type": "地面",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 28,
     "name": "sandslash",
     "zh": "穿山王",
     "type": "地面",
-    "height": 1
+    "height": 1,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 29,
     "name": "nidoran-f",
     "zh": "尼多兰",
     "type": "毒",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 30,
     "name": "nidorina",
     "zh": "尼多娜",
     "type": "毒",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 31,
     "name": "nidoqueen",
     "zh": "尼多后",
     "type": "毒",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "毒",
+      "地面"
+    ]
   },
   {
     "id": 32,
     "name": "nidoran-m",
     "zh": "尼多朗",
     "type": "毒",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 33,
     "name": "nidorino",
     "zh": "尼多力诺",
     "type": "毒",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 34,
     "name": "nidoking",
     "zh": "尼多王",
     "type": "毒",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "毒",
+      "地面"
+    ]
   },
   {
     "id": 35,
     "name": "clefairy",
     "zh": "皮皮",
     "type": "妖精",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "妖精"
+    ]
   },
   {
     "id": 36,
     "name": "clefable",
     "zh": "皮可西",
     "type": "妖精",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "妖精"
+    ]
   },
   {
     "id": 37,
     "name": "vulpix",
     "zh": "六尾",
     "type": "火",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 38,
     "name": "ninetales",
     "zh": "九尾",
     "type": "火",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 39,
     "name": "jigglypuff",
     "zh": "胖丁",
     "type": "一般",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "一般",
+      "妖精"
+    ]
   },
   {
     "id": 40,
     "name": "wigglytuff",
     "zh": "胖可丁",
     "type": "一般",
-    "height": 1
+    "height": 1,
+    "types": [
+      "一般",
+      "妖精"
+    ]
   },
   {
     "id": 41,
     "name": "zubat",
     "zh": "超音蝠",
     "type": "毒",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "毒",
+      "飞行"
+    ]
   },
   {
     "id": 42,
     "name": "golbat",
     "zh": "大嘴蝠",
     "type": "毒",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "毒",
+      "飞行"
+    ]
   },
   {
     "id": 43,
     "name": "oddish",
     "zh": "走路草",
     "type": "草",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 44,
     "name": "gloom",
     "zh": "臭臭花",
     "type": "草",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 45,
     "name": "vileplume",
     "zh": "霸王花",
     "type": "草",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 46,
     "name": "paras",
     "zh": "派拉斯",
     "type": "虫",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "虫",
+      "草"
+    ]
   },
   {
     "id": 47,
     "name": "parasect",
     "zh": "派拉斯特",
     "type": "虫",
-    "height": 1
+    "height": 1,
+    "types": [
+      "虫",
+      "草"
+    ]
   },
   {
     "id": 48,
     "name": "venonat",
     "zh": "毛球",
     "type": "虫",
-    "height": 1
+    "height": 1,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 49,
     "name": "venomoth",
     "zh": "摩鲁蛾",
     "type": "虫",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 50,
     "name": "diglett",
     "zh": "地鼠",
     "type": "地面",
-    "height": 0.2
+    "height": 0.2,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 51,
     "name": "dugtrio",
     "zh": "三地鼠",
     "type": "地面",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 52,
     "name": "meowth",
     "zh": "喵喵",
     "type": "一般",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 53,
     "name": "persian",
     "zh": "猫老大",
     "type": "一般",
-    "height": 1
+    "height": 1,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 54,
     "name": "psyduck",
     "zh": "可达鸭",
     "type": "水",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 55,
     "name": "golduck",
     "zh": "哥达鸭",
     "type": "水",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 56,
     "name": "mankey",
     "zh": "猴怪",
     "type": "格斗",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 57,
     "name": "primeape",
     "zh": "火暴猴",
     "type": "格斗",
-    "height": 1
+    "height": 1,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 58,
     "name": "growlithe",
     "zh": "卡蒂狗",
     "type": "火",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 59,
     "name": "arcanine",
     "zh": "风速狗",
     "type": "火",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 60,
     "name": "poliwag",
     "zh": "蚊香蝌蚪",
     "type": "水",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 61,
     "name": "poliwhirl",
     "zh": "蚊香君",
     "type": "水",
-    "height": 1
+    "height": 1,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 62,
     "name": "poliwrath",
     "zh": "蚊香泳士",
     "type": "水",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "水",
+      "格斗"
+    ]
   },
   {
     "id": 63,
     "name": "abra",
     "zh": "凯西",
     "type": "超能力",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 64,
     "name": "kadabra",
     "zh": "勇基拉",
     "type": "超能力",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 65,
     "name": "alakazam",
     "zh": "胡地",
     "type": "超能力",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 66,
     "name": "machop",
     "zh": "腕力",
     "type": "格斗",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 67,
     "name": "machoke",
     "zh": "豪力",
     "type": "格斗",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 68,
     "name": "machamp",
     "zh": "怪力",
     "type": "格斗",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 69,
     "name": "bellsprout",
     "zh": "喇叭芽",
     "type": "草",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 70,
     "name": "weepinbell",
     "zh": "口呆花",
     "type": "草",
-    "height": 1
+    "height": 1,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 71,
     "name": "victreebel",
     "zh": "大食花",
     "type": "草",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 72,
     "name": "tentacool",
     "zh": "玛瑙水母",
     "type": "水",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "水",
+      "毒"
+    ]
   },
   {
     "id": 73,
     "name": "tentacruel",
     "zh": "毒刺水母",
     "type": "水",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "水",
+      "毒"
+    ]
   },
   {
     "id": 74,
     "name": "geodude",
     "zh": "小拳石",
     "type": "岩石",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "岩石",
+      "地面"
+    ]
   },
   {
     "id": 75,
     "name": "graveler",
     "zh": "隆隆石",
     "type": "岩石",
-    "height": 1
+    "height": 1,
+    "types": [
+      "岩石",
+      "地面"
+    ]
   },
   {
     "id": 76,
     "name": "golem",
     "zh": "隆隆岩",
     "type": "岩石",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "岩石",
+      "地面"
+    ]
   },
   {
     "id": 77,
     "name": "ponyta",
     "zh": "小火马",
     "type": "火",
-    "height": 1
+    "height": 1,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 78,
     "name": "rapidash",
     "zh": "烈焰马",
     "type": "火",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 79,
     "name": "slowpoke",
     "zh": "呆呆兽",
     "type": "水",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "水",
+      "超能力"
+    ]
   },
   {
     "id": 80,
     "name": "slowbro",
     "zh": "呆壳兽",
     "type": "水",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "水",
+      "超能力"
+    ]
   },
   {
     "id": 81,
     "name": "magnemite",
     "zh": "小磁怪",
     "type": "电",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "电",
+      "钢"
+    ]
   },
   {
     "id": 82,
     "name": "magneton",
     "zh": "三合一磁怪",
     "type": "电",
-    "height": 1
+    "height": 1,
+    "types": [
+      "电",
+      "钢"
+    ]
   },
   {
     "id": 83,
     "name": "farfetchd",
     "zh": "大葱鸭",
     "type": "一般",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 84,
     "name": "doduo",
     "zh": "嘟嘟",
     "type": "一般",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 85,
     "name": "dodrio",
     "zh": "嘟嘟利",
     "type": "一般",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 86,
     "name": "seel",
     "zh": "小海狮",
     "type": "水",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 87,
     "name": "dewgong",
     "zh": "白海狮",
     "type": "水",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "水",
+      "冰"
+    ]
   },
   {
     "id": 88,
     "name": "grimer",
     "zh": "臭泥",
     "type": "毒",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 89,
     "name": "muk",
     "zh": "臭臭泥",
     "type": "毒",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 90,
     "name": "shellder",
     "zh": "大舌贝",
     "type": "水",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 91,
     "name": "cloyster",
     "zh": "刺甲贝",
     "type": "水",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "水",
+      "冰"
+    ]
   },
   {
     "id": 92,
     "name": "gastly",
     "zh": "鬼斯",
     "type": "幽灵",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "幽灵",
+      "毒"
+    ]
   },
   {
     "id": 93,
     "name": "haunter",
     "zh": "鬼斯通",
     "type": "幽灵",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "幽灵",
+      "毒"
+    ]
   },
   {
     "id": 94,
     "name": "gengar",
     "zh": "耿鬼",
     "type": "幽灵",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "幽灵",
+      "毒"
+    ]
   },
   {
     "id": 95,
     "name": "onix",
     "zh": "大岩蛇",
     "type": "岩石",
-    "height": 8.8
+    "height": 8.8,
+    "types": [
+      "岩石",
+      "地面"
+    ]
   },
   {
     "id": 96,
     "name": "drowzee",
     "zh": "催眠貘",
     "type": "超能力",
-    "height": 1
+    "height": 1,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 97,
     "name": "hypno",
     "zh": "引梦貘人",
     "type": "超能力",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 98,
     "name": "krabby",
     "zh": "大钳蟹",
     "type": "水",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 99,
     "name": "kingler",
     "zh": "巨钳蟹",
     "type": "水",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 100,
     "name": "voltorb",
     "zh": "霹雳电球",
     "type": "电",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 101,
     "name": "electrode",
     "zh": "顽皮雷弹",
     "type": "电",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 102,
     "name": "exeggcute",
     "zh": "蛋蛋",
     "type": "草",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "草",
+      "超能力"
+    ]
   },
   {
     "id": 103,
     "name": "exeggutor",
     "zh": "椰蛋树",
     "type": "草",
-    "height": 2
+    "height": 2,
+    "types": [
+      "草",
+      "超能力"
+    ]
   },
   {
     "id": 104,
     "name": "cubone",
     "zh": "卡拉卡拉",
     "type": "地面",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 105,
     "name": "marowak",
     "zh": "嘎啦嘎啦",
     "type": "地面",
-    "height": 1
+    "height": 1,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 106,
     "name": "hitmonlee",
     "zh": "飞腿郎",
     "type": "格斗",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 107,
     "name": "hitmonchan",
     "zh": "快拳郎",
     "type": "格斗",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 108,
     "name": "lickitung",
     "zh": "大舌头",
     "type": "一般",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 109,
     "name": "koffing",
     "zh": "瓦斯弹",
     "type": "毒",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 110,
     "name": "weezing",
     "zh": "双弹瓦斯",
     "type": "毒",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 111,
     "name": "rhyhorn",
     "zh": "独角犀牛",
     "type": "地面",
-    "height": 1
+    "height": 1,
+    "types": [
+      "地面",
+      "岩石"
+    ]
   },
   {
     "id": 112,
     "name": "rhydon",
     "zh": "钻角犀兽",
     "type": "地面",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "地面",
+      "岩石"
+    ]
   },
   {
     "id": 113,
     "name": "chansey",
     "zh": "吉利蛋",
     "type": "一般",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 114,
     "name": "tangela",
     "zh": "蔓藤怪",
     "type": "草",
-    "height": 1
+    "height": 1,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 115,
     "name": "kangaskhan",
     "zh": "袋兽",
     "type": "一般",
-    "height": 2.2
+    "height": 2.2,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 116,
     "name": "horsea",
     "zh": "墨海马",
     "type": "水",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 117,
     "name": "seadra",
     "zh": "海刺龙",
     "type": "水",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 118,
     "name": "goldeen",
     "zh": "角金鱼",
     "type": "水",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 119,
     "name": "seaking",
     "zh": "金鱼王",
     "type": "水",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 120,
     "name": "staryu",
     "zh": "海星星",
     "type": "水",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 121,
     "name": "starmie",
     "zh": "宝石海星",
     "type": "水",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "水",
+      "超能力"
+    ]
   },
   {
     "id": 122,
     "name": "mr-mime",
     "zh": "魔墙人偶",
     "type": "超能力",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "超能力",
+      "妖精"
+    ]
   },
   {
     "id": 123,
     "name": "scyther",
     "zh": "飞天螳螂",
     "type": "虫",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 124,
     "name": "jynx",
     "zh": "迷唇姐",
     "type": "冰",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "冰",
+      "超能力"
+    ]
   },
   {
     "id": 125,
     "name": "electabuzz",
     "zh": "电击兽",
     "type": "电",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 126,
     "name": "magmar",
     "zh": "鸭嘴火兽",
     "type": "火",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 127,
     "name": "pinsir",
     "zh": "凯罗斯",
     "type": "虫",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 128,
     "name": "tauros",
     "zh": "肯泰罗",
     "type": "一般",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 129,
     "name": "magikarp",
     "zh": "鲤鱼王",
     "type": "水",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 130,
     "name": "gyarados",
     "zh": "暴鲤龙",
     "type": "水",
-    "height": 6.5
+    "height": 6.5,
+    "types": [
+      "水",
+      "飞行"
+    ]
   },
   {
     "id": 131,
     "name": "lapras",
     "zh": "拉普拉斯",
     "type": "水",
-    "height": 2.5
+    "height": 2.5,
+    "types": [
+      "水",
+      "冰"
+    ]
   },
   {
     "id": 132,
     "name": "ditto",
     "zh": "百变怪",
     "type": "一般",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 133,
     "name": "eevee",
     "zh": "伊布",
     "type": "一般",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 134,
     "name": "vaporeon",
     "zh": "水伊布",
     "type": "水",
-    "height": 1
+    "height": 1,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 135,
     "name": "jolteon",
     "zh": "雷伊布",
     "type": "电",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 136,
     "name": "flareon",
     "zh": "火伊布",
     "type": "火",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 137,
     "name": "porygon",
     "zh": "多边兽",
     "type": "一般",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 138,
     "name": "omanyte",
     "zh": "菊石兽",
     "type": "岩石",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "岩石",
+      "水"
+    ]
   },
   {
     "id": 139,
     "name": "omastar",
     "zh": "多刺菊石兽",
     "type": "岩石",
-    "height": 1
+    "height": 1,
+    "types": [
+      "岩石",
+      "水"
+    ]
   },
   {
     "id": 140,
     "name": "kabuto",
     "zh": "化石盔",
     "type": "岩石",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "岩石",
+      "水"
+    ]
   },
   {
     "id": 141,
     "name": "kabutops",
     "zh": "镰刀盔",
     "type": "岩石",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "岩石",
+      "水"
+    ]
   },
   {
     "id": 142,
     "name": "aerodactyl",
     "zh": "化石翼龙",
     "type": "岩石",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "岩石",
+      "飞行"
+    ]
   },
   {
     "id": 143,
     "name": "snorlax",
     "zh": "卡比兽",
     "type": "一般",
-    "height": 2.1
+    "height": 2.1,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 144,
     "name": "articuno",
     "zh": "急冻鸟",
     "type": "冰",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "冰",
+      "飞行"
+    ]
   },
   {
     "id": 145,
     "name": "zapdos",
     "zh": "闪电鸟",
     "type": "电",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "电",
+      "飞行"
+    ]
   },
   {
     "id": 146,
     "name": "moltres",
     "zh": "火焰鸟",
     "type": "火",
-    "height": 2
+    "height": 2,
+    "types": [
+      "火",
+      "飞行"
+    ]
   },
   {
     "id": 147,
     "name": "dratini",
     "zh": "迷你龙",
     "type": "龙",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "龙"
+    ]
   },
   {
     "id": 148,
     "name": "dragonair",
     "zh": "哈克龙",
     "type": "龙",
-    "height": 4
+    "height": 4,
+    "types": [
+      "龙"
+    ]
   },
   {
     "id": 149,
     "name": "dragonite",
     "zh": "快龙",
     "type": "龙",
-    "height": 2.2
+    "height": 2.2,
+    "types": [
+      "龙",
+      "飞行"
+    ]
   },
   {
     "id": 150,
     "name": "mewtwo",
     "zh": "超梦",
     "type": "超能力",
-    "height": 2
+    "height": 2,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 151,
     "name": "mew",
     "zh": "梦幻",
     "type": "超能力",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 152,
     "name": "chikorita",
     "zh": "菊草叶",
     "type": "草",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 153,
     "name": "bayleef",
     "zh": "月桂叶",
     "type": "草",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 154,
     "name": "meganium",
     "zh": "大竺葵",
     "type": "草",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 155,
     "name": "cyndaquil",
     "zh": "火球鼠",
     "type": "火",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 156,
     "name": "quilava",
     "zh": "火岩鼠",
     "type": "火",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 157,
     "name": "typhlosion",
     "zh": "火暴兽",
     "type": "火",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 158,
     "name": "totodile",
     "zh": "小锯鳄",
     "type": "水",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 159,
     "name": "croconaw",
     "zh": "蓝鳄",
     "type": "水",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 160,
     "name": "feraligatr",
     "zh": "大力鳄",
     "type": "水",
-    "height": 2.3
+    "height": 2.3,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 161,
     "name": "sentret",
     "zh": "尾立",
     "type": "一般",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 162,
     "name": "furret",
     "zh": "大尾立",
     "type": "一般",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 163,
     "name": "hoothoot",
     "zh": "咕咕",
     "type": "一般",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 164,
     "name": "noctowl",
     "zh": "猫头夜鹰",
     "type": "一般",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 165,
     "name": "ledyba",
     "zh": "芭瓢虫",
     "type": "虫",
-    "height": 1
+    "height": 1,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 166,
     "name": "ledian",
     "zh": "安瓢虫",
     "type": "虫",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 167,
     "name": "spinarak",
     "zh": "圆丝蛛",
     "type": "虫",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 168,
     "name": "ariados",
     "zh": "阿利多斯",
     "type": "虫",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 169,
     "name": "crobat",
     "zh": "叉字蝠",
     "type": "毒",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "毒",
+      "飞行"
+    ]
   },
   {
     "id": 170,
     "name": "chinchou",
     "zh": "灯笼鱼",
     "type": "水",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "水",
+      "电"
+    ]
   },
   {
     "id": 171,
     "name": "lanturn",
     "zh": "电灯怪",
     "type": "水",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "水",
+      "电"
+    ]
   },
   {
     "id": 172,
     "name": "pichu",
     "zh": "皮丘",
     "type": "电",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 173,
     "name": "cleffa",
     "zh": "皮宝宝",
     "type": "妖精",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "妖精"
+    ]
   },
   {
     "id": 174,
     "name": "igglybuff",
     "zh": "宝宝丁",
     "type": "一般",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "一般",
+      "妖精"
+    ]
   },
   {
     "id": 175,
     "name": "togepi",
     "zh": "波克比",
     "type": "妖精",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "妖精"
+    ]
   },
   {
     "id": 176,
     "name": "togetic",
     "zh": "波克基古",
     "type": "妖精",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "妖精",
+      "飞行"
+    ]
   },
   {
     "id": 177,
     "name": "natu",
     "zh": "天然雀",
     "type": "超能力",
-    "height": 0.2
+    "height": 0.2,
+    "types": [
+      "超能力",
+      "飞行"
+    ]
   },
   {
     "id": 178,
     "name": "xatu",
     "zh": "天然鸟",
     "type": "超能力",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "超能力",
+      "飞行"
+    ]
   },
   {
     "id": 179,
     "name": "mareep",
     "zh": "咩利羊",
     "type": "电",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 180,
     "name": "flaaffy",
     "zh": "茸茸羊",
     "type": "电",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 181,
     "name": "ampharos",
     "zh": "电龙",
     "type": "电",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 182,
     "name": "bellossom",
     "zh": "美丽花",
     "type": "草",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 183,
     "name": "marill",
     "zh": "玛力露",
     "type": "水",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "水",
+      "妖精"
+    ]
   },
   {
     "id": 184,
     "name": "azumarill",
     "zh": "玛力露丽",
     "type": "水",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "水",
+      "妖精"
+    ]
   },
   {
     "id": 185,
     "name": "sudowoodo",
     "zh": "树才怪",
     "type": "岩石",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "岩石"
+    ]
   },
   {
     "id": 186,
     "name": "politoed",
     "zh": "蚊香蛙皇",
     "type": "水",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 187,
     "name": "hoppip",
     "zh": "毽子草",
     "type": "草",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "草",
+      "飞行"
+    ]
   },
   {
     "id": 188,
     "name": "skiploom",
     "zh": "毽子花",
     "type": "草",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "草",
+      "飞行"
+    ]
   },
   {
     "id": 189,
     "name": "jumpluff",
     "zh": "毽子棉",
     "type": "草",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "草",
+      "飞行"
+    ]
   },
   {
     "id": 190,
     "name": "aipom",
     "zh": "长尾怪手",
     "type": "一般",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 191,
     "name": "sunkern",
     "zh": "向日种子",
     "type": "草",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 192,
     "name": "sunflora",
     "zh": "向日花怪",
     "type": "草",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 193,
     "name": "yanma",
     "zh": "蜻蜻蜓",
     "type": "虫",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 194,
     "name": "wooper",
     "zh": "乌波",
     "type": "水",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "水",
+      "地面"
+    ]
   },
   {
     "id": 195,
     "name": "quagsire",
     "zh": "沼王",
     "type": "水",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "水",
+      "地面"
+    ]
   },
   {
     "id": 196,
     "name": "espeon",
     "zh": "太阳伊布",
     "type": "超能力",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 197,
     "name": "umbreon",
     "zh": "月亮伊布",
     "type": "恶",
-    "height": 1
+    "height": 1,
+    "types": [
+      "恶"
+    ]
   },
   {
     "id": 198,
     "name": "murkrow",
     "zh": "黑暗鸦",
     "type": "恶",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "恶",
+      "飞行"
+    ]
   },
   {
     "id": 199,
     "name": "slowking",
     "zh": "呆呆王",
     "type": "水",
-    "height": 2
+    "height": 2,
+    "types": [
+      "水",
+      "超能力"
+    ]
   },
   {
     "id": 200,
     "name": "misdreavus",
     "zh": "梦妖",
     "type": "幽灵",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "幽灵"
+    ]
   },
   {
     "id": 201,
-    "name": "unown",
-    "zh": "未知图腾",
-    "type": "超能力",
+    "name": "unown-a",
+    "zh": "未知图腾A",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-b",
+    "zh": "未知图腾B",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-c",
+    "zh": "未知图腾C",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-d",
+    "zh": "未知图腾D",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-e",
+    "zh": "未知图腾E",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-f",
+    "zh": "未知图腾F",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-g",
+    "zh": "未知图腾G",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-h",
+    "zh": "未知图腾H",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-i",
+    "zh": "未知图腾I",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-j",
+    "zh": "未知图腾J",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-k",
+    "zh": "未知图腾K",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-l",
+    "zh": "未知图腾L",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-m",
+    "zh": "未知图腾M",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-n",
+    "zh": "未知图腾N",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-o",
+    "zh": "未知图腾O",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-p",
+    "zh": "未知图腾P",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-q",
+    "zh": "未知图腾Q",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-r",
+    "zh": "未知图腾R",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-s",
+    "zh": "未知图腾S",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-t",
+    "zh": "未知图腾T",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-u",
+    "zh": "未知图腾U",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-v",
+    "zh": "未知图腾V",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-w",
+    "zh": "未知图腾W",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-x",
+    "zh": "未知图腾X",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-y",
+    "zh": "未知图腾Y",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-z",
+    "zh": "未知图腾Z",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-exclamation",
+    "zh": "未知图腾！",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
+    "height": 0.5
+  },
+  {
+    "id": 201,
+    "name": "unown-question",
+    "zh": "未知图腾？",
+    "type": "未知图腾",
+    "types": [
+      "未知图腾"
+    ],
     "height": 0.5
   },
   {
@@ -1411,3135 +2374,4698 @@
     "name": "wobbuffet",
     "zh": "果然翁",
     "type": "超能力",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 203,
     "name": "girafarig",
     "zh": "麒麟奇",
     "type": "一般",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "一般",
+      "超能力"
+    ]
   },
   {
     "id": 204,
     "name": "pineco",
     "zh": "榛果球",
     "type": "虫",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 205,
     "name": "forretress",
     "zh": "佛烈托斯",
     "type": "虫",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "虫",
+      "钢"
+    ]
   },
   {
     "id": 206,
     "name": "dunsparce",
     "zh": "土龙弟弟",
     "type": "一般",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 207,
     "name": "gligar",
     "zh": "天蝎",
     "type": "地面",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "地面",
+      "飞行"
+    ]
   },
   {
     "id": 208,
     "name": "steelix",
     "zh": "大钢蛇",
     "type": "钢",
-    "height": 9.2
+    "height": 9.2,
+    "types": [
+      "钢",
+      "地面"
+    ]
   },
   {
     "id": 209,
     "name": "snubbull",
     "zh": "布鲁",
     "type": "妖精",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "妖精"
+    ]
   },
   {
     "id": 210,
     "name": "granbull",
     "zh": "布鲁皇",
     "type": "妖精",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "妖精"
+    ]
   },
   {
     "id": 211,
     "name": "qwilfish",
     "zh": "千针鱼",
     "type": "水",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "水",
+      "毒"
+    ]
   },
   {
     "id": 212,
     "name": "scizor",
     "zh": "巨钳螳螂",
     "type": "虫",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "虫",
+      "钢"
+    ]
   },
   {
     "id": 213,
     "name": "shuckle",
     "zh": "壶壶",
     "type": "虫",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "虫",
+      "岩石"
+    ]
   },
   {
     "id": 214,
     "name": "heracross",
     "zh": "赫拉克罗斯",
     "type": "虫",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "虫",
+      "格斗"
+    ]
   },
   {
     "id": 215,
     "name": "sneasel",
     "zh": "狃拉",
     "type": "恶",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "恶",
+      "冰"
+    ]
   },
   {
     "id": 216,
     "name": "teddiursa",
     "zh": "熊宝宝",
     "type": "一般",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 217,
     "name": "ursaring",
     "zh": "圈圈熊",
     "type": "一般",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 218,
     "name": "slugma",
     "zh": "熔岩虫",
     "type": "火",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 219,
     "name": "magcargo",
     "zh": "熔岩蜗牛",
     "type": "火",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "火",
+      "岩石"
+    ]
   },
   {
     "id": 220,
     "name": "swinub",
     "zh": "小山猪",
     "type": "冰",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "冰",
+      "地面"
+    ]
   },
   {
     "id": 221,
     "name": "piloswine",
     "zh": "长毛猪",
     "type": "冰",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "冰",
+      "地面"
+    ]
   },
   {
     "id": 222,
     "name": "corsola",
     "zh": "太阳珊瑚",
     "type": "水",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "水",
+      "岩石"
+    ]
   },
   {
     "id": 223,
     "name": "remoraid",
     "zh": "铁炮鱼",
     "type": "水",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 224,
     "name": "octillery",
     "zh": "章鱼桶",
     "type": "水",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 225,
     "name": "delibird",
     "zh": "信使鸟",
     "type": "冰",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "冰",
+      "飞行"
+    ]
   },
   {
     "id": 226,
     "name": "mantine",
     "zh": "巨翅飞鱼",
     "type": "水",
-    "height": 2.1
+    "height": 2.1,
+    "types": [
+      "水",
+      "飞行"
+    ]
   },
   {
     "id": 227,
     "name": "skarmory",
     "zh": "盔甲鸟",
     "type": "钢",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "钢",
+      "飞行"
+    ]
   },
   {
     "id": 228,
     "name": "houndour",
     "zh": "戴鲁比",
     "type": "恶",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "恶",
+      "火"
+    ]
   },
   {
     "id": 229,
     "name": "houndoom",
     "zh": "黑鲁加",
     "type": "恶",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "恶",
+      "火"
+    ]
   },
   {
     "id": 230,
     "name": "kingdra",
     "zh": "刺龙王",
     "type": "水",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "水",
+      "龙"
+    ]
   },
   {
     "id": 231,
     "name": "phanpy",
     "zh": "小小象",
     "type": "地面",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 232,
     "name": "donphan",
     "zh": "顿甲",
     "type": "地面",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 233,
     "name": "porygon2",
     "zh": "多边兽２型",
     "type": "一般",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 234,
     "name": "stantler",
     "zh": "惊角鹿",
     "type": "一般",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 235,
     "name": "smeargle",
     "zh": "图图犬",
     "type": "一般",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 236,
     "name": "tyrogue",
     "zh": "无畏小子",
     "type": "格斗",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 237,
     "name": "hitmontop",
     "zh": "战舞郎",
     "type": "格斗",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 238,
     "name": "smoochum",
     "zh": "迷唇娃",
     "type": "冰",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "冰",
+      "超能力"
+    ]
   },
   {
     "id": 239,
     "name": "elekid",
     "zh": "电击怪",
     "type": "电",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 240,
     "name": "magby",
     "zh": "鸭嘴宝宝",
     "type": "火",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 241,
     "name": "miltank",
     "zh": "大奶罐",
     "type": "一般",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 242,
     "name": "blissey",
     "zh": "幸福蛋",
     "type": "一般",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 243,
     "name": "raikou",
     "zh": "雷公",
     "type": "电",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 244,
     "name": "entei",
     "zh": "炎帝",
     "type": "火",
-    "height": 2.1
+    "height": 2.1,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 245,
     "name": "suicune",
     "zh": "水君",
     "type": "水",
-    "height": 2
+    "height": 2,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 246,
     "name": "larvitar",
     "zh": "幼基拉斯",
     "type": "岩石",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "岩石",
+      "地面"
+    ]
   },
   {
     "id": 247,
     "name": "pupitar",
     "zh": "沙基拉斯",
     "type": "岩石",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "岩石",
+      "地面"
+    ]
   },
   {
     "id": 248,
     "name": "tyranitar",
     "zh": "班基拉斯",
     "type": "岩石",
-    "height": 2
+    "height": 2,
+    "types": [
+      "岩石",
+      "恶"
+    ]
   },
   {
     "id": 249,
     "name": "lugia",
     "zh": "洛奇亚",
     "type": "超能力",
-    "height": 5.2
+    "height": 5.2,
+    "types": [
+      "超能力",
+      "飞行"
+    ]
   },
   {
     "id": 250,
     "name": "ho-oh",
     "zh": "凤王",
     "type": "火",
-    "height": 3.8
+    "height": 3.8,
+    "types": [
+      "火",
+      "飞行"
+    ]
   },
   {
     "id": 251,
     "name": "celebi",
     "zh": "时拉比",
     "type": "超能力",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "超能力",
+      "草"
+    ]
   },
   {
     "id": 252,
     "name": "treecko",
     "zh": "木守宫",
     "type": "草",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 253,
     "name": "grovyle",
     "zh": "森林蜥蜴",
     "type": "草",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 254,
     "name": "sceptile",
     "zh": "蜥蜴王",
     "type": "草",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 255,
     "name": "torchic",
     "zh": "火稚鸡",
     "type": "火",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 256,
     "name": "combusken",
     "zh": "力壮鸡",
     "type": "火",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "火",
+      "格斗"
+    ]
   },
   {
     "id": 257,
     "name": "blaziken",
     "zh": "火焰鸡",
     "type": "火",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "火",
+      "格斗"
+    ]
   },
   {
     "id": 258,
     "name": "mudkip",
     "zh": "水跃鱼",
     "type": "水",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 259,
     "name": "marshtomp",
     "zh": "沼跃鱼",
     "type": "水",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "水",
+      "地面"
+    ]
   },
   {
     "id": 260,
     "name": "swampert",
     "zh": "巨沼怪",
     "type": "水",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "水",
+      "地面"
+    ]
   },
   {
     "id": 261,
     "name": "poochyena",
     "zh": "土狼犬",
     "type": "恶",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "恶"
+    ]
   },
   {
     "id": 262,
     "name": "mightyena",
     "zh": "大狼犬",
     "type": "恶",
-    "height": 1
+    "height": 1,
+    "types": [
+      "恶"
+    ]
   },
   {
     "id": 263,
     "name": "zigzagoon",
     "zh": "蛇纹熊",
     "type": "一般",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 264,
     "name": "linoone",
     "zh": "直冲熊",
     "type": "一般",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 265,
     "name": "wurmple",
     "zh": "刺尾虫",
     "type": "虫",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 266,
     "name": "silcoon",
     "zh": "甲壳茧",
     "type": "虫",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 267,
     "name": "beautifly",
     "zh": "狩猎凤蝶",
     "type": "虫",
-    "height": 1
+    "height": 1,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 268,
     "name": "cascoon",
     "zh": "盾甲茧",
     "type": "虫",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 269,
     "name": "dustox",
     "zh": "毒粉蛾",
     "type": "虫",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 270,
     "name": "lotad",
     "zh": "莲叶童子",
     "type": "水",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "水",
+      "草"
+    ]
   },
   {
     "id": 271,
     "name": "lombre",
     "zh": "莲帽小童",
     "type": "水",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "水",
+      "草"
+    ]
   },
   {
     "id": 272,
     "name": "ludicolo",
     "zh": "乐天河童",
     "type": "水",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "水",
+      "草"
+    ]
   },
   {
     "id": 273,
     "name": "seedot",
     "zh": "橡实果",
     "type": "草",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 274,
     "name": "nuzleaf",
     "zh": "长鼻叶",
     "type": "草",
-    "height": 1
+    "height": 1,
+    "types": [
+      "草",
+      "恶"
+    ]
   },
   {
     "id": 275,
     "name": "shiftry",
     "zh": "狡猾天狗",
     "type": "草",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "草",
+      "恶"
+    ]
   },
   {
     "id": 276,
     "name": "taillow",
     "zh": "傲骨燕",
     "type": "一般",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 277,
     "name": "swellow",
     "zh": "大王燕",
     "type": "一般",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 278,
     "name": "wingull",
     "zh": "长翅鸥",
     "type": "水",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "水",
+      "飞行"
+    ]
   },
   {
     "id": 279,
     "name": "pelipper",
     "zh": "大嘴鸥",
     "type": "水",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "水",
+      "飞行"
+    ]
   },
   {
     "id": 280,
     "name": "ralts",
     "zh": "拉鲁拉丝",
     "type": "超能力",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "超能力",
+      "妖精"
+    ]
   },
   {
     "id": 281,
     "name": "kirlia",
     "zh": "奇鲁莉安",
     "type": "超能力",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "超能力",
+      "妖精"
+    ]
   },
   {
     "id": 282,
     "name": "gardevoir",
     "zh": "沙奈朵",
     "type": "超能力",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "超能力",
+      "妖精"
+    ]
   },
   {
     "id": 283,
     "name": "surskit",
     "zh": "溜溜糖球",
     "type": "虫",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "虫",
+      "水"
+    ]
   },
   {
     "id": 284,
     "name": "masquerain",
     "zh": "雨翅蛾",
     "type": "虫",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 285,
     "name": "shroomish",
     "zh": "蘑蘑菇",
     "type": "草",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 286,
     "name": "breloom",
     "zh": "斗笠菇",
     "type": "草",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "草",
+      "格斗"
+    ]
   },
   {
     "id": 287,
     "name": "slakoth",
     "zh": "懒人獭",
     "type": "一般",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 288,
     "name": "vigoroth",
     "zh": "过动猿",
     "type": "一般",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 289,
     "name": "slaking",
     "zh": "请假王",
     "type": "一般",
-    "height": 2
+    "height": 2,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 290,
     "name": "nincada",
     "zh": "土居忍士",
     "type": "虫",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "虫",
+      "地面"
+    ]
   },
   {
     "id": 291,
     "name": "ninjask",
     "zh": "铁面忍者",
     "type": "虫",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 292,
     "name": "shedinja",
     "zh": "脱壳忍者",
     "type": "虫",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "虫",
+      "幽灵"
+    ]
   },
   {
     "id": 293,
     "name": "whismur",
     "zh": "咕妞妞",
     "type": "一般",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 294,
     "name": "loudred",
     "zh": "吼爆弹",
     "type": "一般",
-    "height": 1
+    "height": 1,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 295,
     "name": "exploud",
     "zh": "爆音怪",
     "type": "一般",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 296,
     "name": "makuhita",
     "zh": "幕下力士",
     "type": "格斗",
-    "height": 1
+    "height": 1,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 297,
     "name": "hariyama",
     "zh": "铁掌力士",
     "type": "格斗",
-    "height": 2.3
+    "height": 2.3,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 298,
     "name": "azurill",
     "zh": "露力丽",
     "type": "一般",
-    "height": 0.2
+    "height": 0.2,
+    "types": [
+      "一般",
+      "妖精"
+    ]
   },
   {
     "id": 299,
     "name": "nosepass",
     "zh": "朝北鼻",
     "type": "岩石",
-    "height": 1
+    "height": 1,
+    "types": [
+      "岩石"
+    ]
   },
   {
     "id": 300,
     "name": "skitty",
     "zh": "向尾喵",
     "type": "一般",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 301,
     "name": "delcatty",
     "zh": "优雅猫",
     "type": "一般",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 302,
     "name": "sableye",
     "zh": "勾魂眼",
     "type": "恶",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "恶",
+      "幽灵"
+    ]
   },
   {
     "id": 303,
     "name": "mawile",
     "zh": "大嘴娃",
     "type": "钢",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "钢",
+      "妖精"
+    ]
   },
   {
     "id": 304,
     "name": "aron",
     "zh": "可可多拉",
     "type": "钢",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "钢",
+      "岩石"
+    ]
   },
   {
     "id": 305,
     "name": "lairon",
     "zh": "可多拉",
     "type": "钢",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "钢",
+      "岩石"
+    ]
   },
   {
     "id": 306,
     "name": "aggron",
     "zh": "波士可多拉",
     "type": "钢",
-    "height": 2.1
+    "height": 2.1,
+    "types": [
+      "钢",
+      "岩石"
+    ]
   },
   {
     "id": 307,
     "name": "meditite",
     "zh": "玛沙那",
     "type": "格斗",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "格斗",
+      "超能力"
+    ]
   },
   {
     "id": 308,
     "name": "medicham",
     "zh": "恰雷姆",
     "type": "格斗",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "格斗",
+      "超能力"
+    ]
   },
   {
     "id": 309,
     "name": "electrike",
     "zh": "落雷兽",
     "type": "电",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 310,
     "name": "manectric",
     "zh": "雷电兽",
     "type": "电",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 311,
     "name": "plusle",
     "zh": "正电拍拍",
     "type": "电",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 312,
     "name": "minun",
     "zh": "负电拍拍",
     "type": "电",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 313,
     "name": "volbeat",
     "zh": "电萤虫",
     "type": "虫",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 314,
     "name": "illumise",
     "zh": "甜甜萤",
     "type": "虫",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 315,
     "name": "roselia",
     "zh": "毒蔷薇",
     "type": "草",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 316,
     "name": "gulpin",
     "zh": "溶食兽",
     "type": "毒",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 317,
     "name": "swalot",
     "zh": "吞食兽",
     "type": "毒",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 318,
     "name": "carvanha",
     "zh": "利牙鱼",
     "type": "水",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "水",
+      "恶"
+    ]
   },
   {
     "id": 319,
     "name": "sharpedo",
     "zh": "巨牙鲨",
     "type": "水",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "水",
+      "恶"
+    ]
   },
   {
     "id": 320,
     "name": "wailmer",
     "zh": "吼吼鲸",
     "type": "水",
-    "height": 2
+    "height": 2,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 321,
     "name": "wailord",
     "zh": "吼鲸王",
     "type": "水",
-    "height": 14.5
+    "height": 14.5,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 322,
     "name": "numel",
     "zh": "呆火驼",
     "type": "火",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "火",
+      "地面"
+    ]
   },
   {
     "id": 323,
     "name": "camerupt",
     "zh": "喷火驼",
     "type": "火",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "火",
+      "地面"
+    ]
   },
   {
     "id": 324,
     "name": "torkoal",
     "zh": "煤炭龟",
     "type": "火",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 325,
     "name": "spoink",
     "zh": "跳跳猪",
     "type": "超能力",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 326,
     "name": "grumpig",
     "zh": "噗噗猪",
     "type": "超能力",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 327,
     "name": "spinda",
     "zh": "晃晃斑",
     "type": "一般",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 328,
     "name": "trapinch",
     "zh": "大颚蚁",
     "type": "地面",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 329,
     "name": "vibrava",
     "zh": "超音波幼虫",
     "type": "地面",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "地面",
+      "龙"
+    ]
   },
   {
     "id": 330,
     "name": "flygon",
     "zh": "沙漠蜻蜓",
     "type": "地面",
-    "height": 2
+    "height": 2,
+    "types": [
+      "地面",
+      "龙"
+    ]
   },
   {
     "id": 331,
     "name": "cacnea",
     "zh": "刺球仙人掌",
     "type": "草",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 332,
     "name": "cacturne",
     "zh": "梦歌仙人掌",
     "type": "草",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "草",
+      "恶"
+    ]
   },
   {
     "id": 333,
     "name": "swablu",
     "zh": "青绵鸟",
     "type": "一般",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 334,
     "name": "altaria",
     "zh": "七夕青鸟",
     "type": "龙",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "龙",
+      "飞行"
+    ]
   },
   {
     "id": 335,
     "name": "zangoose",
     "zh": "猫鼬斩",
     "type": "一般",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 336,
     "name": "seviper",
     "zh": "饭匙蛇",
     "type": "毒",
-    "height": 2.7
+    "height": 2.7,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 337,
     "name": "lunatone",
     "zh": "月石",
     "type": "岩石",
-    "height": 1
+    "height": 1,
+    "types": [
+      "岩石",
+      "超能力"
+    ]
   },
   {
     "id": 338,
     "name": "solrock",
     "zh": "太阳岩",
     "type": "岩石",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "岩石",
+      "超能力"
+    ]
   },
   {
     "id": 339,
     "name": "barboach",
     "zh": "泥泥鳅",
     "type": "水",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "水",
+      "地面"
+    ]
   },
   {
     "id": 340,
     "name": "whiscash",
     "zh": "鲶鱼王",
     "type": "水",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "水",
+      "地面"
+    ]
   },
   {
     "id": 341,
     "name": "corphish",
     "zh": "龙虾小兵",
     "type": "水",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 342,
     "name": "crawdaunt",
     "zh": "铁螯龙虾",
     "type": "水",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "水",
+      "恶"
+    ]
   },
   {
     "id": 343,
     "name": "baltoy",
     "zh": "天秤偶",
     "type": "地面",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "地面",
+      "超能力"
+    ]
   },
   {
     "id": 344,
     "name": "claydol",
     "zh": "念力土偶",
     "type": "地面",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "地面",
+      "超能力"
+    ]
   },
   {
     "id": 345,
     "name": "lileep",
     "zh": "触手百合",
     "type": "岩石",
-    "height": 1
+    "height": 1,
+    "types": [
+      "岩石",
+      "草"
+    ]
   },
   {
     "id": 346,
     "name": "cradily",
     "zh": "摇篮百合",
     "type": "岩石",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "岩石",
+      "草"
+    ]
   },
   {
     "id": 347,
     "name": "anorith",
     "zh": "太古羽虫",
     "type": "岩石",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "岩石",
+      "虫"
+    ]
   },
   {
     "id": 348,
     "name": "armaldo",
     "zh": "太古盔甲",
     "type": "岩石",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "岩石",
+      "虫"
+    ]
   },
   {
     "id": 349,
     "name": "feebas",
     "zh": "丑丑鱼",
     "type": "水",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 350,
     "name": "milotic",
     "zh": "美纳斯",
     "type": "水",
-    "height": 6.2
+    "height": 6.2,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 351,
     "name": "castform",
     "zh": "飘浮泡泡",
     "type": "一般",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 352,
     "name": "kecleon",
     "zh": "变隐龙",
     "type": "一般",
-    "height": 1
+    "height": 1,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 353,
     "name": "shuppet",
     "zh": "怨影娃娃",
     "type": "幽灵",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "幽灵"
+    ]
   },
   {
     "id": 354,
     "name": "banette",
     "zh": "诅咒娃娃",
     "type": "幽灵",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "幽灵"
+    ]
   },
   {
     "id": 355,
     "name": "duskull",
     "zh": "夜巡灵",
     "type": "幽灵",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "幽灵"
+    ]
   },
   {
     "id": 356,
     "name": "dusclops",
     "zh": "彷徨夜灵",
     "type": "幽灵",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "幽灵"
+    ]
   },
   {
     "id": 357,
     "name": "tropius",
     "zh": "热带龙",
     "type": "草",
-    "height": 2
+    "height": 2,
+    "types": [
+      "草",
+      "飞行"
+    ]
   },
   {
     "id": 358,
     "name": "chimecho",
     "zh": "风铃铃",
     "type": "超能力",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 359,
     "name": "absol",
     "zh": "阿勃梭鲁",
     "type": "恶",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "恶"
+    ]
   },
   {
     "id": 360,
     "name": "wynaut",
     "zh": "小果然",
     "type": "超能力",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 361,
     "name": "snorunt",
     "zh": "雪童子",
     "type": "冰",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "冰"
+    ]
   },
   {
     "id": 362,
     "name": "glalie",
     "zh": "冰鬼护",
     "type": "冰",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "冰"
+    ]
   },
   {
     "id": 363,
     "name": "spheal",
     "zh": "海豹球",
     "type": "冰",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "冰",
+      "水"
+    ]
   },
   {
     "id": 364,
     "name": "sealeo",
     "zh": "海魔狮",
     "type": "冰",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "冰",
+      "水"
+    ]
   },
   {
     "id": 365,
     "name": "walrein",
     "zh": "帝牙海狮",
     "type": "冰",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "冰",
+      "水"
+    ]
   },
   {
     "id": 366,
     "name": "clamperl",
     "zh": "珍珠贝",
     "type": "水",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 367,
     "name": "huntail",
     "zh": "猎斑鱼",
     "type": "水",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 368,
     "name": "gorebyss",
     "zh": "樱花鱼",
     "type": "水",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 369,
     "name": "relicanth",
     "zh": "古空棘鱼",
     "type": "水",
-    "height": 1
+    "height": 1,
+    "types": [
+      "水",
+      "岩石"
+    ]
   },
   {
     "id": 370,
     "name": "luvdisc",
     "zh": "爱心鱼",
     "type": "水",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 371,
     "name": "bagon",
     "zh": "宝贝龙",
     "type": "龙",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "龙"
+    ]
   },
   {
     "id": 372,
     "name": "shelgon",
     "zh": "甲壳龙",
     "type": "龙",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "龙"
+    ]
   },
   {
     "id": 373,
     "name": "salamence",
     "zh": "暴飞龙",
     "type": "龙",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "龙",
+      "飞行"
+    ]
   },
   {
     "id": 374,
     "name": "beldum",
     "zh": "铁哑铃",
     "type": "钢",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "钢",
+      "超能力"
+    ]
   },
   {
     "id": 375,
     "name": "metang",
     "zh": "金属怪",
     "type": "钢",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "钢",
+      "超能力"
+    ]
   },
   {
     "id": 376,
     "name": "metagross",
     "zh": "巨金怪",
     "type": "钢",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "钢",
+      "超能力"
+    ]
   },
   {
     "id": 377,
     "name": "regirock",
     "zh": "雷吉洛克",
     "type": "岩石",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "岩石"
+    ]
   },
   {
     "id": 378,
     "name": "regice",
     "zh": "雷吉艾斯",
     "type": "冰",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "冰"
+    ]
   },
   {
     "id": 379,
     "name": "registeel",
     "zh": "雷吉斯奇鲁",
     "type": "钢",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "钢"
+    ]
   },
   {
     "id": 380,
     "name": "latias",
     "zh": "拉帝亚斯",
     "type": "龙",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "龙",
+      "超能力"
+    ]
   },
   {
     "id": 381,
     "name": "latios",
     "zh": "拉帝欧斯",
     "type": "龙",
-    "height": 2
+    "height": 2,
+    "types": [
+      "龙",
+      "超能力"
+    ]
   },
   {
     "id": 382,
     "name": "kyogre",
     "zh": "盖欧卡",
     "type": "水",
-    "height": 4.5
+    "height": 4.5,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 383,
     "name": "groudon",
     "zh": "固拉多",
     "type": "地面",
-    "height": 3.5
+    "height": 3.5,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 384,
     "name": "rayquaza",
     "zh": "烈空坐",
     "type": "龙",
-    "height": 7
+    "height": 7,
+    "types": [
+      "龙",
+      "飞行"
+    ]
   },
   {
     "id": 385,
     "name": "jirachi",
     "zh": "基拉祈",
     "type": "钢",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "钢",
+      "超能力"
+    ]
   },
   {
     "id": 386,
     "name": "deoxys",
     "zh": "代欧奇希斯",
     "type": "超能力",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 387,
     "name": "turtwig",
     "zh": "草苗龟",
     "type": "草",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 388,
     "name": "grotle",
     "zh": "树林龟",
     "type": "草",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 389,
     "name": "torterra",
     "zh": "土台龟",
     "type": "草",
-    "height": 2.2
+    "height": 2.2,
+    "types": [
+      "草",
+      "地面"
+    ]
   },
   {
     "id": 390,
     "name": "chimchar",
     "zh": "小火焰猴",
     "type": "火",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 391,
     "name": "monferno",
     "zh": "猛火猴",
     "type": "火",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "火",
+      "格斗"
+    ]
   },
   {
     "id": 392,
     "name": "infernape",
     "zh": "烈焰猴",
     "type": "火",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "火",
+      "格斗"
+    ]
   },
   {
     "id": 393,
     "name": "piplup",
     "zh": "波加曼",
     "type": "水",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 394,
     "name": "prinplup",
     "zh": "波皇子",
     "type": "水",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 395,
     "name": "empoleon",
     "zh": "帝王拿波",
     "type": "水",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "水",
+      "钢"
+    ]
   },
   {
     "id": 396,
     "name": "starly",
     "zh": "姆克儿",
     "type": "一般",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 397,
     "name": "staravia",
     "zh": "姆克鸟",
     "type": "一般",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 398,
     "name": "staraptor",
     "zh": "姆克鹰",
     "type": "一般",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 399,
     "name": "bidoof",
     "zh": "大牙狸",
     "type": "一般",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 400,
     "name": "bibarel",
     "zh": "大尾狸",
     "type": "一般",
-    "height": 1
+    "height": 1,
+    "types": [
+      "一般",
+      "水"
+    ]
   },
   {
     "id": 401,
     "name": "kricketot",
     "zh": "圆法师",
     "type": "虫",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 402,
     "name": "kricketune",
     "zh": "音箱蟀",
     "type": "虫",
-    "height": 1
+    "height": 1,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 403,
     "name": "shinx",
     "zh": "小猫怪",
     "type": "电",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 404,
     "name": "luxio",
     "zh": "勒克猫",
     "type": "电",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 405,
     "name": "luxray",
     "zh": "伦琴猫",
     "type": "电",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 406,
     "name": "budew",
     "zh": "含羞苞",
     "type": "草",
-    "height": 0.2
+    "height": 0.2,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 407,
     "name": "roserade",
     "zh": "罗丝雷朵",
     "type": "草",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 408,
     "name": "cranidos",
     "zh": "头盖龙",
     "type": "岩石",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "岩石"
+    ]
   },
   {
     "id": 409,
     "name": "rampardos",
     "zh": "战槌龙",
     "type": "岩石",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "岩石"
+    ]
   },
   {
     "id": 410,
     "name": "shieldon",
     "zh": "盾甲龙",
     "type": "岩石",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "岩石",
+      "钢"
+    ]
   },
   {
     "id": 411,
     "name": "bastiodon",
     "zh": "护城龙",
     "type": "岩石",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "岩石",
+      "钢"
+    ]
   },
   {
     "id": 412,
     "name": "burmy",
     "zh": "结草儿",
     "type": "虫",
-    "height": 0.2
+    "height": 0.2,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 413,
     "name": "wormadam",
     "zh": "结草贵妇",
     "type": "虫",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "虫",
+      "草"
+    ]
   },
   {
     "id": 414,
     "name": "mothim",
     "zh": "绅士蛾",
     "type": "虫",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 415,
     "name": "combee",
     "zh": "三蜜蜂",
     "type": "虫",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 416,
     "name": "vespiquen",
     "zh": "蜂女王",
     "type": "虫",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 417,
     "name": "pachirisu",
     "zh": "帕奇利兹",
     "type": "电",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 418,
     "name": "buizel",
     "zh": "泳圈鼬",
     "type": "水",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 419,
     "name": "floatzel",
     "zh": "浮潜鼬",
     "type": "水",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 420,
     "name": "cherubi",
     "zh": "樱花宝",
     "type": "草",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 421,
     "name": "cherrim",
     "zh": "樱花儿",
     "type": "草",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 422,
     "name": "shellos",
     "zh": "无壳海兔",
     "type": "水",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 423,
     "name": "gastrodon",
     "zh": "海兔兽",
     "type": "水",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "水",
+      "地面"
+    ]
   },
   {
     "id": 424,
     "name": "ambipom",
     "zh": "双尾怪手",
     "type": "一般",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 425,
     "name": "drifloon",
     "zh": "飘飘球",
     "type": "幽灵",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "幽灵",
+      "飞行"
+    ]
   },
   {
     "id": 426,
     "name": "drifblim",
     "zh": "随风球",
     "type": "幽灵",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "幽灵",
+      "飞行"
+    ]
   },
   {
     "id": 427,
     "name": "buneary",
     "zh": "卷卷耳",
     "type": "一般",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 428,
     "name": "lopunny",
     "zh": "长耳兔",
     "type": "一般",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 429,
     "name": "mismagius",
     "zh": "梦妖魔",
     "type": "幽灵",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "幽灵"
+    ]
   },
   {
     "id": 430,
     "name": "honchkrow",
     "zh": "乌鸦头头",
     "type": "恶",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "恶",
+      "飞行"
+    ]
   },
   {
     "id": 431,
     "name": "glameow",
     "zh": "魅力喵",
     "type": "一般",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 432,
     "name": "purugly",
     "zh": "东施喵",
     "type": "一般",
-    "height": 1
+    "height": 1,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 433,
     "name": "chingling",
     "zh": "铃铛响",
     "type": "超能力",
-    "height": 0.2
+    "height": 0.2,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 434,
     "name": "stunky",
     "zh": "臭鼬噗",
     "type": "毒",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "毒",
+      "恶"
+    ]
   },
   {
     "id": 435,
     "name": "skuntank",
     "zh": "坦克臭鼬",
     "type": "毒",
-    "height": 1
+    "height": 1,
+    "types": [
+      "毒",
+      "恶"
+    ]
   },
   {
     "id": 436,
     "name": "bronzor",
     "zh": "铜镜怪",
     "type": "钢",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "钢",
+      "超能力"
+    ]
   },
   {
     "id": 437,
     "name": "bronzong",
     "zh": "青铜钟",
     "type": "钢",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "钢",
+      "超能力"
+    ]
   },
   {
     "id": 438,
     "name": "bonsly",
     "zh": "盆才怪",
     "type": "岩石",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "岩石"
+    ]
   },
   {
     "id": 439,
     "name": "mime-jr",
     "zh": "魔尼尼",
     "type": "超能力",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "超能力",
+      "妖精"
+    ]
   },
   {
     "id": 440,
     "name": "happiny",
     "zh": "小福蛋",
     "type": "一般",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 441,
     "name": "chatot",
     "zh": "聒噪鸟",
     "type": "一般",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 442,
     "name": "spiritomb",
     "zh": "花岩怪",
     "type": "幽灵",
-    "height": 1
+    "height": 1,
+    "types": [
+      "幽灵",
+      "恶"
+    ]
   },
   {
     "id": 443,
     "name": "gible",
     "zh": "圆陆鲨",
     "type": "龙",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "龙",
+      "地面"
+    ]
   },
   {
     "id": 444,
     "name": "gabite",
     "zh": "尖牙陆鲨",
     "type": "龙",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "龙",
+      "地面"
+    ]
   },
   {
     "id": 445,
     "name": "garchomp",
     "zh": "烈咬陆鲨",
     "type": "龙",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "龙",
+      "地面"
+    ]
   },
   {
     "id": 446,
     "name": "munchlax",
     "zh": "小卡比兽",
     "type": "一般",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 447,
     "name": "riolu",
     "zh": "利欧路",
     "type": "格斗",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 448,
     "name": "lucario",
     "zh": "路卡利欧",
     "type": "格斗",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "格斗",
+      "钢"
+    ]
   },
   {
     "id": 449,
     "name": "hippopotas",
     "zh": "沙河马",
     "type": "地面",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 450,
     "name": "hippowdon",
     "zh": "河马兽",
     "type": "地面",
-    "height": 2
+    "height": 2,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 451,
     "name": "skorupi",
     "zh": "钳尾蝎",
     "type": "毒",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "毒",
+      "虫"
+    ]
   },
   {
     "id": 452,
     "name": "drapion",
     "zh": "龙王蝎",
     "type": "毒",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "毒",
+      "恶"
+    ]
   },
   {
     "id": 453,
     "name": "croagunk",
     "zh": "不良蛙",
     "type": "毒",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "毒",
+      "格斗"
+    ]
   },
   {
     "id": 454,
     "name": "toxicroak",
     "zh": "毒骷蛙",
     "type": "毒",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "毒",
+      "格斗"
+    ]
   },
   {
     "id": 455,
     "name": "carnivine",
     "zh": "尖牙笼",
     "type": "草",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 456,
     "name": "finneon",
     "zh": "荧光鱼",
     "type": "水",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 457,
     "name": "lumineon",
     "zh": "霓虹鱼",
     "type": "水",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 458,
     "name": "mantyke",
     "zh": "小球飞鱼",
     "type": "水",
-    "height": 1
+    "height": 1,
+    "types": [
+      "水",
+      "飞行"
+    ]
   },
   {
     "id": 459,
     "name": "snover",
     "zh": "雪笠怪",
     "type": "草",
-    "height": 1
+    "height": 1,
+    "types": [
+      "草",
+      "冰"
+    ]
   },
   {
     "id": 460,
     "name": "abomasnow",
     "zh": "暴雪王",
     "type": "草",
-    "height": 2.2
+    "height": 2.2,
+    "types": [
+      "草",
+      "冰"
+    ]
   },
   {
     "id": 461,
     "name": "weavile",
     "zh": "玛狃拉",
     "type": "恶",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "恶",
+      "冰"
+    ]
   },
   {
     "id": 462,
     "name": "magnezone",
     "zh": "自爆磁怪",
     "type": "电",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "电",
+      "钢"
+    ]
   },
   {
     "id": 463,
     "name": "lickilicky",
     "zh": "大舌舔",
     "type": "一般",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 464,
     "name": "rhyperior",
     "zh": "超甲狂犀",
     "type": "地面",
-    "height": 2.4
+    "height": 2.4,
+    "types": [
+      "地面",
+      "岩石"
+    ]
   },
   {
     "id": 465,
     "name": "tangrowth",
     "zh": "巨蔓藤",
     "type": "草",
-    "height": 2
+    "height": 2,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 466,
     "name": "electivire",
     "zh": "电击魔兽",
     "type": "电",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 467,
     "name": "magmortar",
     "zh": "鸭嘴炎兽",
     "type": "火",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 468,
     "name": "togekiss",
     "zh": "波克基斯",
     "type": "妖精",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "妖精",
+      "飞行"
+    ]
   },
   {
     "id": 469,
     "name": "yanmega",
     "zh": "远古巨蜓",
     "type": "虫",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "虫",
+      "飞行"
+    ]
   },
   {
     "id": 470,
     "name": "leafeon",
     "zh": "叶伊布",
     "type": "草",
-    "height": 1
+    "height": 1,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 471,
     "name": "glaceon",
     "zh": "冰伊布",
     "type": "冰",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "冰"
+    ]
   },
   {
     "id": 472,
     "name": "gliscor",
     "zh": "天蝎王",
     "type": "地面",
-    "height": 2
+    "height": 2,
+    "types": [
+      "地面",
+      "飞行"
+    ]
   },
   {
     "id": 473,
     "name": "mamoswine",
     "zh": "象牙猪",
     "type": "冰",
-    "height": 2.5
+    "height": 2.5,
+    "types": [
+      "冰",
+      "地面"
+    ]
   },
   {
     "id": 474,
     "name": "porygon-z",
     "zh": "多边兽乙型",
     "type": "一般",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 475,
     "name": "gallade",
     "zh": "艾路雷朵",
     "type": "超能力",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "超能力",
+      "格斗"
+    ]
   },
   {
     "id": 476,
     "name": "probopass",
     "zh": "大朝北鼻",
     "type": "岩石",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "岩石",
+      "钢"
+    ]
   },
   {
     "id": 477,
     "name": "dusknoir",
     "zh": "黑夜魔灵",
     "type": "幽灵",
-    "height": 2.2
+    "height": 2.2,
+    "types": [
+      "幽灵"
+    ]
   },
   {
     "id": 478,
     "name": "froslass",
     "zh": "雪妖女",
     "type": "冰",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "冰",
+      "幽灵"
+    ]
   },
   {
     "id": 479,
     "name": "rotom",
     "zh": "洛托姆",
     "type": "电",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "电",
+      "幽灵"
+    ]
   },
   {
     "id": 480,
     "name": "uxie",
     "zh": "由克希",
     "type": "超能力",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 481,
     "name": "mesprit",
     "zh": "艾姆利多",
     "type": "超能力",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 482,
     "name": "azelf",
     "zh": "亚克诺姆",
     "type": "超能力",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 483,
     "name": "dialga",
     "zh": "帝牙卢卡",
     "type": "钢",
-    "height": 5.4
+    "height": 5.4,
+    "types": [
+      "钢",
+      "龙"
+    ]
   },
   {
     "id": 484,
     "name": "palkia",
     "zh": "帕路奇亚",
     "type": "水",
-    "height": 4.2
+    "height": 4.2,
+    "types": [
+      "水",
+      "龙"
+    ]
   },
   {
     "id": 485,
     "name": "heatran",
     "zh": "席多蓝恩",
     "type": "火",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "火",
+      "钢"
+    ]
   },
   {
     "id": 486,
     "name": "regigigas",
     "zh": "雷吉奇卡斯",
     "type": "一般",
-    "height": 3.7
+    "height": 3.7,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 487,
     "name": "giratina",
     "zh": "骑拉帝纳",
     "type": "幽灵",
-    "height": 4.5
+    "height": 4.5,
+    "types": [
+      "幽灵",
+      "龙"
+    ]
   },
   {
     "id": 488,
     "name": "cresselia",
     "zh": "克雷色利亚",
     "type": "超能力",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 489,
     "name": "phione",
     "zh": "霏欧纳",
     "type": "水",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 490,
     "name": "manaphy",
     "zh": "玛纳霏",
     "type": "水",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 491,
     "name": "darkrai",
     "zh": "达克莱伊",
     "type": "恶",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "恶"
+    ]
   },
   {
     "id": 492,
     "name": "shaymin",
     "zh": "谢米",
     "type": "草",
-    "height": 0.2
+    "height": 0.2,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 493,
     "name": "arceus",
     "zh": "阿尔宙斯",
     "type": "一般",
-    "height": 3.2
+    "height": 3.2,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 494,
     "name": "victini",
     "zh": "比克提尼",
     "type": "超能力",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "超能力",
+      "火"
+    ]
   },
   {
     "id": 495,
     "name": "snivy",
     "zh": "藤藤蛇",
     "type": "草",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 496,
     "name": "servine",
     "zh": "青藤蛇",
     "type": "草",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 497,
     "name": "serperior",
     "zh": "君主蛇",
     "type": "草",
-    "height": 3.3
+    "height": 3.3,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 498,
     "name": "tepig",
     "zh": "暖暖猪",
     "type": "火",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 499,
     "name": "pignite",
     "zh": "炒炒猪",
     "type": "火",
-    "height": 1
+    "height": 1,
+    "types": [
+      "火",
+      "格斗"
+    ]
   },
   {
     "id": 500,
     "name": "emboar",
     "zh": "炎武王",
     "type": "火",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "火",
+      "格斗"
+    ]
   },
   {
     "id": 501,
     "name": "oshawott",
     "zh": "水水獭",
     "type": "水",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 502,
     "name": "dewott",
     "zh": "双刃丸",
     "type": "水",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 503,
     "name": "samurott",
     "zh": "大剑鬼",
     "type": "水",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 504,
     "name": "patrat",
     "zh": "探探鼠",
     "type": "一般",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 505,
     "name": "watchog",
     "zh": "步哨鼠",
     "type": "一般",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 506,
     "name": "lillipup",
     "zh": "小约克",
     "type": "一般",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 507,
     "name": "herdier",
     "zh": "哈约克",
     "type": "一般",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 508,
     "name": "stoutland",
     "zh": "长毛狗",
     "type": "一般",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 509,
     "name": "purrloin",
     "zh": "扒手猫",
     "type": "恶",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "恶"
+    ]
   },
   {
     "id": 510,
     "name": "liepard",
     "zh": "酷豹",
     "type": "恶",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "恶"
+    ]
   },
   {
     "id": 511,
     "name": "pansage",
     "zh": "花椰猴",
     "type": "草",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 512,
     "name": "simisage",
     "zh": "花椰猿",
     "type": "草",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 513,
     "name": "pansear",
     "zh": "爆香猴",
     "type": "火",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 514,
     "name": "simisear",
     "zh": "爆香猿",
     "type": "火",
-    "height": 1
+    "height": 1,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 515,
     "name": "panpour",
     "zh": "冷水猴",
     "type": "水",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 516,
     "name": "simipour",
     "zh": "冷水猿",
     "type": "水",
-    "height": 1
+    "height": 1,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 517,
     "name": "munna",
     "zh": "食梦梦",
     "type": "超能力",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 518,
     "name": "musharna",
     "zh": "梦梦蚀",
     "type": "超能力",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 519,
     "name": "pidove",
     "zh": "豆豆鸽",
     "type": "一般",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 520,
     "name": "tranquill",
     "zh": "咕咕鸽",
     "type": "一般",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 521,
     "name": "unfezant",
     "zh": "高傲雉鸡",
     "type": "一般",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 522,
     "name": "blitzle",
     "zh": "斑斑马",
     "type": "电",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 523,
     "name": "zebstrika",
     "zh": "雷电斑马",
     "type": "电",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 524,
     "name": "roggenrola",
     "zh": "石丸子",
     "type": "岩石",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "岩石"
+    ]
   },
   {
     "id": 525,
     "name": "boldore",
     "zh": "地幔岩",
     "type": "岩石",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "岩石"
+    ]
   },
   {
     "id": 526,
     "name": "gigalith",
     "zh": "庞岩怪",
     "type": "岩石",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "岩石"
+    ]
   },
   {
     "id": 527,
     "name": "woobat",
     "zh": "滚滚蝙蝠",
     "type": "超能力",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "超能力",
+      "飞行"
+    ]
   },
   {
     "id": 528,
     "name": "swoobat",
     "zh": "心蝙蝠",
     "type": "超能力",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "超能力",
+      "飞行"
+    ]
   },
   {
     "id": 529,
     "name": "drilbur",
     "zh": "螺钉地鼠",
     "type": "地面",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "地面"
+    ]
   },
   {
     "id": 530,
     "name": "excadrill",
     "zh": "龙头地鼠",
     "type": "地面",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "地面",
+      "钢"
+    ]
   },
   {
     "id": 531,
     "name": "audino",
     "zh": "差不多娃娃",
     "type": "一般",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 532,
     "name": "timburr",
     "zh": "搬运小匠",
     "type": "格斗",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 533,
     "name": "gurdurr",
     "zh": "铁骨土人",
     "type": "格斗",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 534,
     "name": "conkeldurr",
     "zh": "修建老匠",
     "type": "格斗",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 535,
     "name": "tympole",
     "zh": "圆蝌蚪",
     "type": "水",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 536,
     "name": "palpitoad",
     "zh": "蓝蟾蜍",
     "type": "水",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "水",
+      "地面"
+    ]
   },
   {
     "id": 537,
     "name": "seismitoad",
     "zh": "蟾蜍王",
     "type": "水",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "水",
+      "地面"
+    ]
   },
   {
     "id": 538,
     "name": "throh",
     "zh": "投摔鬼",
     "type": "格斗",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 539,
     "name": "sawk",
     "zh": "打击鬼",
     "type": "格斗",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 540,
     "name": "sewaddle",
     "zh": "虫宝包",
     "type": "虫",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "虫",
+      "草"
+    ]
   },
   {
     "id": 541,
     "name": "swadloon",
     "zh": "宝包茧",
     "type": "虫",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "虫",
+      "草"
+    ]
   },
   {
     "id": 542,
     "name": "leavanny",
     "zh": "保姆虫",
     "type": "虫",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "虫",
+      "草"
+    ]
   },
   {
     "id": 543,
     "name": "venipede",
     "zh": "百足蜈蚣",
     "type": "虫",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 544,
     "name": "whirlipede",
     "zh": "车轮球",
     "type": "虫",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 545,
     "name": "scolipede",
     "zh": "蜈蚣王",
     "type": "虫",
-    "height": 2.5
+    "height": 2.5,
+    "types": [
+      "虫",
+      "毒"
+    ]
   },
   {
     "id": 546,
     "name": "cottonee",
     "zh": "木棉球",
     "type": "草",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "草",
+      "妖精"
+    ]
   },
   {
     "id": 547,
     "name": "whimsicott",
     "zh": "风妖精",
     "type": "草",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "草",
+      "妖精"
+    ]
   },
   {
     "id": 548,
     "name": "petilil",
     "zh": "百合根娃娃",
     "type": "草",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 549,
     "name": "lilligant",
     "zh": "裙儿小姐",
     "type": "草",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 550,
     "name": "basculin",
     "zh": "野蛮鲈鱼",
     "type": "水",
-    "height": 1
+    "height": 1,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 551,
     "name": "sandile",
     "zh": "黑眼鳄",
     "type": "地面",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "地面",
+      "恶"
+    ]
   },
   {
     "id": 552,
     "name": "krokorok",
     "zh": "混混鳄",
     "type": "地面",
-    "height": 1
+    "height": 1,
+    "types": [
+      "地面",
+      "恶"
+    ]
   },
   {
     "id": 553,
     "name": "krookodile",
     "zh": "流氓鳄",
     "type": "地面",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "地面",
+      "恶"
+    ]
   },
   {
     "id": 554,
     "name": "darumaka",
     "zh": "火红不倒翁",
     "type": "火",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 555,
     "name": "darmanitan",
     "zh": "达摩狒狒",
     "type": "火",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 556,
     "name": "maractus",
     "zh": "沙铃仙人掌",
     "type": "草",
-    "height": 1
+    "height": 1,
+    "types": [
+      "草"
+    ]
   },
   {
     "id": 557,
     "name": "dwebble",
     "zh": "石居蟹",
     "type": "虫",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "虫",
+      "岩石"
+    ]
   },
   {
     "id": 558,
     "name": "crustle",
     "zh": "岩殿居蟹",
     "type": "虫",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "虫",
+      "岩石"
+    ]
   },
   {
     "id": 559,
     "name": "scraggy",
     "zh": "滑滑小子",
     "type": "恶",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "恶",
+      "格斗"
+    ]
   },
   {
     "id": 560,
     "name": "scrafty",
     "zh": "头巾混混",
     "type": "恶",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "恶",
+      "格斗"
+    ]
   },
   {
     "id": 561,
     "name": "sigilyph",
     "zh": "象征鸟",
     "type": "超能力",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "超能力",
+      "飞行"
+    ]
   },
   {
     "id": 562,
     "name": "yamask",
     "zh": "哭哭面具",
     "type": "幽灵",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "幽灵"
+    ]
   },
   {
     "id": 563,
     "name": "cofagrigus",
     "zh": "迭失棺",
     "type": "幽灵",
-    "height": 1.7
+    "height": 1.7,
+    "types": [
+      "幽灵"
+    ]
   },
   {
     "id": 564,
     "name": "tirtouga",
     "zh": "原盖海龟",
     "type": "水",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "水",
+      "岩石"
+    ]
   },
   {
     "id": 565,
     "name": "carracosta",
     "zh": "肋骨海龟",
     "type": "水",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "水",
+      "岩石"
+    ]
   },
   {
     "id": 566,
     "name": "archen",
     "zh": "始祖小鸟",
     "type": "岩石",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "岩石",
+      "飞行"
+    ]
   },
   {
     "id": 567,
     "name": "archeops",
     "zh": "始祖大鸟",
     "type": "岩石",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "岩石",
+      "飞行"
+    ]
   },
   {
     "id": 568,
     "name": "trubbish",
     "zh": "破破袋",
     "type": "毒",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 569,
     "name": "garbodor",
     "zh": "灰尘山",
     "type": "毒",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "毒"
+    ]
   },
   {
     "id": 570,
     "name": "zorua",
     "zh": "索罗亚",
     "type": "恶",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "恶"
+    ]
   },
   {
     "id": 571,
     "name": "zoroark",
     "zh": "索罗亚克",
     "type": "恶",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "恶"
+    ]
   },
   {
     "id": 572,
     "name": "minccino",
     "zh": "泡沫栗鼠",
     "type": "一般",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 573,
     "name": "cinccino",
     "zh": "奇诺栗鼠",
     "type": "一般",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 574,
     "name": "gothita",
     "zh": "哥德宝宝",
     "type": "超能力",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 575,
     "name": "gothorita",
     "zh": "哥德小童",
     "type": "超能力",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 576,
     "name": "gothitelle",
     "zh": "哥德小姐",
     "type": "超能力",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 577,
     "name": "solosis",
     "zh": "单卵细胞球",
     "type": "超能力",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 578,
     "name": "duosion",
     "zh": "双卵细胞球",
     "type": "超能力",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 579,
     "name": "reuniclus",
     "zh": "人造细胞卵",
     "type": "超能力",
-    "height": 1
+    "height": 1,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 580,
     "name": "ducklett",
     "zh": "鸭宝宝",
     "type": "水",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "水",
+      "飞行"
+    ]
   },
   {
     "id": 581,
     "name": "swanna",
     "zh": "舞天鹅",
     "type": "水",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "水",
+      "飞行"
+    ]
   },
   {
     "id": 582,
     "name": "vanillite",
     "zh": "迷你冰",
     "type": "冰",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "冰"
+    ]
   },
   {
     "id": 583,
     "name": "vanillish",
     "zh": "多多冰",
     "type": "冰",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "冰"
+    ]
   },
   {
     "id": 584,
     "name": "vanilluxe",
     "zh": "双倍多多冰",
     "type": "冰",
-    "height": 1.3
+    "height": 1.3,
+    "types": [
+      "冰"
+    ]
   },
   {
     "id": 585,
     "name": "deerling",
     "zh": "四季鹿",
     "type": "一般",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "一般",
+      "草"
+    ]
   },
   {
     "id": 586,
     "name": "sawsbuck",
     "zh": "萌芽鹿",
     "type": "一般",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "一般",
+      "草"
+    ]
   },
   {
     "id": 587,
     "name": "emolga",
     "zh": "电飞鼠",
     "type": "电",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "电",
+      "飞行"
+    ]
   },
   {
     "id": 588,
     "name": "karrablast",
     "zh": "盖盖虫",
     "type": "虫",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 589,
     "name": "escavalier",
     "zh": "骑士蜗牛",
     "type": "虫",
-    "height": 1
+    "height": 1,
+    "types": [
+      "虫",
+      "钢"
+    ]
   },
   {
     "id": 590,
     "name": "foongus",
     "zh": "哎呀球菇",
     "type": "草",
-    "height": 0.2
+    "height": 0.2,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 591,
     "name": "amoonguss",
     "zh": "败露球菇",
     "type": "草",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "草",
+      "毒"
+    ]
   },
   {
     "id": 592,
     "name": "frillish",
     "zh": "轻飘飘",
     "type": "水",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "水",
+      "幽灵"
+    ]
   },
   {
     "id": 593,
     "name": "jellicent",
     "zh": "胖嘟嘟",
     "type": "水",
-    "height": 2.2
+    "height": 2.2,
+    "types": [
+      "水",
+      "幽灵"
+    ]
   },
   {
     "id": 594,
     "name": "alomomola",
     "zh": "保姆曼波",
     "type": "水",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "水"
+    ]
   },
   {
     "id": 595,
     "name": "joltik",
     "zh": "电电虫",
     "type": "虫",
-    "height": 0.1
+    "height": 0.1,
+    "types": [
+      "虫",
+      "电"
+    ]
   },
   {
     "id": 596,
     "name": "galvantula",
     "zh": "电蜘蛛",
     "type": "虫",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "虫",
+      "电"
+    ]
   },
   {
     "id": 597,
     "name": "ferroseed",
     "zh": "种子铁球",
     "type": "草",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "草",
+      "钢"
+    ]
   },
   {
     "id": 598,
     "name": "ferrothorn",
     "zh": "坚果哑铃",
     "type": "草",
-    "height": 1
+    "height": 1,
+    "types": [
+      "草",
+      "钢"
+    ]
   },
   {
     "id": 599,
     "name": "klink",
     "zh": "齿轮儿",
     "type": "钢",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "钢"
+    ]
   },
   {
     "id": 600,
     "name": "klang",
     "zh": "齿轮组",
     "type": "钢",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "钢"
+    ]
   },
   {
     "id": 601,
     "name": "klinklang",
     "zh": "齿轮怪",
     "type": "钢",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "钢"
+    ]
   },
   {
     "id": 602,
     "name": "tynamo",
     "zh": "麻麻小鱼",
     "type": "电",
-    "height": 0.2
+    "height": 0.2,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 603,
     "name": "eelektrik",
     "zh": "麻麻鳗",
     "type": "电",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 604,
     "name": "eelektross",
     "zh": "麻麻鳗鱼王",
     "type": "电",
-    "height": 2.1
+    "height": 2.1,
+    "types": [
+      "电"
+    ]
   },
   {
     "id": 605,
     "name": "elgyem",
     "zh": "小灰怪",
     "type": "超能力",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 606,
     "name": "beheeyem",
     "zh": "大宇怪",
     "type": "超能力",
-    "height": 1
+    "height": 1,
+    "types": [
+      "超能力"
+    ]
   },
   {
     "id": 607,
     "name": "litwick",
     "zh": "烛光灵",
     "type": "幽灵",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "幽灵",
+      "火"
+    ]
   },
   {
     "id": 608,
     "name": "lampent",
     "zh": "灯火幽灵",
     "type": "幽灵",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "幽灵",
+      "火"
+    ]
   },
   {
     "id": 609,
     "name": "chandelure",
     "zh": "水晶灯火灵",
     "type": "幽灵",
-    "height": 1
+    "height": 1,
+    "types": [
+      "幽灵",
+      "火"
+    ]
   },
   {
     "id": 610,
     "name": "axew",
     "zh": "牙牙",
     "type": "龙",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "龙"
+    ]
   },
   {
     "id": 611,
     "name": "fraxure",
     "zh": "斧牙龙",
     "type": "龙",
-    "height": 1
+    "height": 1,
+    "types": [
+      "龙"
+    ]
   },
   {
     "id": 612,
     "name": "haxorus",
     "zh": "双斧战龙",
     "type": "龙",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "龙"
+    ]
   },
   {
     "id": 613,
     "name": "cubchoo",
     "zh": "喷嚏熊",
     "type": "冰",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "冰"
+    ]
   },
   {
     "id": 614,
     "name": "beartic",
     "zh": "冻原熊",
     "type": "冰",
-    "height": 2.6
+    "height": 2.6,
+    "types": [
+      "冰"
+    ]
   },
   {
     "id": 615,
     "name": "cryogonal",
     "zh": "几何雪花",
     "type": "冰",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "冰"
+    ]
   },
   {
     "id": 616,
     "name": "shelmet",
     "zh": "小嘴蜗",
     "type": "虫",
-    "height": 0.4
+    "height": 0.4,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 617,
     "name": "accelgor",
     "zh": "敏捷虫",
     "type": "虫",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "虫"
+    ]
   },
   {
     "id": 618,
     "name": "stunfisk",
     "zh": "泥巴鱼",
     "type": "地面",
-    "height": 0.7
+    "height": 0.7,
+    "types": [
+      "地面",
+      "电"
+    ]
   },
   {
     "id": 619,
     "name": "mienfoo",
     "zh": "功夫鼬",
     "type": "格斗",
-    "height": 0.9
+    "height": 0.9,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 620,
     "name": "mienshao",
     "zh": "师父鼬",
     "type": "格斗",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "格斗"
+    ]
   },
   {
     "id": 621,
     "name": "druddigon",
     "zh": "赤面龙",
     "type": "龙",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "龙"
+    ]
   },
   {
     "id": 622,
     "name": "golett",
     "zh": "泥偶小人",
     "type": "地面",
-    "height": 1
+    "height": 1,
+    "types": [
+      "地面",
+      "幽灵"
+    ]
   },
   {
     "id": 623,
     "name": "golurk",
     "zh": "泥偶巨人",
     "type": "地面",
-    "height": 2.8
+    "height": 2.8,
+    "types": [
+      "地面",
+      "幽灵"
+    ]
   },
   {
     "id": 624,
     "name": "pawniard",
     "zh": "驹刀小兵",
     "type": "恶",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "恶",
+      "钢"
+    ]
   },
   {
     "id": 625,
     "name": "bisharp",
     "zh": "劈斩司令",
     "type": "恶",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "恶",
+      "钢"
+    ]
   },
   {
     "id": 626,
     "name": "bouffalant",
     "zh": "爆炸头水牛",
     "type": "一般",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "一般"
+    ]
   },
   {
     "id": 627,
     "name": "rufflet",
     "zh": "毛头小鹰",
     "type": "一般",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 628,
     "name": "braviary",
     "zh": "勇士雄鹰",
     "type": "一般",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "一般",
+      "飞行"
+    ]
   },
   {
     "id": 629,
     "name": "vullaby",
     "zh": "秃鹰丫头",
     "type": "恶",
-    "height": 0.5
+    "height": 0.5,
+    "types": [
+      "恶",
+      "飞行"
+    ]
   },
   {
     "id": 630,
     "name": "mandibuzz",
     "zh": "秃鹰娜",
     "type": "恶",
-    "height": 1.2
+    "height": 1.2,
+    "types": [
+      "恶",
+      "飞行"
+    ]
   },
   {
     "id": 631,
     "name": "heatmor",
     "zh": "熔蚁兽",
     "type": "火",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "火"
+    ]
   },
   {
     "id": 632,
     "name": "durant",
     "zh": "铁蚁",
     "type": "虫",
-    "height": 0.3
+    "height": 0.3,
+    "types": [
+      "虫",
+      "钢"
+    ]
   },
   {
     "id": 633,
     "name": "deino",
     "zh": "单首龙",
     "type": "恶",
-    "height": 0.8
+    "height": 0.8,
+    "types": [
+      "恶",
+      "龙"
+    ]
   },
   {
     "id": 634,
     "name": "zweilous",
     "zh": "双首暴龙",
     "type": "恶",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "恶",
+      "龙"
+    ]
   },
   {
     "id": 635,
     "name": "hydreigon",
     "zh": "三首恶龙",
     "type": "恶",
-    "height": 1.8
+    "height": 1.8,
+    "types": [
+      "恶",
+      "龙"
+    ]
   },
   {
     "id": 636,
     "name": "larvesta",
     "zh": "燃烧虫",
     "type": "虫",
-    "height": 1.1
+    "height": 1.1,
+    "types": [
+      "虫",
+      "火"
+    ]
   },
   {
     "id": 637,
     "name": "volcarona",
     "zh": "火神蛾",
     "type": "虫",
-    "height": 1.6
+    "height": 1.6,
+    "types": [
+      "虫",
+      "火"
+    ]
   },
   {
     "id": 638,
     "name": "cobalion",
     "zh": "勾帕路翁",
     "type": "钢",
-    "height": 2.1
+    "height": 2.1,
+    "types": [
+      "钢",
+      "格斗"
+    ]
   },
   {
     "id": 639,
     "name": "terrakion",
     "zh": "代拉基翁",
     "type": "岩石",
-    "height": 1.9
+    "height": 1.9,
+    "types": [
+      "岩石",
+      "格斗"
+    ]
   },
   {
     "id": 640,
     "name": "virizion",
     "zh": "毕力吉翁",
     "type": "草",
-    "height": 2
+    "height": 2,
+    "types": [
+      "草",
+      "格斗"
+    ]
   },
   {
     "id": 641,
     "name": "tornadus",
     "zh": "龙卷云",
     "type": "飞行",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "飞行"
+    ]
   },
   {
     "id": 642,
     "name": "thundurus",
     "zh": "雷电云",
     "type": "电",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "电",
+      "飞行"
+    ]
   },
   {
     "id": 643,
     "name": "reshiram",
     "zh": "莱希拉姆",
     "type": "龙",
-    "height": 3.2
+    "height": 3.2,
+    "types": [
+      "龙",
+      "火"
+    ]
   },
   {
     "id": 644,
     "name": "zekrom",
     "zh": "捷克罗姆",
     "type": "龙",
-    "height": 2.9
+    "height": 2.9,
+    "types": [
+      "龙",
+      "电"
+    ]
   },
   {
     "id": 645,
     "name": "landorus",
     "zh": "土地云",
     "type": "地面",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "地面",
+      "飞行"
+    ]
   },
   {
     "id": 646,
     "name": "kyurem",
     "zh": "酋雷姆",
     "type": "龙",
-    "height": 3
+    "height": 3,
+    "types": [
+      "龙",
+      "冰"
+    ]
   },
   {
     "id": 647,
     "name": "keldeo",
     "zh": "凯路迪欧",
     "type": "水",
-    "height": 1.4
+    "height": 1.4,
+    "types": [
+      "水",
+      "格斗"
+    ]
   },
   {
     "id": 648,
     "name": "meloetta",
     "zh": "美洛耶塔",
     "type": "一般",
-    "height": 0.6
+    "height": 0.6,
+    "types": [
+      "一般",
+      "超能力"
+    ]
   },
   {
     "id": 649,
     "name": "genesect",
     "zh": "盖诺赛克特",
     "type": "虫",
-    "height": 1.5
+    "height": 1.5,
+    "types": [
+      "虫",
+      "钢"
+    ]
   }
 ]

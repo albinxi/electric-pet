@@ -33,6 +33,7 @@ const DEFAULT_MOVES = {
   恶: { name: '恶之波动', fx: 'dark' },
   钢: { name: '加农光炮', fx: 'steel' },
   妖精: { name: '月亮之力', fx: 'fairy' },
+  未知图腾: { name: '觉醒力量', fx: 'psychic' },
 };
 
 const added = [];
@@ -69,7 +70,17 @@ for (const e of added) {
 }
 lines.push(`};`);
 lines.push(``);
-lines.push(`module.exports = { CHARACTERS, HEIGHTS, SIGNATURE_MOVES };`);
+// 双属性表：覆盖全部图鉴条目（含主表已有 78 只），pet-state 合并时挂到角色上
+const TYPES = {};
+for (const e of entries) {
+  if (Array.isArray(e.types) && e.types.length) TYPES[e.name] = e.types;
+}
+// 主表 27 只（六代后）来自 extra-types.json
+const extra = JSON.parse(fs.readFileSync(path.join(__dirname, 'extra-types.json'), 'utf8'));
+Object.assign(TYPES, extra);
+lines.push(`const TYPES = ${JSON.stringify(TYPES)};`);
+lines.push(``);
+lines.push(`module.exports = { CHARACTERS, HEIGHTS, SIGNATURE_MOVES, TYPES };`);
 lines.push(``);
 
 fs.writeFileSync(path.join(__dirname, '..', 'src', 'main', 'pokedex-data.js'), lines.join('\n'));
