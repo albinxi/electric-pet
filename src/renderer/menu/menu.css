@@ -75,6 +75,28 @@ body.fly-left { flex-direction: row-reverse; }
 }
 #pet-name { font-size: 14px; color: #e8e4de; letter-spacing: 1px; }
 
+#search-wrap {
+  padding: 8px 10px;
+  border-bottom: 1px solid #2c2c36;
+}
+#search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  border: 1px solid #34343e;
+  border-radius: 8px;
+  background: #14141a;
+  color: #e8e4de;
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 1px;
+  outline: none;
+  user-select: text;
+  -webkit-user-select: text;
+}
+#search:focus { border-color: #e03828; }
+#search::placeholder { color: #6a6a78; }
+
 /* 菜单列表 */
 #menu-list, #flyout .fly-list {
   flex: 1;

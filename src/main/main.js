@@ -7,6 +7,7 @@ const {
   app,
   BrowserWindow,
   Tray,
+  Menu,
   ipcMain,
   screen,
   nativeImage,
@@ -33,14 +34,53 @@ let roaming = process.env.PET_ROAM !== '0'; // PET_ROAM=0 可关闭漫游（便�
 
 // ---------- 窗口 ----------
 
-function createPetWindow() {
+function defaultPetPosition() {
   const { width, height } = screen.getPrimaryDisplay().workAreaSize;
+  return {
+    x: Math.round(width / 2 - winSize / 2),
+    y: Math.round(height - winSize - 40),
+  };
+}
+
+function restoredPetPosition() {
+  if (!Number.isFinite(state.x) || !Number.isFinite(state.y)) return defaultPetPosition();
+  const displays = screen.getAllDisplays();
+  const hit = displays.find((d) => {
+    const a = d.workArea;
+    return state.x >= a.x && state.x < a.x + a.width && state.y >= a.y && state.y < a.y + a.height;
+  });
+  if (!hit) return defaultPetPosition();
+  const area = hit.workArea;
+  return {
+    x: Math.round(Math.max(area.x, Math.min(area.x + area.width - winSize, state.x))),
+    y: Math.round(Math.max(area.y, Math.min(area.y + area.height - winSize, state.y))),
+  };
+}
+
+function captureWindowState() {
+  if (!state) return;
+  state.roaming = roaming;
+  if (petWin) {
+    const b = petWin.getBounds();
+    state.x = b.x;
+    state.y = b.y;
+  }
+}
+
+function persistState() {
+  if (!state) return;
+  captureWindowState();
+  saveState(state);
+}
+
+function createPetWindow() {
   winSize = pet.snapshot(state).winSize; // 启动时按当前宠物定窗口尺寸
+  const pos = restoredPetPosition();
   petWin = new BrowserWindow({
     width: winSize,
     height: winSize,
-    x: Math.round(width / 2 - winSize / 2),
-    y: Math.round(height - winSize - 40),
+    x: pos.x,
+    y: pos.y,
     transparent: true,
     frame: false,
     alwaysOnTop: true,
@@ -56,9 +96,25 @@ function createPetWindow() {
   });
   petWin.setAlwaysOnTop(true, 'screen-saver');
   petWin.loadFile(path.join(__dirname, '..', 'renderer', 'pet', 'index.html'));
+  petWin.webContents.on('did-finish-load', () => broadcast());
+  petWin.on('moved', () => persistState());
   petWin.on('closed', () => {
     petWin = null;
   });
+}
+
+function ensurePetWindow() {
+  if (petWin) {
+    if (petWin.isMinimized()) petWin.restore();
+    petWin.show();
+    petWin.focus();
+    return;
+  }
+  createPetWindow();
+}
+
+function hidePetWindow() {
+  if (petWin) petWin.hide();
 }
 
 // ---------- 图鉴风格菜单窗口 ----------
@@ -66,7 +122,7 @@ function createPetWindow() {
 const MENU_PANEL_W = 224; // 主面板宽
 const FLYOUT_W = 320; // 侧弹子菜单宽（显示「中文 / 英文」需加宽，须与 menu.css #flyout 一致）
 const MENU_WIN_W = MENU_PANEL_W + 8 + FLYOUT_W; // 窗口总宽（透明底，两面板并排）
-const MENU_WIN_H = 430;
+const MENU_WIN_H = 470;
 
 let menuSide = 'right'; // 菜单在宠物哪一侧（决定子菜单飞出方向）
 
@@ -117,7 +173,7 @@ function openMenu() {
   });
 }
 
-/** 菜单数据：快照 + 按系别分组的宠物列表 + 漫游开关 */
+/** 菜单数据：快照 + 按系别分组的宠物列表 + 漫游开关 + 收藏 */
 function menuData() {
   const snap = pet.snapshot(state);
   const byType = new Map();
@@ -133,9 +189,13 @@ function menuData() {
     ...pet.TYPE_ORDER.filter((t) => byType.has(t)),
     ...[...byType.keys()].filter((t) => !pet.TYPE_ORDER.includes(t)),
   ];
+  const party = (state.party || [])
+    .filter((id) => pet.CHARACTERS[id])
+    .map((id) => ({ id, name: pet.CHARACTERS[id].name }));
   return {
     snap,
     groups: types.map((t) => ({ type: t, chars: byType.get(t) })),
+    party,
     roaming,
     side: menuSide, // 子菜单飞出方向：菜单在宠物右侧则向右飞，反之向左
     ballStyles: pet.BALL_STYLES,
@@ -143,6 +203,7 @@ function menuData() {
 }
 
 function handleMenuAction(cmd) {
+  if (cmd.kind === 'search') return pet.searchCharacters(cmd.query);
   switch (cmd.kind) {
     case 'switch':
       switchCharacter(cmd.id);
@@ -155,6 +216,7 @@ function handleMenuAction(cmd) {
       break;
     case 'roam':
       roaming = !roaming;
+      persistState();
       break;
     case 'quit':
       app.quit();
@@ -172,25 +234,44 @@ function trayIcon() {
   return img.isEmpty() ? nativeImage.createEmpty() : img;
 }
 
+function toggleRoaming() {
+  roaming = !roaming;
+  persistState();
+}
+
+function popupTrayMenu() {
+  const visible = !!(petWin && petWin.isVisible());
+  const menu = Menu.buildFromTemplate([
+    {
+      label: visible ? '隐藏宠物' : '显示宠物',
+      click: () => {
+        if (visible) hidePetWindow();
+        else ensurePetWindow();
+      },
+    },
+    {
+      label: roaming ? '暂停漫游' : '恢复漫游',
+      click: () => toggleRoaming(),
+    },
+    { type: 'separator' },
+    { label: '退出', click: () => app.quit() },
+  ]);
+  tray.popUpContextMenu(menu);
+}
+
 function createTray() {
   tray = new Tray(trayIcon());
   tray.setToolTip('Electric.Pet 耿鬼');
-  tray.on('click', () => {
-    if (petWin) petWin.show();
-  });
+  tray.on('click', () => ensurePetWindow());
+  tray.on('right-click', () => popupTrayMenu());
 }
 
-// ---------- 行为引擎（Shimeji 式自主行为） ----------
-// 行为：待机/坐下/散步/爬屏幕边缘/顶部悬挂/掉落/打盹
-// 随机挑选 + 冷却，参考 Shimeji-ee 与 WildxHV/desktop-pet 的设计
-
-// 以安静为主：大部分时候待着/坐着，偶尔散步，偶尔亮一下成名招式
+// ---------- 行为引擎 ----------
+// 以安静为主：大部分时候待机，偶尔散步，偶尔亮一下成名招式
 const BEHAVIOR_WEIGHTS = [
-  ['idle', 40],
-  ['sit', 30],
+  ['idle', 70],
   ['walk', 12],
   ['skill', 6], // 成名招式演出（频率压低，不吵）
-  // 不再自动打盹（养成/休息功能已移除）
 ];
 
 function currentSkills() {
@@ -203,7 +284,6 @@ const engine = {
   targetX: null,
   lastBehavior: null,
   dragUntil: 0, // 拖拽中及拖拽后短暂时间暂停引擎
-  fallVy: 0,
 };
 
 function pickBehavior() {
@@ -236,10 +316,9 @@ function setBehavior(name, durationMs = 0) {
   engine.behavior = name;
   engine.until = durationMs ? Date.now() + durationMs : 0;
   engine.targetX = null;
-  engine.fallVy = 0;
   if (petWin) {
     petWin.webContents.send('pet:behavior', name);
-    petWin.webContents.send('pet:walking', name === 'walk' || name === 'climb');
+    petWin.webContents.send('pet:walking', name === 'walk');
     if (name === 'skill') {
       const skills = currentSkills();
       if (skills.length > 0) {
@@ -275,7 +354,6 @@ function engineStep() {
 
   switch (engine.behavior) {
     case 'idle':
-    case 'sit':
     case 'skill': // 原地施法，到时结束
       if (now >= engine.until) setBehavior(pickBehavior(), 0);
       break;
@@ -302,49 +380,13 @@ function engineStep() {
       break;
     }
 
-    case 'climb': {
-      // 先走到最近的垂直边缘，再向上爬
-      const leftDist = Math.abs(bounds.x - area.x);
-      const rightDist = Math.abs(bounds.x + winSize - (area.x + area.width));
-      const edgeX = leftDist <= rightDist ? area.x : area.x + area.width - winSize;
-      if (Math.abs(bounds.x - edgeX) > ROAM_STEP_PX) {
-        petWin.webContents.send('pet:facing', edgeX > bounds.x ? 'right' : 'left');
-        petWin.setPosition(
-          Math.round(bounds.x + Math.sign(edgeX - bounds.x) * ROAM_STEP_PX),
-          bounds.y
-        );
-      } else if (bounds.y > area.y) {
-        petWin.setPosition(edgeX, Math.round(bounds.y - 3)); // 向上爬
-      } else {
-        setBehavior('hang', rand(2000, 6000)); // 到顶，悬挂一会儿
-      }
-      break;
-    }
-
-    case 'hang':
-      if (now >= engine.until) setBehavior('fall', 0);
-      break;
-
-    case 'fall': {
-      engine.fallVy = Math.min(engine.fallVy + 1.2, 18); // 重力加速
-      const nextY = bounds.y + engine.fallVy;
-      if (nextY >= floorY(area)) {
-        petWin.setPosition(bounds.x, floorY(area));
-        petWin.webContents.send('pet:landed');
-        setBehavior(pickBehavior(), 0);
-      } else {
-        petWin.setPosition(bounds.x, Math.round(nextY));
-      }
-      break;
-    }
-
     default:
       setBehavior('idle', 1000);
   }
 
   // 静止类行为到时后由上面分支触发切换；这里处理刚切换后的时长设置
-  if (['idle', 'sit', 'skill'].includes(engine.behavior) && engine.until === 0) {
-    const durations = { idle: [3000, 8000], sit: [5000, 12000], skill: [3000, 4500] };
+  if (['idle', 'skill'].includes(engine.behavior) && engine.until === 0) {
+    const durations = { idle: [3000, 8000], skill: [3000, 4500] };
     const [min, max] = durations[engine.behavior];
     engine.until = now + rand(min, max);
   }
@@ -367,7 +409,8 @@ function broadcast() {
 function switchCharacter(id) {
   if (!pet.CHARACTERS[id] || state.character === id) return;
   state.character = id;
-  saveState(state);
+  state.party = pet.pushParty(state.party, id);
+  persistState();
   resizeForCurrentCharacter();
   broadcast(); // 快照带 bases，渲染层收到后重建 sprite 映射
 }
@@ -388,7 +431,7 @@ function resizeForCurrentCharacter() {
 /** 异色开关：原色 / 异色 GIF 切换 */
 function toggleShiny() {
   state.shiny = !state.shiny;
-  saveState(state);
+  persistState();
   broadcast();
 }
 
@@ -396,7 +439,7 @@ function toggleShiny() {
 function setBallStyle(style) {
   if (!pet.isBallStyle(style) || state.ballStyle === style) return;
   state.ballStyle = style;
-  saveState(state);
+  persistState();
   broadcast();
 }
 
@@ -415,6 +458,7 @@ function registerIpc() {
     if (engine.behavior !== 'idle') setBehavior('idle', 1500);
     const b = petWin.getBounds();
     petWin.setPosition(Math.round(b.x + dx), Math.round(b.y + dy));
+    persistState();
   });
 }
 
@@ -425,18 +469,20 @@ if (!gotLock) {
   app.quit();
 } else {
   app.on('second-instance', () => {
-    if (petWin) {
-      if (petWin.isMinimized()) petWin.restore();
-      petWin.show();
-      petWin.focus();
-    }
+    ensurePetWindow();
   });
 }
 
 app.whenReady().then(() => {
   if (!gotLock) return;
   state = loadState();
-  saveState(state);
+  roaming = process.env.PET_ROAM === '0' ? false : state.roaming !== false;
+  if (!state.party || state.party.length === 0) {
+    state.party = pet.pushParty([], state.character);
+  } else if (!state.party.includes(state.character)) {
+    state.party = pet.pushParty(state.party, state.character);
+  }
+  persistState();
 
   createPetWindow();
   createTray();
@@ -444,13 +490,13 @@ app.whenReady().then(() => {
   startRoam();
 
   // 兜底定期存档
-  setInterval(() => saveState(state), 10 * 1000);
+  setInterval(() => persistState(), 10 * 1000);
 
   broadcast();
 });
 
 app.on('before-quit', () => {
-  if (state) saveState(state);
+  persistState();
   if (roamTimer) clearInterval(roamTimer);
 });
 

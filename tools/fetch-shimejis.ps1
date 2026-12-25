@@ -13,7 +13,7 @@ $packs = @(
   'pokemon-togekiss-by-sparkus','pokemon-tyranitar-by-sparkus','pokemon-umbreon-by-sparkus',
   'pokemon-zangoose-by-icantjoinfacebook','pokemon-zorua-by-stabicon','pokemon-zweilous-by-dead-end-king'
 )
-$root = 'D:\git\Electric.Pet\模板\shimeji'
+$root = 'D:\git\Electric.Pet\templates\shimeji'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 Add-Type -AssemblyName System.Net.Http
 $client = New-Object System.Net.Http.HttpClient

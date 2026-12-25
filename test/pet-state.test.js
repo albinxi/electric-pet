@@ -11,6 +11,10 @@ const pet = require('../src/main/pet-state');
   assert.strictEqual(s.character, pet.DEFAULT_CHARACTER, 'default character');
   assert.strictEqual(s.shiny, false, 'default not shiny');
   assert.strictEqual(s.ballStyle, 'official', 'default ball style');
+  assert.strictEqual(s.roaming, true, 'default roaming');
+  assert.strictEqual(s.x, null, 'default x');
+  assert.strictEqual(s.y, null, 'default y');
+  assert.deepStrictEqual(s.party, [pet.DEFAULT_CHARACTER], 'default party');
 }
 
 // 每只小精灵都有成名招式；SD 版沿用原色招式
@@ -91,6 +95,46 @@ const pet = require('../src/main/pet-state');
     assert(pet.CHARACTERS[`${id}-sd`], `${id} has SD variant`);
     assert.strictEqual(pet.CHARACTERS[`${id}-sd`].type, '特殊时装', `${id}-sd type`);
   }
+}
+
+// 收藏：最近切换置顶，去重，最多 6 只
+{
+  assert.strictEqual(pet.PARTY_SIZE, 6);
+  let party = pet.pushParty([], 'gengar');
+  party = pet.pushParty(party, 'pikachu');
+  party = pet.pushParty(party, 'gengar');
+  assert.deepStrictEqual(party, ['gengar', 'pikachu'], 're-switch moves to front');
+  for (const id of ['eevee', 'mew', 'snorlax', 'charmander', 'squirtle']) {
+    party = pet.pushParty(party, id);
+  }
+  assert.strictEqual(party.length, 6, 'party capped at 6');
+  assert.strictEqual(party[0], 'squirtle', 'latest first');
+  assert(!party.includes('pikachu'), 'oldest dropped');
+}
+
+// 搜索：中文名 / 英文 id / 图鉴编号
+{
+  const byZh = pet.searchCharacters('耿鬼');
+  assert(byZh.some((h) => h.id === 'gengar'), 'search Chinese name');
+  const byEn = pet.searchCharacters('gengar');
+  assert(byEn.some((h) => h.id === 'gengar') && byEn.some((h) => h.id === 'gengar-sd'), 'search English id');
+  const byDex = pet.searchCharacters('94');
+  assert(byDex.every((h) => h.dex === 94), 'numeric query matches dex');
+  assert(byDex.some((h) => h.id === 'gengar'), 'search dex 94');
+  assert.deepStrictEqual(pet.searchCharacters(''), [], 'empty search');
+}
+
+// 叫声别名
+{
+  assert.strictEqual(pet.cryFileOf('unown-a'), 'unown');
+  assert.strictEqual(pet.cryFileOf('unown-a-sd'), 'unown');
+  assert.strictEqual(pet.cryFileOf('pikachu-rockstar'), 'pikachu');
+  assert.strictEqual(pet.cryFileOf('meowth-alola-sd'), 'meowth');
+  assert.strictEqual(pet.cryFileOf('greninja-ash'), 'greninja');
+  assert.strictEqual(pet.cryFileOf('mimikyu-busted'), 'mimikyu');
+  assert.strictEqual(pet.cryFileOf('magearna-original'), 'magearna');
+  assert.strictEqual(pet.cryFileOf('doraemon'), null);
+  assert.strictEqual(pet.cryFileOf('gengar-sd'), 'gengar');
 }
 
 console.log('pet-state tests passed');

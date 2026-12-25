@@ -5,8 +5,10 @@
 const listEl = document.getElementById('menu-list');
 const flyoutEl = document.getElementById('flyout');
 const petNameEl = document.getElementById('pet-name');
+const searchEl = document.getElementById('search');
 
 let DATA = null;
+let searchSeq = 0;
 
 function el(tag, className, text) {
   const e = document.createElement(tag);
@@ -94,6 +96,43 @@ function openBallFlyout() {
   }
 }
 
+function petLabel(ch) {
+  const isSd = ch.id.endsWith('-sd');
+  const zh = isSd ? ch.name.replace(/SD$/, '') : ch.name;
+  const en = isSd ? ch.id.replace(/-sd$/, '') : ch.id;
+  return isSd ? `${zh} / ${en} SD` : `${zh} / ${en}`;
+}
+
+async function openSearchFlyout(query) {
+  const seq = ++searchSeq;
+  const hits = await window.petAPI.menuAction({ kind: 'search', query });
+  if (seq !== searchSeq) return;
+  const list = openFlyout('搜索');
+  if (!hits.length) {
+    addItem(list, '没有匹配', () => {});
+    return;
+  }
+  for (const ch of hits) {
+    addItem(list, petLabel(ch), () => act({ kind: 'switch', id: ch.id }), {
+      current: DATA.snap.character === ch.id,
+    });
+  }
+}
+
+function openPartyFlyout() {
+  const list = openFlyout('收藏');
+  const party = DATA.party || [];
+  if (!party.length) {
+    addItem(list, '还没有收藏', () => {});
+    return;
+  }
+  for (const ch of party) {
+    addItem(list, petLabel(ch), () => act({ kind: 'switch', id: ch.id }), {
+      current: DATA.snap.character === ch.id,
+    });
+  }
+}
+
 /** 哆啦A梦（特别嘉宾）：飞出站立/飞行两个版本 */
 function openDoraemonFlyout() {
   const list = openFlyout('哆啦A梦');
@@ -115,6 +154,8 @@ function render(data) {
   listEl.innerHTML = '';
   closeFlyout();
 
+  addItem(listEl, '收藏', openPartyFlyout, { arrow: '▶' });
+  listEl.appendChild(el('div', 'separator'));
   addItem(listEl, '宠物小精灵', openTypeFlyout, { arrow: '▶' });
   // 特别嘉宾：直接切换，不进图鉴系别分组
   addItem(listEl, '哆啦A梦', openDoraemonFlyout, { arrow: '▶' });
@@ -127,6 +168,16 @@ function render(data) {
   addItem(listEl, roaming ? '暂停漫游' : '恢复漫游', () => act({ kind: 'roam' }));
   addItem(listEl, '退出', () => act({ kind: 'quit' }));
 }
+
+searchEl.addEventListener('input', () => {
+  const query = searchEl.value.trim();
+  if (!query) {
+    closeFlyout();
+    return;
+  }
+  openSearchFlyout(query);
+});
+searchEl.addEventListener('keydown', (e) => e.stopPropagation());
 
 // Esc 关闭
 window.addEventListener('keydown', (e) => {

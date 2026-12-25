@@ -29,11 +29,11 @@ function buildSprites() {
   // 动态 GIF 宠物：所有行为统一用动画图，不再切换立绘；异色用 shiny 版
   if (animIdle) {
     const gif = `${base}/${base}-${currentShiny ? 'shiny' : 'anim'}.gif`;
-    const map = { idle: gif, sit: gif };
+    const map = { idle: gif };
     for (const behavior of Object.keys(SPRITE_KIND)) map[behavior] = gif;
     return map;
   }
-  const map = { idle: `${base}/${base}.png`, sit: `${base}/${base}.png` };
+  const map = { idle: `${base}/${base}.png` };
   for (const [behavior, kind] of Object.entries(SPRITE_KIND)) {
     map[behavior] = `${base}/${base}-${kind}.png`;
   }
@@ -44,6 +44,7 @@ let SPRITES = buildSprites();
 
 let currentBehavior = 'idle';
 let switching = false; // 切换宠物演出中：冻结 sprite 切换
+let latestSnap = null; // 演出期间收到的最新快照，结束后补一次
 let turning = false; // 转身演出中（背面 GIF 短暂展示）
 let turnTimer = null;
 let ballStyle = 'official'; // 精灵球样式：official / gen4 / assets/balls 里的道具球 id
@@ -210,11 +211,12 @@ async function playSwitchSequence(snap) {
   ball.classList.add('hidden');
   ball.classList.remove('idle');
 
-  // 切数据（此刻宠物不可见）
-  currentCharacter = snap.character;
-  stageBases = snap.bases;
-  animIdle = !!snap.anim;
-  currentShiny = !!snap.shiny;
+  // 切数据（此刻宠物不可见）；演出期间若又切了一次，用最新快照
+  const target = latestSnap || snap;
+  currentCharacter = target.character;
+  stageBases = target.bases;
+  animIdle = !!target.anim;
+  currentShiny = !!target.shiny;
   SPRITES = buildSprites();
 
   // 3. 扔出新球
@@ -231,6 +233,7 @@ async function playSwitchSequence(snap) {
   await wait(420);
   petEl.classList.remove('releasing');
   switching = false;
+  if (latestSnap) render(latestSnap);
 }
 
 /** 绕过演出锁直接刷新 sprite（演出内部用） */
@@ -248,6 +251,7 @@ function cryFileOf(character) {
   if (id === 'greninja-ash') return 'greninja';
   if (id === 'mimikyu-busted') return 'mimikyu';
   if (id === 'magearna-original') return 'magearna';
+  if (id === 'doraemon' || id === 'doraemon-fly') return null;
   return id;
 }
 
@@ -266,6 +270,8 @@ function playCry() {
 }
 
 function render(snap) {
+  latestSnap = snap;
+  if (switching) return;
   ballStyle = snap.ballStyle || 'official';
 
   // 切换宠物或异色开关变化时重建 sprite 映射
@@ -345,9 +351,7 @@ window.petAPI.onBehavior((name) => {
   } else {
     stopWalkCycle();
   }
-  petEl.classList.toggle('walking', name === 'walk' || name === 'climb');
-  petEl.classList.toggle('climbing', name === 'climb');
-  petEl.classList.toggle('hanging', name === 'hang');
+  petEl.classList.toggle('walking', name === 'walk');
   petEl.classList.toggle('casting', name === 'skill'); // 施法时蓄力摇晃
   applySprite();
 });
@@ -371,12 +375,6 @@ window.petAPI.onFacing((dir) => {
       applySprite();
     }, 350);
   }
-});
-
-window.petAPI.onLanded(() => {
-  // 落地压扁回弹
-  petEl.classList.add('land');
-  setTimeout(() => petEl.classList.remove('land'), 350);
 });
 
 // 施法演出：只显示技能特效本身（无背景、无头顶文字）

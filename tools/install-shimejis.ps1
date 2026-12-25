@@ -41,7 +41,7 @@ $map = @(
 $kind = @{ idle=1; walk=2; sleep=13; eat=16; play=11 }
 $dst = 'D:\git\Electric.Pet\assets\sprites'
 foreach ($m in $map) {
-  $src = "D:\git\Electric.Pet\模板\shimeji\$($m.pack)"
+  $src = "D:\git\Electric.Pet\templates\shimeji\$($m.pack)"
   if (-not (Test-Path "$src\shime1.png")) { Write-Output "跳过 $($m.id)：缺帧"; continue }
   Copy-Item "$src\shime1.png"  "$dst\$($m.id).png" -Force
   foreach ($k in 'walk','sleep','eat','play') {

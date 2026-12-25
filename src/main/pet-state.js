@@ -338,12 +338,64 @@ function isBallStyle(s) {
   return BALL_STYLE_IDS.has(s);
 }
 
+const PARTY_SIZE = 6; // 收藏栏长度：宝可梦队伍人数
+const DEX_NUMBERS = require('./dex-numbers');
+
 function createInitialState() {
   return {
     character: DEFAULT_CHARACTER,
     shiny: false, // 异色开关：true 时展示异色 GIF
     ballStyle: 'official', // 精灵球样式，见 BALL_STYLES
+    roaming: true,
+    x: null,
+    y: null,
+    party: [DEFAULT_CHARACTER],
   };
+}
+
+function dexNumberOf(id) {
+  const base = String(id || '').replace(/-sd$/, '');
+  return DEX_NUMBERS[base] || null;
+}
+
+/** 叫声文件名（不含 .mp3）。未知图腾共用 unown；特殊时装共用本体。 */
+function cryFileOf(character) {
+  const id = String(character || '').replace(/-sd$/, '');
+  if (/^unown-/.test(id)) return 'unown';
+  if (/^pikachu-/.test(id)) return 'pikachu';
+  if (/^meowth-/.test(id)) return 'meowth';
+  if (id === 'greninja-ash') return 'greninja';
+  if (id === 'mimikyu-busted') return 'mimikyu';
+  if (id === 'magearna-original') return 'magearna';
+  if (id === 'doraemon' || id === 'doraemon-fly') return null;
+  return id || null;
+}
+
+function pushParty(party, id) {
+  const next = [id, ...(Array.isArray(party) ? party : [])]
+    .filter((item, index, arr) => petCharacterExists(item) && arr.indexOf(item) === index);
+  return next.slice(0, PARTY_SIZE);
+}
+
+function petCharacterExists(id) {
+  return !!(id && CHARACTERS[id]);
+}
+
+function searchCharacters(query) {
+  const q = String(query || '').trim().toLowerCase();
+  if (!q) return [];
+  const hits = [];
+  const asDex = /^\d+$/.test(q) ? Number(q) : null;
+  for (const [id, ch] of Object.entries(CHARACTERS)) {
+    const dex = dexNumberOf(id);
+    if (asDex !== null) {
+      if (dex === asDex) hits.push({ id, name: ch.name, dex });
+      continue;
+    }
+    const hay = `${ch.name} ${id}`.toLowerCase();
+    if (hay.includes(q)) hits.push({ id, name: ch.name, dex });
+  }
+  return hits;
 }
 
 /** 对外快照（传给渲染层）。 */
@@ -374,7 +426,12 @@ module.exports = {
   WIN_SIZE_MIN,
   WIN_SIZE_MAX,
   DEFAULT_CHARACTER,
+  PARTY_SIZE,
   characterOf,
   createInitialState,
   snapshot,
+  dexNumberOf,
+  cryFileOf,
+  pushParty,
+  searchCharacters,
 };

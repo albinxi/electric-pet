@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * fetch-home-art.js — 下载全部图鉴角色的 Pokémon HOME 高清立绘到 assets/art/
+ * fetch-home-art.js — 下载全部图鉴角色的 Pokémon HOME 高清立绘到 D:\git\pokemon-home
  * 文件名 = 角色 id（bulbasaur.png / unown-b.png / tapukoko.png），图鉴面板大图用。
  * 源 URL 用全国编号（未知图腾形态带后缀，如 201-b.png）；已存在则跳过。
  */
@@ -10,7 +10,6 @@ const fs = require('fs');
 const path = require('path');
 const pokedex = require('./pokedex-new.json');
 
-const ROOT = path.join(__dirname, '..');
 const BASE = 'https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/home';
 
 // 角色 id → HOME 文件名（未知图腾 A 形态也是 201-a.png，规则统一）
@@ -39,7 +38,7 @@ async function download(url, dest) {
 }
 
 (async () => {
-  const dir = path.join(ROOT, 'assets', 'art');
+  const dir = 'D:\\git\\pokemon-home';
   fs.mkdirSync(dir, { recursive: true });
   let ok = 0;
   const miss = [];

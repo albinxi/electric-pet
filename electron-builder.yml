@@ -13,7 +13,6 @@ files:
   - src/**/*
   - assets/**/*
   - package.json
-  - "!assets/art/**/*"
 win:
   icon: assets/icon.ico
   target:

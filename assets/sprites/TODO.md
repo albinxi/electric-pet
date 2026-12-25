@@ -1,22 +1,32 @@
 # sprites 目录
 
-当前素材：
+当前素材管线：每只小精灵两个版本，每个版本 4 张 GIF。
 
-每个进化阶段一套完整 sprite（命名：`<base>.png` 站立，`<base>-walk/-sleep/-eat/-play.png` 动作帧）：
+| 版本 | 目录 | 来源 |
+| --- | --- | --- |
+| 官方（五代 BW 像素） | `assets/sprites/<name>/` | PokéAPI sprites |
+| SD（Showdown 战斗待机） | `assets/sprites/<name>-sd/` | Smogon Showdown |
 
-- `fox*.png` — 幼狐（stage-0）：白狐红纹
-- `fox-stage1*.png` — 灵狐（stage-1）：青玉配饰、五尾
-- `fox-stage2*.png` — 天狐（stage-2）：金冠云袍、九尾
-- `tray.png` — 16x16 托盘图标（由 `tools/make-tray.js` 从 fox.png 生成）
+每个目录：
 
-状态表现目前用 CSS 滤镜/动画实现（见 `src/renderer/pet/pet.css`）：
+```
+<base>-anim.gif        正面（原色）
+<base>-shiny.gif       正面（异色）
+<base>-back.gif        背面（原色）
+<base>-back-shiny.gif  背面（异色）
+```
 
-- 生病：去饱和 + 颤抖；睡觉：变暗 + zzz；开心：蹦跳
-- 进化阶段：灵兽青玉光晕 / 神兽鎏金光晕
+- 官方版 `<base>` = 英文名（如 `gengar`）；SD 版 `<base>` = 英文名 + `-sd`
+- 叫声：`assets/cries/<name>.mp3`（SD 共用原色；未知图腾共用 `unown.mp3`；特殊时装共用本体）
+- 精灵球：`assets/balls/<id>.png`
+- HOME 立绘在仓库外：`D:\git\pokemon-home\<id>.png`
+- 缺帧：官方五代某帧 404 时，用同代静态 PNG 补（文件名仍为 `.gif`）
+- 托盘图标：`tray.png`（`tools/make-tray.js`）
 
-TODO（待正式美术素材）：
+行为只用待机 GIF：行走靠窗口位移 + 正面/背面交替；没有坐下、爬墙、倒挂专用帧。
 
-- 各心情状态的独立帧或 sprite-sheet：normal / happy / hungry / tired / bored / sick / sleeping / evolved
-- 各进化阶段造型：幼狐（stage-0）/ 灵狐（stage-1）/ 九尾天狐（stage-2）
-- 行走循环帧（左右朝向）
-- 新图抠白底：`node tools/cutout.js <input> <output> 40`
+新增素材后必须：
+
+1. `node tools/build-sprite-boxes.js`
+2. `node tools/check-sprite-boxes.js`
+3. `npm test`（会检查 8 张 GIF 和叫声是否齐全）

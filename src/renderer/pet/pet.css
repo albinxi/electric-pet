@@ -1,4 +1,4 @@
-/* pet.css — 宠物舞台样式（水墨小狐 sprite + 状态滤镜） */
+/* pet.css — 宠物舞台样式（GIF 归一化、行走/摸头/施法/扔球演出） */
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -46,26 +46,6 @@ html, body {
 @keyframes walk-tilt-flip {
   0%, 100% { transform: scaleX(-1) rotate(-3deg); }
   50% { transform: scaleX(-1) rotate(3deg); }
-}
-
-/* 爬墙：贴边立起 */
-#pet.climbing #sprite { transform: rotate(-8deg); }
-#pet.facing-left.climbing #sprite { transform: scaleX(-1) rotate(-8deg); }
-
-/* 顶部悬挂：倒挂摇晃 */
-#pet.hanging { animation: hang-sway 2s ease-in-out infinite; }
-#pet.hanging #sprite { transform: scaleY(-1); }
-@keyframes hang-sway {
-  0%, 100% { transform: translateX(-50%) rotate(-4deg); }
-  50% { transform: translateX(-50%) rotate(4deg); }
-}
-
-/* 落地压扁回弹 */
-#pet.land #sprite { animation: land-squash 0.35s ease-out; }
-@keyframes land-squash {
-  0% { transform: scale(1.15, 0.75); }
-  60% { transform: scale(0.95, 1.08); }
-  100% { transform: scale(1, 1); }
 }
 
 #sprite {
